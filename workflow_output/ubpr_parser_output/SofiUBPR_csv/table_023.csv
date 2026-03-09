@@ -1,0 +1,26 @@
+0,1,2,3,4,5,6
+Public Report,,,,,,
+,12/31/2025,12/31/2024,12/31/2023,12/31/2022,12/31/2021,
+Capital Analysis ($000),,,,,,
+Common Equity Tier 1 Capital: ($000),,,,,,
+Common Stock Plus Related Surplus,"4,378,893","3,640,462","2,971,987","1,097,431",,"19,083"
+Retained Earnings,"1,641,189","903,802","431,383","81,938",,-829
+Accum Other Comprehensive Inc (AOCI),"10,339","-9,061",-657,-803,,-28
+Common Equity T1 Minority Interest,0,0,0,0,,0
+Common Equity T1 Cap Before Adj/Ded,"6,030,421","4,535,203","3,402,713","1,178,566",,"18,226"
+Common Equity Tier 1 Capital: Adj/Ded,,,,,,
+Less: Goodwill,"28,100","28,383","28,680","11,247",,0
+Less: Intangible Assets,"202,353","162,764","39,326","3,391",,122
+Less: DTA (NOL & Tax Credit Only),0,580,"3,748","2,707",,"2,373"
+AOCI-Related Adjustments-Opt Out,"10,339","-9,061",-657,-803,,-28
+AOCI-Related Adjustments-No Opt Out,N/A,N/A,N/A,N/A,,N/A
+Oth Ded (add) CET1 bef threshold ded,0,0,0,0,,0
+Less: Non-significant Investments,N/A,N/A,N/A,N/A,,N/A
+Subtotal before Threshold Limits,"5,789,629","4,352,537","3,331,616","1,162,024",,"15,759"
+"Less: Sig Inv, MSAs, DTA > 10% Limit",N/A,N/A,N/A,N/A,,N/A
+"Less: Sig Inv, MSAs, DTA > 15% Limit",N/A,N/A,N/A,N/A,,N/A
+"Less: Tot Sig Inv, MSAs, DTA  > Limit",0,0,0,0,,0
+Less: Ded due to insuff T1 and T2 Cap,0,0,0,0,,0
+Total Adj and Ded for CET1 Capital,0,0,0,0,,0
+Common Equity Tier 1 Capital,"5,789,629","4,352,537","3,331,616","1,162,024",,"15,759"
+Additional Tier 1 Capital:,,,,,,

@@ -317,12 +317,84 @@ def rate_liquidity(metrics: dict, framework: dict) -> dict[str, Any]:
 
 def rate_sensitivity(metrics: dict, framework: dict) -> dict[str, Any]:
     """
-    Sensitivity to market risk. UBPR often has limited rate-sensitivity tables.
-    Use balance-sheet mix if available; otherwise neutral with low confidence.
+    Sensitivity to market risk using page 9/9A duration (loans and securities >5 years
+    vs peers) and page 5A interest rate contracts as offset. Baseline = 2.0.
     """
-    # Placeholder: if we had rate sensitivity or gap data we would score it
-    support_score = 2.5
-    drivers = ["Limited rate-sensitivity data in UBPR; assuming neutral sensitivity."]
+    # Page 9/9A: duration exposure – long-term assets, loans >5y, securities >5y (vs peers)
+    long_term_assets, lta_pct = get_metric(
+        metrics,
+        "long-term assets to total assets",
+        "Long-Term Assets to Total Assets",
+    )
+    loans_5y, loans_5y_pct = get_metric(
+        metrics,
+        "loans (> 5 yrs)",
+        "Loans (> 5 Yrs)",
+        "loans  5 yrs",
+    )
+    securities_5y, sec_5y_pct = get_metric(
+        metrics,
+        "securities (> 5 yrs)",
+        "Securities (> 5 Yrs)",
+        "securities  5 yrs",
+    )
+    # Page 5A: interest rate contracts (offset to long-duration risk)
+    ir_contracts_pct, ir_contracts_pctile = get_metric(
+        metrics,
+        "interest rate contracts",
+        "Interest Rate Contracts",
+    )
+
+    support_score = 2.0
+    drivers = []
+    metrics_used = {
+        "long_term_assets_pct": long_term_assets,
+        "long_term_assets_pctile": lta_pct,
+        "loans_5y_pct": loans_5y,
+        "loans_5y_pctile": loans_5y_pct,
+        "securities_5y_pct": securities_5y,
+        "securities_5y_pctile": sec_5y_pct,
+        "ir_contracts_pct_of_deriv": ir_contracts_pct,
+    }
+
+    has_duration = long_term_assets is not None or loans_5y is not None or securities_5y is not None
+    has_offset = ir_contracts_pct is not None
+
+    if has_duration or has_offset:
+        # Long-duration risk (page 9/9A): higher % and higher percentile vs peers = more rate risk
+        pct_used = lta_pct if lta_pct is not None else loans_5y_pct
+        if long_term_assets is not None:
+            drivers.append(f"Long-term assets to total assets: {long_term_assets:.1f}% (page 9/9A).")
+        if pct_used is not None:
+            if pct_used >= 75:
+                support_score = min(4.0, support_score + 0.4)
+                drivers.append(f"Long-duration exposure high vs peers ({pct_used:.0f}th percentile).")
+            elif pct_used >= 50:
+                support_score = min(4.0, support_score + 0.2)
+                drivers.append(f"Long-duration exposure above peer median ({pct_used:.0f}th percentile).")
+            elif pct_used < 25:
+                support_score = max(1.0, support_score - 0.2)
+                drivers.append(f"Long-duration exposure below peers ({pct_used:.0f}th percentile).")
+        if loans_5y is not None:
+            drivers.append(f"Loans >5 years: {loans_5y:.1f}% of assets.")
+        if securities_5y is not None:
+            drivers.append(f"Securities >5 years: {securities_5y:.1f}% of assets.")
+
+        # Offset (page 5A): material interest rate contracts reduce sensitivity
+        if ir_contracts_pct is not None:
+            if ir_contracts_pct >= 99.5:
+                support_score = 1.0
+                drivers.append(f"100% of long-duration risk offset by interest rate contracts (page 5A); Sensitivity rated 1.")
+            elif ir_contracts_pct >= 90:
+                support_score = max(1.0, support_score - 0.4)
+                drivers.append(f"Interest rate contracts (page 5A) materially offset risk: {ir_contracts_pct:.0f}% of derivatives.")
+            elif ir_contracts_pct >= 70:
+                support_score = max(1.0, support_score - 0.2)
+                drivers.append(f"Interest rate contracts (page 5A) provide partial offset: {ir_contracts_pct:.0f}% of derivatives.")
+            else:
+                drivers.append(f"Interest rate contracts (page 5A): {ir_contracts_pct:.0f}% of derivatives.")
+    else:
+        drivers.append("Limited rate-sensitivity data in UBPR; assuming neutral sensitivity.")
 
     rating = _score_to_rating(support_score)
     return {
@@ -331,8 +403,8 @@ def rate_sensitivity(metrics: dict, framework: dict) -> dict[str, Any]:
         "rating": rating,
         "rating_label": RATING_LABELS[rating],
         "drivers": drivers,
-        "metrics_used": {},
-        "data_limitation": True,
+        "metrics_used": {k: v for k, v in metrics_used.items() if v is not None},
+        "data_limitation": not (has_duration or has_offset),
     }
 
 
@@ -469,6 +541,7 @@ def run_camels_assessment(
     return {
         "framework_version": fw.get("version", "1.0"),
         "methodology_note": fw.get("methodology_note", ""),
+        "disclaimer": fw.get("disclaimer", ""),
         "component_ratings": component_ratings,
         "composite_rating": composite,
         "composite_label": composite_label,

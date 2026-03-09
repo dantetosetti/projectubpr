@@ -1,237 +1,555 @@
 metric,raw_name,value,latest_year,pct,y_2025,y_2024,y_2023,y_2022,y_2021
-interest income te,Interest Income (TE),6.08,2025,86.0,6.08,6.03,5.51,3.85,3.47
-interest expense,Interest Expense,3.29,2025,97.0,3.29,3.74,3.11,1.07,0.64
-net interest income te,Net Interest Income (TE),2.79,2025,15.0,2.79,2.29,2.4,2.78,2.83
-noninterest income,Noninterest Income,0.1,2025,3.0,0.1,0.08,0.06,0.09,0.05
-noninterest expense,Noninterest Expense,1.34,2025,5.0,1.34,1.24,1.07,0.99,1.04
-pre-provision net revenue te,Pre-Provision Net Revenue (TE),1.55,2025,32.0,1.55,1.13,1.38,1.88,1.84
-provision credit losses,Provision: Credit Losses,0.16,2025,64.0,0.16,0.05,0.02,0.04,0.0
-provision credit loss other assets,Provision: Credit Loss Other Assets,0.0,2025,45.0,0.0,0.0,0.02,0.02,0.0
-pretax operating income te,Pretax Operating Income (TE),1.38,2025,31.0,1.38,1.08,1.35,1.83,1.84
-realized gainslosses securities,Realized Gains/Losses Securities,0.0,2025,72.0,0.0,0.0,0.0,0.0,0.0
-unrealized gainslosses equity securities,Unrealized Gains/Losses Equity Securities,0.0,2025,56.0,0.0,0.0,0.0,0.0,0.0
-pretax net operating income te,Pretax Net Operating Income (TE),1.38,2025,34.0,1.38,1.08,1.35,1.83,1.84
-net operating income,Net Operating Income,1.08,2025,32.0,1.08,0.82,0.97,1.59,1.78
-net income adjusted sub s,Net Income Adjusted Sub S,1.08,2025,33.0,1.08,0.82,0.97,1.59,1.45
-net income,Net Income,1.08,2025,32.0,1.08,0.82,0.97,1.59,1.78
-avg earning assets to avg assets,Avg Earning Assets to Avg Assets,95.52,2025,53.0,95.52,97.3,96.89,99.08,100.1
-avg int-bearing funds to avg assets,Avg Int-Bearing Funds to Avg Assets,82.3,2025,86.0,82.3,82.1,81.98,80.63,82.78
-int inc te to avg earning assets,Int Inc (TE) to Avg Earning Assets,6.37,2025,88.0,6.37,6.2,5.69,3.88,3.47
-int expense to avg earning assets,Int Expense to Avg Earning Assets,3.45,2025,97.0,3.45,3.85,3.21,1.08,0.64
-net int inc-te to avg earning assets,Net Int Inc-TE to Avg Earning Assets,2.92,2025,14.0,2.92,2.35,2.48,2.81,2.83
-net loss to average total ln&ls,Net Loss to Average Total LN&LS,0.01,2025,16.0,0.01,0.16,0.1,0.13,0.09
-earnings coverage of net losses x,Earnings Coverage of Net Losses (X),147.92,2025,89.0,147.92,9.61,21.46,23.2,28.71
-acl on ln&ls hfi to ln&ls hfi,ACL on LN&LS HFI to LN&LS HFI,1.66,2025,91.0,1.66,1.63,2.2,2.5,3.13
-acl on ln&ls hfi to net losses x,ACL on LN&LS HFI to Net Losses (X),122.79,2025,93.0,122.79,11.24,23.65,23.67,37.55
-acl on ln&ls hfi to nonaccrual ln&ls x,ACL on LN&LS HFI to Nonaccrual LN&LS (X),0.63,2025,6.0,0.63,0.79,1.71,1.6,1.16
-30-89 days past due,30-89 Days Past Due,0.49,2025,66.0,0.49,0.31,0.69,0.42,0.28
-total ln&ls-90+ days pd & nonaccrual,Total LN&LS-90+ Days PD & Nonaccrual,2.7,2025,94.0,2.7,2.06,1.28,1.56,2.78
-non-curr lns+oreo to lns+oreo,Non-Curr LNS+OREO to LNS+OREO,2.96,2025,94.0,2.96,2.39,1.49,1.89,2.81
-net non core fund dep new 250m,Net Non Core Fund Dep New $250M,22.51,2025,86.0,22.51,22.52,41.69,42.82,12.59
-net loans & leases to assets,Net Loans & Leases to Assets,71.03,2025,38.0,71.03,69.55,63.42,63.8,67.65
-net loans & leases to deposits,Net Loans & Leases to Deposits,91.19,2025,64.0,91.19,83.93,86.74,83.46,78.4
-leverage ratio,Leverage Ratio,9.23,2025,17.0,9.23,9.4239,10.2501,10.2003,10.1685
-total capital ratio,Total Capital Ratio,13.2784,2025,34.0,13.2784,12.8002,13.0583,13.3464,17.4002
-cash dividends to net income,Cash Dividends to Net Income,0.0,2025,18.0,0.0,0.0,0.0,0.0,0.0
-non-curr lns+oreo to t1 capital+acl,Non-Curr Lns+OREO to T1 Capital+ACL,21.04,2025,97.0,21.04,16.92,8.9,11.51,18.19
-total assets,Total Assets,9.33,2025,73.0,9.33,17.62,10.97,30.97,25.67
-tier 1 capital,Tier 1 Capital,8.74,2025,56.0,8.74,8.61,11.1,26.29,26.57
-net loans & leases,Net Loans & Leases,11.65,2025,81.0,11.65,28.99,10.32,23.51,19.96
-short term investments,Short Term Investments,30.31,2025,64.0,30.31,9.69,441.99,-61.86,-54.2
-short term non core funding,Short Term Non Core Funding,-6.59,2025,32.0,-6.59,-35.54,31.4,474.65,7.22
-average total assets 000,Average Total Assets ($000),7096219.0,2025,,7096219.0,6101137.0,5611465.0,4581481.0,3687363.0
-net income 000,Net Income ($000),76763.0,2025,,76763.0,49895.0,54630.0,72877.0,65598.0
-number of banks in peer group,Number of Banks in Peer Group,236.0,2025,,236.0,226.0,217.0,206.0,182.0
-interest and fees on loans,Interest and Fees on Loans,367381.0,2025,,367381.0,293837.0,234458.0,144636.0,120996.0
-income from lease financing,Income From Lease Financing,0.0,2025,,0.0,0.0,0.0,0.0,0.0
-income on loans & leases te,Income on Loans & Leases (TE),367381.0,2025,,367381.0,293837.0,234458.0,144636.0,120996.0
-us treasury & agency excl mbs,US Treasury & Agency (Excl MBS),23700.0,2025,,23700.0,34382.0,40342.0,16510.0,2659.0
-mortgage backed securities,Mortgage Backed Securities,7043.0,2025,,7043.0,4508.0,3925.0,1790.0,241.0
-estimated tax benefit,Estimated Tax Benefit,338.0,2025,,338.0,349.0,335.0,319.0,2.0
-all other securities,All Other Securities,213752.0,2025,,213752.0,252083.0,252544.0,236053.0,69088.0
-tax-exempt securities income,Tax-Exempt Securities Income,1270.0,2025,,1270.0,1312.0,1262.0,1200.0,6.0
-investment interest income te,Investment Interest Income (TE),45436.0,2025,,45436.0,56925.0,62853.0,28112.0,5578.0
-interest on due from banks,Interest on Due From Banks,17191.0,2025,,17191.0,15659.0,10619.0,2634.0,693.0
-other interest income,Other Interest Income,1613.0,2025,,1613.0,1511.0,1373.0,946.0,741.0
-total interest income te,Total Interest Income (TE),431621.0,2025,,431621.0,367932.0,309303.0,176328.0,128008.0
-interest on domestic deposits,Interest on Domestic Deposits,207356.0,2025,,207356.0,201909.0,146620.0,40221.0,21634.0
-int on fed funds purchased & repos,Int on Fed Funds Purchased & Repos,3.0,2025,,3.0,5.0,7.0,37.0,9.0
-int on trading liabilities & other borrowings,Int on Trading Liabilities & Other Borrowings,26300.0,2025,,26300.0,26463.0,,,
-other interest expense,Other Interest Expense,28002.0,2023,,,,28002.0,8614.0,2014.0
-total interest expense,Total Interest Expense,233659.0,2025,,233659.0,228377.0,174629.0,48872.0,23657.0
-non-interest income,Non-interest Income,6834.0,2025,,6834.0,4874.0,3139.0,4262.0,1974.0
-adjusted operating income te,Adjusted Operating Income (TE),204796.0,2025,,204796.0,144429.0,137813.0,131718.0,106325.0
-non-interest expense,Non-Interest Expense,95146.0,2025,,95146.0,75719.0,60169.0,45465.0,38419.0
-provision credit losses other assets,Provision: Credit Losses Other Assets,0.0,2025,,0.0,0.0,1003.0,843.0,0.0
-realized gl available-for-sale securities,Realized G/L Available-for-Sale Securities,0.0,2025,,0.0,0.0,48.0,0.0,0.0
-applicable income taxes,Applicable Income Taxes,21049.0,2025,,21049.0,15466.0,20877.0,10557.0,2306.0
-current tax equivalent adjustment,Current Tax Equivalent Adjustment,338.0,2025,,338.0,349.0,335.0,319.0,2.0
-applicable income taxes te,Applicable Income Taxes (TE),21387.0,2025,,21387.0,15815.0,21212.0,10876.0,2308.0
-cash dividends declared,Cash Dividends Declared,0.0,2025,,0.0,0.0,0.0,0.0,0.0
-retained earnings,Retained Earnings,352236.0,2025,,352236.0,275472.0,225578.0,170948.0,99513.0
-memo interest on time deposits over insured limit,Memo: Interest on Time Deposits Over Insured Limit,43853.0,2025,,43853.0,45673.0,40525.0,11846.0,1620.0
-personnel expense,Personnel Expense,0.53,2025,4.0,0.53,0.53,0.49,0.53,0.59
-occupancy expense,Occupancy Expense,0.21,2025,45.0,0.21,0.14,0.11,0.11,0.12
-other operating expense incl intangibles,Other Operating Expense (Incl Intangibles),0.6,2025,24.0,0.6,0.57,0.47,0.36,0.33
-total overhead expense,Total Overhead Expense,1.34,2025,5.0,1.34,1.24,1.07,0.99,1.04
-goodwill impairment,Goodwill Impairment,0.0,2025,,0.0,0.0,0.0,0.0,0.0
-other intangible amortization,Other Intangible Amortization,0.0,2025,,0.0,0.0,0.0,0.0,0.0
-non-interest expense total,Non-Interest Expense Total,95146.0,2025,,95146.0,75719.0,60169.0,45465.0,38419.0
-fiduciary activities,Fiduciary Activities,0.0,2025,,0.0,0.0,0.0,0.0,0.0
-deposit service charges,Deposit Service Charges,402.0,2025,,402.0,409.0,316.0,494.0,408.0
-net servicing fees,Net Servicing Fees,-159.0,2025,,-159.0,-130.0,46.0,-22.0,164.0
-other net gainsloss,Other Net Gains/Loss,400.0,2025,,400.0,-181.0,-545.0,-20.0,-89.0
-other non-interest income,Other Non-Interest Income,6191.0,2025,,6191.0,4776.0,3322.0,3810.0,1491.0
-non interest income total,Non Interest Income Total,6834.0,2025,,6834.0,4874.0,3139.0,4262.0,1974.0
-overhead less non-interest income % avg assets,Overhead Less Non-interest Income (% avg assets),1.24,2025,21.0,1.24,1.16,1.02,0.9,0.99
-efficiency ratio,Efficiency Ratio,46.46,2025,14.0,46.46,52.43,43.66,34.52,36.13
-avg personnel expense per employee 000,Avg Personnel Expense Per Employee ($000),138.3,2025,61.0,138.3,134.5,134.23,132.8,123.44
-assets per employee million,Assets Per Employee ($Million),27.89,2025,94.0,27.89,28.91,28.91,29.2,22.93
-domestic banking offices ,Domestic Banking Offices (#),38.0,2025,,38.0,31.0,26.0,21.0,19.0
-assets per domestic office 000,Assets Per Domestic Office ($000),199613.0,2025,,199613.0,223801.0,226863.0,253105.0,213597.0
-real estate loans - total,Real Estate Loans - Total,97.37,2025,97.0,97.37,97.08,96.31,91.48,83.34
-construction & development,Construction & Development,10.03,2025,72.0,10.03,9.01,5.86,4.83,5.05
-farmland,Farmland,36988.0,2025,,36988.0,44096.0,52171.0,61089.0,81367.0
-1-4 family residential,1-4 Family Residential,862073.0,2025,,862073.0,623636.0,671102.0,711405.0,152306.0
-multifamily,Multifamily,12.29,2025,87.0,12.29,10.03,7.08,1.47,1.5
-non-farm non-residential,Non-Farm Non-Residential,59.96,2025,96.0,59.96,61.95,63.16,67.75,66.31
-commercial loans,Commercial Loans,138680.0,2025,,138680.0,125866.0,132510.0,151053.0,460391.0
-individual loans,Individual Loans,0.0,2025,,0.0,0.0,0.0,0.0,0.0
-agricultural loans,Agricultural Loans,100.0,2025,,100.0,100.0,1.0,1.0,0.0
-other loans & leases,Other Loans & Leases,54.0,2025,,54.0,16.0,22.0,3.0,2.0
-acl on ln&ls hfi,ACL on LN&LS HFI,90740.0,2025,,90740.0,79979.0,84094.0,86803.0,88813.0
-u.s. treasury & agency securities,U.S. Treasury & Agency Securities,605473.0,2025,,605473.0,746150.0,908158.0,1177766.0,800413.0
-municipal securities,Municipal Securities,147406.0,2025,,147406.0,146609.0,148119.0,147709.0,49843.0
-htm securities allowance,HTM Securities Allowance,843.0,2025,,843.0,843.0,843.0,843.0,0.0
-net securities,Net Securities,965788.0,2025,,965788.0,1143999.0,1307978.0,1560685.0,919344.0
-interest-bearing bank balances,Interest-Bearing Bank Balances,9.85,2025,83.0,9.85,8.22,,,
+interest income te,Interest Income (TE),8.48,2025,96.0,8.48,9.33,10.43,10.02,2.93
+- interest expense,- Interest Expense,2.79,2025,87.0,2.79,3.22,3.78,2.56,0.04
+net interest income te,Net Interest Income (TE),5.7,2025,96.0,5.7,6.11,6.65,7.46,2.88
++ noninterest income,+ Noninterest Income,2.55,2025,95.0,2.55,2.03,1.99,7.6,0.46
+- noninterest expense,- Noninterest Expense,5.74,2025,98.0,5.74,5.61,5.45,11.83,3.24
+pre-provision net revenue te,Pre-Provision Net Revenue (TE),2.51,2025,85.0,2.51,2.54,3.19,3.23,0.11
+- provision credit losses,- Provision: Credit Losses,0.05,2025,32.0,0.05,0.09,0.22,0.78,-0.41
+- provision credit loss oth assets,- Provision: Credit Loss Oth Assets,0.0,2025,43.0,0.0,0.0,0.0,0.0,
+pretax operating income te,Pretax Operating Income (TE),2.46,2025,91.0,2.46,2.45,2.97,2.45,0.52
++ realized gainslosses sec,+ Realized Gains/Losses Sec,0.04,2025,96.0,0.04,0.0,0.0,0.0,0.0
++ unrealized gains  losses equity sec,+ Unrealized Gains / Losses Equity Sec,0.0,2025,56.0,0.0,0.0,0.0,0.0,0.0
+pretax net operating income te,Pretax Net Operating Income (TE),2.49,2025,91.0,2.49,2.45,2.97,2.45,0.52
+net operating income,Net Operating Income,1.9,2025,89.0,1.9,1.73,2.3,1.57,0.37
+net inc attrib to min ints,Net Inc Attrib to Min Ints,0.0,2025,87.0,0.0,0.0,0.0,0.0,0.0
+net income adjusted sub s,Net Income Adjusted Sub S,1.9,2025,89.0,1.9,1.73,2.3,1.57,0.37
+net income,Net Income,1.9,2025,89.0,1.9,1.73,2.3,1.57,0.37
+avg earning assets to avg assets,Avg Earning Assets to Avg Assets,95.77,2025,75.0,95.77,96.4,97.69,95.68,94.34
+avg int-bearing funds to avg assets,Avg Int-Bearing Funds to Avg Assets,84.11,2025,81.0,84.11,84.24,84.0,76.28,46.47
+int inc te to avg earn assets,Int Inc (TE) to Avg Earn Assets,8.85,2025,96.0,8.85,9.7,10.7,10.27,3.09
+int expense to avg earn assets,Int Expense to Avg Earn Assets,2.9,2025,88.0,2.9,3.35,3.88,2.63,0.04
+net int inc-te to avg earn assets,Net Int Inc-TE to Avg Earn Assets,5.94,2025,96.0,5.94,6.35,6.83,7.64,3.05
+net loss to average total ln&ls,Net Loss to Average Total LN&LS,0.06,2025,28.0,0.06,0.14,0.2,0.52,0.03
+earnings coverage of net losses x,Earnings Coverage of Net Losses (X),38.42,2025,87.0,38.42,16.94,12.64,8.82,
+acl on ln&ls hfi to ln&ls hfi,ACL on LN&LS HFI to LN&LS HFI,0.36,2025,5.0,0.36,0.56,0.96,11.85,1.48
+acl on ln&ls hfi to net losses x,ACL on LN&LS HFI to Net Losses (X),2.49,2025,18.0,2.49,1.36,1.47,1.2,53.96
+acl on ln&ls hfi to nonaccrual ln&ls x,ACL on LN&LS HFI to Nonaccrual LN&LS (X),19.78,2025,95.0,19.78,20.41,30.04,37.97,2.29
+30-89 days past due,30-89 Days Past Due,0.31,2025,48.0,0.31,0.35,0.38,0.25,0.0
+total ln&ls-90+ days pd & nonaccrual,Total LN&LS-90+ Days PD & Nonaccrual,0.09,2025,5.0,0.09,0.11,0.14,0.17,0.65
+non-curr lns+oreo to lns+oreo,Non-Curr Lns+OREO to Lns+OREO,0.09,2025,5.0,0.09,0.11,0.14,0.17,0.65
+net non core fund dep new 250m,Net Non Core Fund Dep New $250M,-8.17,2025,9.0,-8.17,-4.97,7.87,7.47,-61.29
+net loans & leases to assets,Net Loans & Leases to Assets,78.9,2025,91.0,78.9,81.63,82.13,83.88,49.23
+net loans & leases to deposits,Net Loans & Leases to Deposits,92.54,2025,81.0,92.54,97.57,104.67,103.86,55.25
+leverage ratio,Leverage Ratio,13.5413,2025,14.4316,13.5413,14.4316,14.9579,,9.2151
+total capital ratio,Total Capital Ratio,16.5816,2025,17.4508,16.5816,17.4508,17.5949,,
+cash dividends to net income,Cash Dividends to Net Income,0.0,2025,23.0,0.0,0.0,0.0,0.0,0.0
+non-curr lns+oreo to t1 capital+acl,Non-Curr Lns+OREO to T1 Capital+ACL,0.58,2025,7.0,0.58,0.64,0.81,1.09,3.31
+total assets,Total Assets,100.0,2025,70.0,100.0,100.0,100.0,100.0,100.0
+tier 1 capital,Tier 1 Capital,33.02,2025,90.0,33.02,30.64,186.71,7273.72,6.71
+net loans & leases,Net Loans & Leases,81.48,2025,97.0,81.48,81.85,81.62,79.86,60.05
+short term investments,Short Term Investments,115.6,2025,87.0,115.6,-27.36,230.66,1249.28,262.02
+short term non core funding,Short Term Non Core Funding,53.89,2025,88.0,53.89,-75.56,197.98,14999.05,-12.81
+interest and fees on loans,Interest and Fees on Loans,848889.0,2025,,848889.0,655077.0,538897.0,185572.0,
+income from lease financing,Income From Lease Financing,0.0,2025,,0.0,0.0,0.0,0.0,
+tax-exempt,Tax-Exempt,0.0,2025,,0.0,0.0,0.0,0.0,
+estimated tax benefit,Estimated Tax Benefit,0.0,2025,,0.0,0.0,0.0,0.0,
+income on loans & leases te,Income on Loans & Leases (TE),848889.0,2025,,848889.0,655077.0,538897.0,185572.0,
+us treas & agency excl mbs,US Treas & Agency (Excl MBS),3.93,2025,69.0,3.93,3.4,9.3,2.73,
+mortgage backed securities,Mortgage Backed Securities,4.8,2025,92.0,4.8,5.59,3.17,0.56,0.39
+all other securities,All Other Securities,1.32,2025,1.0,1.32,7.36,5.62,2.77,4.44
+tax-exempt securities income,Tax-Exempt Securities Income,0.0,2025,,0.0,0.0,0.0,0.0,
+investment interest income te,Investment Interest Income (TE),29053.0,2025,,29053.0,23143.0,12650.0,2036.0,
+interest on due from banks,Interest on Due From Banks,32263.0,2025,,32263.0,28940.0,31066.0,3576.0,
+int on fed funds sold & resales,Int on Fed Funds Sold & Resales,0.0,2025,,0.0,0.0,0.0,0.0,
+other interest income,Other Interest Income,1539.0,2025,,1539.0,659.0,0.0,0.0,
+total interest income te,Total Interest Income (TE),911744.0,2025,,911744.0,707819.0,582613.0,191184.0,
+interest on domestic deposits,Interest on Domestic Deposits,292485.0,2025,,292485.0,240126.0,184011.0,41596.0,
+int on fed funds purch & repos,Int on Fed Funds Purch & Repos,0.0,2025,,0.0,0.0,0.0,0.0,
+int trad liab & oth borrowings,Int Trad Liab & Oth Borrowings,6931.0,2025,,6931.0,4083.0,27090.0,7327.0,
+int on sub notes & debentures,Int on Sub Notes & Debentures,0.0,2025,,0.0,0.0,0.0,0.0,
+total interest expense,Total Interest Expense,299416.0,2025,,299416.0,244209.0,211101.0,48923.0,
+non-interest income,Non-interest Income,273681.0,2025,,273681.0,154337.0,110942.0,145089.0,
+adjusted operating income te,Adjusted Operating Income (TE),886009.0,2025,,886009.0,617947.0,482454.0,287350.0,
+non-interest expense,Non-Interest Expense,616634.0,2025,,616634.0,425316.0,304492.0,225706.0,
+provision credit losses,Provision: Credit Losses,5407.0,2025,,5407.0,6876.0,12092.0,14945.0,
+provision credit losses other assets,Provision: Credit Losses Other Assets,0.0,2025,,0.0,0.0,0.0,0.0,
+realized gl hld-to-maturity sec,Realized G/L Hld-to-Maturity Sec,0.0,2025,,0.0,0.0,0.0,0.0,
+realized gl avail-for sale sec,Realized G/L Avail-for Sale Sec,3803.0,2025,,3803.0,44.0,2.0,0.0,
+unrealized gl equity securities,Unrealized G/L Equity Securities,0.0,2025,,0.0,0.0,0.0,0.0,
+pretax net operating inc te,Pretax Net Operating Inc (TE),267771.0,2025,,267771.0,185799.0,165872.0,46699.0,
+applicable income taxes,Applicable Income Taxes,63556.0,2025,,63556.0,54354.0,37265.0,16697.0,
+current tax equiv adjustment,Current Tax Equiv Adjustment,0.0,2025,,0.0,0.0,0.0,0.0,
+other tax equiv adjustments,Other Tax Equiv Adjustments,0.0,2025,,0.0,0.0,0.0,0.0,
+applicable income taxes te,Applicable Income Taxes (TE),63556.0,2025,,63556.0,54354.0,37265.0,16697.0,
+net discontinued  extraordinary items,Net Discontinued / Extraordinary Items,0.0,2025,,0.0,0.0,0.0,0.0,
+net inc noncontrolling minority interests,Net Inc Noncontrolling Minority Interests,0.0,2025,,0.0,0.0,0.0,0.0,
+cash dividends declared,Cash Dividends Declared,0.0,2025,,0.0,0.0,0.0,0.0,
+retained earnings,Retained Earnings,14.17,2025,12.14,14.17,12.14,15.36,,5.28
+memo interest on time dep over ins limit,Memo: Interest on Time Dep Over Ins Limit,4.36,2025,93.0,4.36,4.96,3.8,2.21,0.28
+personnel expense,Personnel Expense,1.89,2025,95.0,1.89,1.54,2.01,4.29,1.85
+occupancy expense,Occupancy Expense,0.23,2025,58.0,0.23,0.07,0.1,0.23,0.32
+other oper exp incl intangibles,Other Oper Exp (Incl Intangibles),3.65,2025,98.0,3.65,3.79,4.8,11.55,1.22
+total overhead expense,Total Overhead Expense,5.76,2025,98.0,5.76,5.4,6.91,16.07,3.39
+fiduciary activities,Fiduciary Activities,0.0,2025,36.0,0.0,0.0,0.0,0.0,0.0
+deposit service charges,Deposit Service Charges,0.0,2025,9.0,0.0,0.0,0.0,0.01,0.15
+trading vent cap securtz inc,"Trading, Vent Cap, Securtz Inc",0.0,2025,61.0,0.0,0.0,0.0,0.0,
+inv banking advisory inc,"Inv Banking, Advisory Inc",0.0,2025,36.0,0.0,0.0,0.0,0.0,0.0
+insurance comm & fees,Insurance Comm & Fees,0.0,2025,43.0,0.0,0.0,0.0,0.0,0.0
+net servicing fees,Net Servicing Fees,-0.03,2025,0.0,-0.03,-0.02,0.06,0.26,0.09
+loan & lease net gainsloss,Loan & Lease Net Gains/Loss,0.57,2025,96.0,0.57,0.3,2.84,11.13,0.0
+other net gainsloss,Other Net Gains/Loss,0.0,2025,49.0,0.0,0.0,0.0,0.0,0.0
+other non-interest income,Other Non-interest Income,2.01,2025,97.0,2.01,1.51,0.36,0.73,0.51
+non interest income,Non Interest Income,2.55,2025,96.0,2.55,1.79,3.25,12.12,0.75
+overhead less non-int inc,Overhead Less Non-int Inc,3.21,2025,99.0,3.21,3.62,3.65,3.94,2.64
+efficiency ratio,Efficiency Ratio,68.23,2025,85.0,68.23,68.83,68.66,81.15,83.03
+avg persnl exp per empl 000,Avg Persnl Exp Per Empl ($000),361.35,2025,95.0,361.35,309.19,325.66,232.0,101.5
+assets per employee million,Assets Per Employee ($Million),23.91,2025,80.0,23.91,22.66,23.75,11.15,5.82
+total loan & leases te,Total Loan & Leases (TE),9.65,2025,94.0,9.65,10.54,11.33,11.26,5.28
+loans in domestic offices,Loans in Domestic Offices,9.65,2025,94.0,9.65,10.54,11.33,11.26,5.28
+real estate,Real Estate,7.26,2025,95.0,7.26,6.09,6.35,5.46,4.56
+secured by 1-4 fam resi prop,Secured by 1-4 Fam Resi Prop,7.48,2025,96.0,7.48,6.81,8.71,6.38,3.17
+all other loans sec real estate,All Other Loans Sec Real Estate,5.88,2025,34.0,5.88,5.48,5.13,5.12,4.63
+commercial & industrial,Commercial & Industrial,4.9,2025,6.0,4.9,5.18,5.69,5.97,8.24
+individual,Individual,9.9,2025,87.0,9.9,10.77,11.36,11.36,4.79
+credit card,Credit Card,7.67,2025,28.0,7.67,11.99,13.72,11.43,
+total investment securities te,Total Investment Securities (TE),4.63,2025,89.0,4.63,5.3,9.05,2.7,2.06
+total investment securities book,Total Investment Securities (Book),4.63,2025,90.0,4.63,5.3,9.05,2.7,2.06
+interest-bearing bank balances,Interest-Bearing Bank Balances,3.91,2025,25.0,3.91,4.77,5.9,2.72,0.12
+total interest bearing deposits,Total Interest Bearing Deposits,3.28,2025,85.0,3.28,3.82,4.28,2.91,0.09
+transaction accounts,Transaction accounts,0.73,2025,11.0,0.73,1.58,2.26,2.5,0.12
+other savings deposits,Other Savings Deposits,3.56,2025,94.0,3.56,4.0,4.53,2.87,0.03
+time deposits,Time Deposits,4.22,2025,90.0,4.22,5.24,5.26,4.43,0.29
+other borrowed money,Other Borrowed Money,5.71,2025,90.0,5.71,6.4,6.7,5.11,
+other interest expense,Other Interest Expense,0.0,2021,18.0,,,,,0.0
+all interest-bearing funds,All Interest-Bearing Funds,3.32,2025,85.0,3.32,3.84,4.48,3.11,0.09
+total loan & leases,Total Loan & Leases,82.19,2025,97.0,82.19,82.43,85.55,79.19,61.57
+secured by 1-4 fam resid prop,Secured by 1-4 Fam Resid Prop,1.44,2025,10.0,1.44,0.29,0.25,0.58,2.77
+agricultural,Agricultural,0.0,2025,29.0,0.0,0.0,0.0,0.0,
+total investment securities,Total Investment Securities,6.11,2025,4.0,6.11,4.88,2.02,2.09,6.44
+federal funds sold & resales,Federal Funds Sold & Resales,0.0,2025,58.0,0.0,0.0,0.0,0.0,0.0
+federal funds purchased & repos,Federal Funds Purchased & Repos,0.0,2025,17.0,0.0,0.0,0.0,0.0,0.0
+subord notes & debentures,Subord Notes & Debentures,0.0,2025,0.0,0.0,0.0,0.0,,0.0
+other interest expense balances,Other Interest Expense Balances,2.68,2025,53.0,2.68,1.28,7.13,8.75,0.0
+time deposits over ins limit,Time Deposits Over Ins Limit,0.07,2025,6.0,0.07,0.09,0.14,0.27,4.52
+real estate loans,Real Estate Loans,413.75,2025,,413.75,417.63,434.79,469.37,367.84
+construction & development,Construction & Development,5.54,2025,,5.54,6.24,6.82,7.49,5.57
+farmland,Farmland,0.0,2025,91.0,0.0,0.0,0.0,0.0,0.0
+1-4 family residential,1-4 Family Residential,131.71,2025,,131.71,133.89,137.35,132.4,131.33
+multifamily,Multifamily,45.97,2025,,45.97,42.35,42.05,40.24,10.21
+non-farm non-residential,Non-Farm Non-Residential,168.06,2025,,168.06,162.41,168.56,204.65,113.13
+commercial loans,Commercial Loans,4163.0,2025,,4163.0,5096.0,6548.0,7637.0,11480.0
+individual loans,Individual Loans,34548841.0,2025,,34548841.0,24315706.0,19199131.0,7570263.0,583.0
+agricultural loans,Agricultural Loans,1.83,2025,,1.83,1.99,1.91,4.42,32.56
+other loans & leases,Other Loans & Leases,879707.0,2025,,879707.0,810753.0,446920.0,0.0,25.0
+acl on ln&ls hfi,ACL on LN&LS HFI,50933.0,2025,,50933.0,46683.0,54695.0,40785.0,1296.0
+unearned income,Unearned Income,0.0,2025,,0.0,0.0,0.0,0.0,0.0
+u.s. treasury & agency securities,U.S. Treasury & Agency Securities,2573750.0,2025,,2573750.0,1794377.0,543476.0,289870.0,5889.0
+municipal securities,Municipal Securities,0.01,2025,21.0,0.01,0.02,0.02,0.06,6.1
+foreign debt securities,Foreign Debt Securities,0.0,2025,75.0,0.0,0.0,0.0,0.0,0.0
+htm securities allowance,HTM Securities Allowance,0.0,2025,70.0,0.0,0.0,0.0,0.0,
+net securities,Net Securities,2600697.0,2025,,2600697.0,1860595.0,552621.0,300223.0,10218.0
 federal funds sold,Federal Funds Sold,0.0,2025,,0.0,0.0,0.0,0.0,0.0
-total investments,Total Investments,1712615.0,2025,,1712615.0,1714534.0,1830558.0,1657104.0,1172123.0
-total earning assets,Total Earning Assets,7100199.0,2025,,7100199.0,6540054.0,5571603.0,5048089.0,3917676.0
-noninterest cash & due from banks,Noninterest Cash & Due From Banks,16544.0,2025,,16544.0,12394.0,12874.0,18599.0,12383.0
-premises fixed assets capital leases,"Premises, Fixed Assets, Capital Leases",75433.0,2025,,75433.0,65069.0,46259.0,27157.0,3456.0
-other real estate owned,Other Real Estate Owned,14942.0,2025,,14942.0,16635.0,7818.0,11549.0,1000.0
-other assets,Other Assets,378162.0,2025,,378162.0,303690.0,259877.0,209821.0,123820.0
-average assets during quarter,Average Assets During Quarter,7413387.0,2025,,7413387.0,6654868.0,5620231.0,5069642.0,3991743.0
-demand deposits,Demand Deposits,887562.0,2025,,887562.0,695438.0,571732.0,661406.0,426332.0
-all now & ats accounts,All NOW & ATS Accounts,0.0,2025,,0.0,0.0,5932.0,8813.0,7452.0
-money market deposit accounts,Money Market Deposit Accounts,222849.0,2025,,222849.0,175735.0,208267.0,287757.0,743840.0
-other savings deposits,Other Savings Deposits,3.88,2025,97.0,3.88,4.47,3.36,1.0,0.77
-time deposits at or below insurance limit,Time Deposits At or Below Insurance Limit,1427025.0,2025,,1427025.0,1580025.0,1621972.0,1278692.0,682940.0
-less fully insured brokered deposits,Less: Fully Insured Brokered Deposits,230632.0,2025,,230632.0,359555.0,769909.0,406126.0,146915.0
-core deposits,Core Deposits,4577650.0,2025,,4577650.0,4303507.0,2639927.0,2559268.0,2983629.0
-fully insured brokered deposits,Fully Insured Brokered Deposits,230632.0,2025,,230632.0,359555.0,769909.0,406126.0,146915.0
-time deposits above insurance limit,Time Deposits Above Insurance Limit,1099732.0,2025,,1099732.0,1086377.0,903232.0,1097746.0,371377.0
-total deposits,Total Deposits,5908014.0,2025,,5908014.0,5749439.0,4313068.0,4063140.0,3501920.0
-fed home loan borrowings maturity  1 year,Fed Home Loan Borrowings Maturity > 1 Year,575000.0,2025,,575000.0,275000.0,50000.0,146000.0,171000.0
-other borrowings maturity  1 year,Other Borrowings Maturity < 1 Year,0.0,2025,,0.0,0.0,592000.0,0.0,0.0
-other liabilities,Other Liabilities,141959.0,2025,,141959.0,114175.0,92856.0,65725.0,16182.0
-total liabilities,Total Liabilities,6899973.0,2025,,6899973.0,6338614.0,5363924.0,4846865.0,3714102.0
-total bank capital & minority interest,Total Bank Capital & Minority Interest,685307.0,2025,,685307.0,599228.0,534507.0,468350.0,344233.0
-total liabilities & capital,Total Liabilities & Capital,7585280.0,2025,,7585280.0,6937842.0,5898431.0,5315215.0,4058335.0
-officers shareholder loans ,"Officers, Shareholder Loans (#)",4.0,2025,,4.0,3.0,3.0,4.0,4.0
-officers shareholder loans 000,"Officers, Shareholder Loans ($000)",123863.0,2025,,123863.0,81722.0,81830.0,67052.0,33589.0
-held-to-maturity securities,Held-to-Maturity Securities,104785.0,2025,,104785.0,104854.0,104922.0,104991.0,0.0
-available-for-sale securities,Available-for-Sale Securities,861846.0,2025,,861846.0,1039988.0,1203899.0,1456537.0,919344.0
-non-interest bearing deposits,Non-Interest Bearing Deposits,489603.0,2025,,489603.0,527909.0,412161.0,468906.0,305492.0
-estimate of uninsured deposits,Estimate of Uninsured Deposits,1819455.0,2025,,1819455.0,1690103.0,1235807.0,1753722.0,1846162.0
-deposit accounts  250m,Deposit Accounts > $250M,3146647.0,2025,,3146647.0,3145345.0,2205653.0,2365282.0,2318763.0
-all brokered deposits,All Brokered Deposits,230632.0,2025,,230632.0,359555.0,769909.0,406126.0,146915.0
-listing service deposits,Listing Service Deposits,2.36,2025,98.0,2.36,2.44,,,
-loans held for investment hfi,Loans Held for Investment (HFI),5478324.0,2025,,5478324.0,4905499.0,3825139.0,3477788.0,2834366.0
-acl on afshtm securities,ACL on AFS/HTM Securities,843.0,2025,,843.0,843.0,843.0,843.0,0.0
-acl on off balance sheet exposure,ACL on Off Balance Sheet Exposure,1189.0,2025,,1189.0,1189.0,1189.0,1189.0,1189.0
-total acl,Total ACL,92772.0,2025,,92772.0,82011.0,86126.0,88835.0,90002.0
-total adjusted acl,Total Adjusted ACL,92772.0,2025,,92772.0,82011.0,86126.0,88835.0,90002.0
-total loans & leases te,Total Loans & Leases (TE),7.0,2025,86.0,7.0,6.79,6.3,4.99,4.44
-real estate loans,Real Estate Loans,6.62,2025,83.0,6.62,6.36,5.97,5.11,4.68
-secured by 1-4 family residential property,Secured by 1-4 Family Residential Property,4.69,2025,12.0,4.69,4.53,4.74,4.96,3.98
-all other loans secured by real estate,All Other Loans Secured by Real Estate,6.96,2025,90.0,6.96,6.69,6.27,5.14,4.74
-commercial & industrial,Commercial & Industrial,21.06,2025,99.0,21.06,21.59,15.15,3.72,3.19
-total investment securities te,Total Investment Securities (TE),4.12,2025,80.0,4.12,4.47,4.25,1.97,1.14
-total interest bearing deposits,Total Interest Bearing Deposits,3.99,2025,95.0,3.99,4.6,3.77,1.22,0.74
-transaction accounts,Transaction Accounts,3.52,2025,90.0,3.52,3.17,3.13,0.92,0.19
-time deposits,Time Deposits,4.14,2025,79.0,4.14,4.77,3.98,1.49,0.73
-other borrowed money,Other Borrowed Money,4.11,2025,53.0,4.11,4.3,,,
-all interest-bearing funds,All Interest-Bearing Funds,4.0,2025,96.0,4.0,4.56,3.8,1.32,0.78
-time deposits over insured limit memo,Time Deposits Over Insured Limit (Memo),4.2,2025,80.0,4.2,4.81,3.89,1.77,0.5
-common equity tier 1 capital ratio,Common Equity Tier 1 Capital Ratio,12.0236,2025,32.0,12.0236,11.5887,11.9536,12.3979,16.418
-tier 1 capital ratio,Tier 1 Capital Ratio,12.0236,2025,32.0,12.0236,11.5887,11.9536,12.3979,16.418
-common stock,Common Stock,143677.0,2025,,143677.0,142123.0,140711.0,140036.0,139554.0
-surplus,Surplus,199132.0,2025,,199132.0,199132.0,189132.0,175132.0,110132.0
-accumulated other comprehensive income,Accumulated Other Comprehensive Income,-9738.0,2025,,-9738.0,-17499.0,-20914.0,-17766.0,-4966.0
-total bank equity capital,Total Bank Equity Capital,685307.0,2025,,685307.0,599228.0,534507.0,468350.0,344233.0
-balance at beginning of period,Balance at Beginning of Period,599228.0,2025,,599228.0,534507.0,468350.0,344233.0,260566.0
-sales or purchase of capital,Sales or Purchase of Capital,1554.0,2025,,1554.0,1412.0,674.0,483.0,523.0
-transactions with parent,Transactions with Parent,0.0,2025,,0.0,10000.0,14000.0,65000.0,21000.0
-dividends paid,Dividends Paid,0.0,2025,,0.0,0.0,0.0,0.0,0.0
-other comprehensive income,Other Comprehensive Income,7762.0,2025,,7762.0,3414.0,-3147.0,-14113.0,-3454.0
-balance at end of period,Balance at End of Period,685307.0,2025,,685307.0,599228.0,534507.0,468350.0,344233.0
-common equity tier 1 capital,Common Equity Tier 1 Capital,683157.0,2025,,683157.0,628235.0,578437.0,520641.0,412252.0
-additional tier 1 capital,Additional Tier 1 Capital,0.0,2025,,0.0,0.0,0.0,0.0,0.0
-tier 2 capital adjusted acl,Tier 2 Capital (Adjusted ACL),71291.0,2025,,71291.0,65676.0,53457.0,39831.0,24663.0
-total capital - standardized approaches,Total Capital - Standardized Approaches,754448.0,2025,,754448.0,693911.0,631894.0,560472.0,436915.0
-total risk weighted assets,Total Risk Weighted Assets,5681780.0,2025,,5681780.0,5421095.0,4839027.0,4199436.0,2510975.0
-beginning balance,Beginning Balance,79979.0,2025,,79979.0,84094.0,86803.0,88813.0,91178.0
-gross credit losses,Gross Credit Losses,1163.0,2025,,1163.0,7181.0,3895.0,3748.0,2417.0
-recoveries,Recoveries,424.0,2025,,424.0,66.0,339.0,81.0,52.0
-net credit losses,Net Credit Losses,739.0,2025,,739.0,7115.0,3556.0,3667.0,2365.0
-acl on ln&ls hfi - end balance,ACL on LN&LS HFI - End Balance,90740.0,2025,,90740.0,79979.0,84094.0,86803.0,88813.0
-average total loans & leases,Average Total Loans & Leases,5245269.0,2025,,5245269.0,4328119.0,3720418.0,2897174.0,2725153.0
-commercial & industrial loans,Commercial & Industrial Loans,2.62,2025,5.0,2.62,2.92,3.69,8.52,16.66
-total cre loans as % tier 1 cap + acl,Total CRE Loans as % Tier 1 Cap + ACL,573.78,2025,97.0,573.78,590.18,464.31,445.83,488.64
-non-owner occ cre as % tier 1 cap + acl,Non-owner OCC CRE as % Tier 1 Cap + ACL,362.03,2025,89.0,362.03,354.38,275.57,262.5,346.68
-noo cre 3-year growth rate,NOO CRE 3-Year Growth Rate,86.3,2025,91.0,86.3,62.59,36.1,26.02,57.79
-total cre as % total loans,Total CRE as % Total Loans,81.05,2025,96.0,81.05,83.82,77.63,73.44,75.51
-90 days and over past due,90 Days and Over Past Due,3968.0,2025,,3968.0,0.0,0.0,0.0,1806.0
-total nonaccrual ln&ls,Total Nonaccrual LN&LS,143909.0,2025,,143909.0,101221.0,49103.0,54416.0,76878.0
-total non-current ln&ls,Total Non-Current LN&LS,147877.0,2025,,147877.0,101221.0,49103.0,54416.0,78684.0
-ln&ls 30-89 days past due,LN&LS 30-89 Days Past Due,26682.0,2025,,26682.0,15366.0,26379.0,14748.0,7961.0
-loans secured 1-4 re in foreclosure,Loans Secured 1-4 RE in Foreclosure,191.0,2025,,191.0,191.0,0.0,952.0,0.0
-modified ln&ls nonaccrual,Modified LN&LS Nonaccrual,13090.0,2025,,13090.0,3973.0,6539.0,,
-current total modified ln&ls,Current Total Modified LN&LS,28715.0,2025,,28715.0,9396.0,2733.0,,
-total ln&ls 90+ days pd & nonaccrual % total ln&ls,Total LN&LS 90+ Days PD & Nonaccrual (% total LN&LS),2.7,2025,94.0,2.7,2.06,1.28,1.56,2.78
-non-curr ln&ls to acl on ln&ls hfi,Non-Curr LN&LS to ACL on LN&LS HFI,162.97,2025,91.0,162.97,126.56,58.39,62.69,88.6
-non-curr ln&ls to equity capital,Non-Curr LN&LS to Equity Capital,21.58,2025,97.0,21.58,16.89,9.19,11.62,22.86
-non-curr lns+oreo to t1 cap + acl on ln&ls hfi,Non-Curr LNS+OREO to T1 Cap + ACL on LN&LS HFI,21.04,2025,97.0,21.04,16.92,8.9,11.51,18.19
-int incaea 1-qtr-ann,Int Inc/AEA (1-Qtr-Ann),6.37,2025,88.0,6.37,6.36,5.91,4.72,3.31
-int expaea 1-qtr-ann,Int Exp/AEA (1-Qtr-Ann),3.36,2025,97.0,3.36,3.92,3.66,2.0,0.53
-net interest margin 1-qtr-ann,Net Interest Margin (1-Qtr-Ann),3.01,2025,13.0,3.01,2.44,2.25,2.71,2.79
-securities up to 1 year,Securities (Up to 1 Year),7.62,2025,,7.62,10.69,15.58,21.92,18.44
-loans up to 1 year,Loans (Up to 1 Year),24.03,2025,,24.03,25.05,15.35,8.34,21.75
-ibb ffs and reverse repo,"IBB, FFS, and Reverse Repo",9.85,2025,,9.85,8.22,8.86,1.81,6.23
-short-term assets to total assets,Short-Term Assets to Total Assets,41.5,2025,,41.5,43.96,39.79,32.08,46.42
-loans 1-5 yrs,Loans (>1-5 Yrs),9.95,2025,,9.95,10.09,11.99,14.6,10.51
-med-term assets to total assets,Med-Term Assets to Total Assets,11.2,2025,,11.2,11.91,15.2,18.94,12.5
-loans  5 yrs,Loans (> 5 Yrs),36.34,2025,,36.34,34.12,36.68,41.46,35.69
-long-term assets to total assets,Long-Term Assets to Total Assets,40.21,2025,,40.21,38.1,40.07,44.58,37.91
-non-maturity deposits,Non-maturity Deposits,44.58,2025,,44.58,44.44,30.31,31.73,60.31
-time deposits up to 1 year,Time Deposits (Up to 1 Year),30.0,2025,,30.0,36.82,40.02,38.86,15.96
-short-term liabilities to total assets,Short-Term Liabilities to Total Assets,78.2,2025,,78.2,84.14,85.72,81.35,76.89
-afs securities unrealized appdep to t1 capital %,AFS Securities Unrealized App/(Dep) to T1 Capital (%),-1.97,2025,67.0,-1.97,-3.95,-5.13,-4.84,-1.25
-htm securities unrealized appdep to t1 capital %,HTM Securities Unrealized App/(Dep) to T1 Capital (%),-6.02,2025,13.0,-6.02,-6.87,-6.87,-7.76,0.0
-afshtm unrealized appdep to t1 capital %,AFS/HTM Unrealized App/(Dep) to T1 Capital (%),-7.98,2025,41.0,-7.98,-10.82,-12.0,-12.6,-1.25
-liquid assets fv % total assets,Liquid Assets FV % Total Assets,22.27,2025,60.0,22.27,24.28,,,
-cash & due from banks,Cash & Due From Banks,0.22,2025,9.0,0.22,0.18,,,
-afs securities fair value,AFS Securities Fair Value,11.36,2025,47.0,11.36,14.99,,,
-wholesale funding % total assets,Wholesale Funding % Total Assets,16.61,2025,81.0,16.61,14.47,,,
-fhlb advances,FHLB Advances,11.21,2025,94.0,11.21,6.85,,,
-brokered deposits,Brokered Deposits,3.04,2025,55.0,3.04,5.18,,,
-liquid assets less wholesale funding,Liquid Assets Less Wholesale Funding,5.65,2025,26.0,5.65,9.81,,,
-time deposits  250m % total assets,Time Deposits > $250M (% Total Assets),14.5,2025,94.0,14.5,15.66,,,
-estimate of uninsured deposits % total assets,Estimate of Uninsured Deposits (% Total Assets),23.99,2025,34.0,23.99,24.36,,,
-fhlb advances & other borrowings,FHLB Advances & Other Borrowings,850000.0,2025,,850000.0,475000.0,958000.0,718000.0,196000.0
-less interest bearing bank balances,Less: Interest Bearing Bank Balances,746827.0,2025,,746827.0,570535.0,522580.0,96419.0,252779.0
-numerator net noncore funding,Numerator: Net NonCore Funding,1433411.0,2025,,1433411.0,1347734.0,2108561.0,2125453.0,461513.0
-net loans & securities  1 year,Net Loans & Securities > 1 Year,6354089.0,2025,,6354089.0,5967699.0,5049866.0,4952513.0,3664897.0
-denominator long term assets,Denominator: Long Term Assets,6369031.0,2025,,6369031.0,5984334.0,5057684.0,4964062.0,3665897.0
-total derivative contracts notional amount 000,Total Derivative Contracts Notional Amount ($000),0.0,2025,,0.0,0.0,0.0,0.0,0.0
-interest rate contracts,Interest Rate Contracts,0.0,2025,,0.0,0.0,0.0,0.0,0.0
-current credit exposure all derivatives,Current Credit Exposure All Derivatives,0.0,2025,,0.0,0.0,0.0,0.0,0.0
-home equity 1-4 family,Home Equity (1-4 Family),6435.0,2025,,6435.0,8381.0,8866.0,12402.0,14065.0
-commercial re secured by re,Commercial RE Secured by RE,450078.0,2025,,450078.0,940349.0,757751.0,332876.0,126609.0
-all other,All Other,50073.0,2025,,50073.0,57421.0,46371.0,78636.0,52692.0
-memo unused commit with maturity  1 year,Memo: Unused Commit with Maturity > 1 Year,506036.0,2025,,506036.0,1006120.0,808941.0,419778.0,193181.0
-standby letters of credit,Standby Letters of Credit,24404.0,2025,,24404.0,25118.0,701625.0,747202.0,346129.0
-all other off-balance sheet items,All Other Off-Balance Sheet Items,1002275.0,2025,,1002275.0,549855.0,696239.0,741816.0,333698.0
-total off-balance sheet items,Total Off-Balance Sheet Items,1542579.0,2025,,1542579.0,1592636.0,2210905.0,1913011.0,873258.0
+sec purch under agreemt to resell,Sec Purch Under Agreemt to Resell,0.0,2025,,0.0,0.0,0.0,0.0,0.0
+trading account assets,Trading Account Assets,0.18,2025,79.0,0.18,0.1,0.0,0.0,0.0
+total investments,Total Investments,7336263.0,2025,,7336263.0,4062109.0,3519029.0,1197333.0,76692.0
+total earning assets,Total Earning Assets,95.15,2025,83.0,95.15,95.95,97.34,95.98,92.5
+nonint cash & due from banks,Nonint Cash & Due From Banks,1.01,2025,63.0,1.01,0.68,0.39,1.38,0.65
+premises fix assts cap leases,"Premises, Fix Assts, Cap Leases",3395.0,2025,,3395.0,3034.0,3159.0,3258.0,3434.0
+other real estate owned,Other Real Estate Owned,0.0,2025,17.0,0.0,0.0,0.0,0.0,0.0
+dir & indir inv re ventures,Dir & Indir Inv RE Ventures,0.0,2025,73.0,0.0,0.0,0.0,0.0,0.0
+inv in unconsolidated subs,Inv in Unconsolidated Subs,0.0,2025,65.0,0.0,0.0,0.0,0.0,0.0
+other assets,Other Assets,3.83,2025,26.0,3.83,3.36,2.25,2.56,4.7
+average assets during quarter,Average Assets During Quarter,42985658.0,2025,,42985658.0,30351513.0,22345039.0,7632826.0,173508.0
+demand deposits,Demand Deposits,6.85,2025,17.0,6.85,8.1,12.34,28.09,42.08
+all now & ats accounts,All NOW & ATS Accounts,2.19,2025,48.0,2.19,1.31,2.98,4.77,7.74
+money market deposit accounts,Money Market Deposit Accounts,0.07,2025,1.0,0.07,0.11,0.15,0.25,13.26
+time deps at or below insurance limit,Time Deps At or Below Insurance Limit,2.38,2025,7.0,2.38,6.91,11.55,6.58,4.25
+less fully insured brokered deposits,Less: Fully Insured Brokered Deposits,2.46,2025,46.0,2.46,7.14,12.37,9.42,0.0
+core deposits,Core Deposits,80.74,2025,83.0,80.74,75.98,64.45,64.7,84.18
+fully insured brokered deposits,Fully Insured Brokered Deposits,2.46,2025,46.0,2.46,7.14,12.37,9.42,0.0
+time deps above insurance limit,Time Deps Above Insurance Limit,0.07,2025,6.0,0.07,0.09,0.13,0.28,4.58
+total deposits,Total Deposits,83.27,2025,53.0,83.27,83.21,76.95,74.4,88.75
+federal funds purchased,Federal Funds Purchased,0.0,2025,,0.0,0.0,0.0,0.0,0.0
+sec sold under agreemt to repurch,Sec Sold Under Agreemt to Repurch,0.0,2025,,0.0,0.0,0.0,0.0,0.0
+fed home loan bor mat  1 year,Fed Home Loan Bor Mat > 1 Year,0.0,2025,,0.0,0.0,0.0,0.0,0.0
+oth borrowing mat  1 year,Oth Borrowing Mat > 1 Year,0.0,2025,,0.0,0.0,872373.0,392350.0,0.0
+subordinated notes & debentures,Subordinated Notes & Debentures,0.0,2022,0.0,,,,0.0,
+other liabilities,Other Liabilities,1.79,2025,80.0,1.79,1.63,1.5,1.92,0.4
+total liabilities,Total Liabilities,40537716.0,2025,,40537716.0,26552559.0,20660651.0,7945142.0,156436.0
+total bank capital & min int,Total Bank Capital & Min Int,13.84,2025,83.0,13.84,14.16,13.28,17.56,10.84
+total liabilities & capital,Total Liabilities & Capital,100.0,2025,99.0,100.0,100.0,100.0,100.0,100.0
+officers shareholder loans ,"Officers, Shareholder Loans ($)",184.0,2025,,184.0,233.0,18.0,74.0,1180.0
+held-to-maturity securities,Held-to-Maturity Securities,0.0,2025,26.0,0.0,0.0,0.0,0.0,0.0
+available-for-sale securities,Available-for-Sale Securities,5.91,2025,10.0,5.91,4.4,1.99,1.89,6.53
+non-interest bearing deposits,Non-Interest Bearing Deposits,136911.0,2025,,136911.0,124322.0,58518.0,92636.0,73167.0
+estimate of uninsured deposits,Estimate of Uninsured Deposits,6.92,2025,7.0,6.92,1.85,2.53,7.03,
+deposit accounts  250m,Deposit Accounts > $250M,6945180.0,2025,,6945180.0,3274329.0,2124150.0,1150181.0,70441.0
+all brokered deposits,All Brokered Deposits,1402355.0,2025,,1402355.0,772914.0,3160414.0,1026400.0,0.0
+brokered reciprocal deposits,Brokered Reciprocal Deposits,0.0,2025,,0.0,0.0,0.0,0.0,0.0
+listing service deposits,Listing Service Deposits,0.0,2025,71.0,0.0,0.0,0.0,0.0,0.0
+loans held for sale hfs,Loans Held for Sale (HFS),22566146.0,2025,,22566146.0,17127605.0,14140695.0,7349456.0,0.0
+loans held for investment hfi,Loans Held for Investment (HFI),14228600.0,2025,,14228600.0,8295582.0,5677983.0,344107.0,87278.0
+acl on afshtm sec,ACL on AFS/HTM Sec,0.0,2025,,0.0,0.0,0.0,0.0,
+acl on other fin assets,ACL on Other Fin Assets,0.0,2025,,0.0,0.0,0.0,0.0,
+acl on off bal sheet exp,ACL on Off Bal Sheet Exp,0.0,2025,,0.0,0.0,116.0,0.0,24.0
+total acl,Total ACL,50933.0,2025,,50933.0,46683.0,54811.0,40785.0,1320.0
+less acl for purch cred-deterior,Less: ACL for Purch Cred-Deterior,203.0,2025,,203.0,277.0,322.0,381.0,
+less acl for afs securities,Less: ACL for AFS Securities,0.0,2025,,0.0,0.0,0.0,0.0,
+less allocated transfer risk resv,Less: Allocated Transfer Risk Resv,0.0,2025,,0.0,0.0,0.0,0.0,
+total adjusted acl,Total Adjusted ACL,50730.0,2025,,50730.0,46406.0,54489.0,40404.0,1320.0
+home equity 1-4 family,Home Equity (1-4 Family),0.0,2025,14.0,0.0,0.0,0.0,0.0,0.0
+commercial re secured by re,Commercial RE Secured by RE,0.0,2025,4.0,0.0,0.0,0.0,0.0,0.07
+1-4 fam residential const & land,1-4 Fam Residential Const & Land,0.0,2025,21.0,0.0,0.0,0.0,0.0,0.0
+comml re oth const & land,"Comml RE, Oth Const & Land",0.0,2025,4.0,0.0,0.0,0.0,0.0,0.07
+commercial re not secured by re,Commercial RE Not Secured by RE,0.05,2025,44.0,0.05,0.06,0.08,0.0,0.0
+all other,All Other,0.0,2025,,0.0,0.0,0.0,0.0,
+total ln&ls commitments,Total LN&LS Commitments,4.54,2025,8.0,4.54,3.96,4.74,9.45,1.34
+securities underwriting,Securities Underwriting,0.0,2025,99.0,0.0,0.0,0.0,0.0,
+standby letters of credit,Standby Letters of Credit,0.0,2025,7.0,0.0,0.0,0.0,0.0,0.0
+amount conveyed to others,Amount Conveyed to Others,0.0,2025,73.0,0.0,0.0,0.0,,
+commercial letters of credit,Commercial Letters of Credit,0.0,2025,55.0,0.0,0.0,0.0,0.0,0.0
+assets securitized or sold wrec,Assets Securitized or Sold w/Rec,4.59,2025,82.0,4.59,11.47,2.34,4.61,0.0
+amount of recourse exposure,Amount of Recourse Exposure,0.46,2025,90.0,0.46,1.0,1.67,0.0,
+credit derivatives bank as guarantor,Credit Derivatives Bank as Guarantor,0.0,2025,54.0,0.0,0.0,0.0,0.0,
+credit derivatives bank as beneficiary,Credit Derivatives Bank as Beneficiary,0.0,2025,57.0,0.0,0.0,0.0,0.0,
+all oth off-balance sheet items,All Oth Off-Balance Sheet Items,0.0,2025,65.0,0.0,0.0,0.0,0.0,4.69
+off-balance sheet items,Off-Balance Sheet Items,9.13,2025,8.0,9.13,15.43,7.08,14.06,6.03
+derivative contracts,Derivative Contracts,20281172.0,2025,,20281172.0,13923707.0,11067388.0,3653047.0,
+interest rate contracts,Interest Rate Contracts,100.0,2025,99.0,100.0,100.0,100.0,100.0,
+other derivative contracts,Other Derivative Contracts,0.0,2025,72.0,0.0,0.0,0.0,0.0,
+foreign exchange contracts,Foreign Exchange Contracts,0.0,2025,75.0,0.0,0.0,0.0,0.0,
+equity comm & oth contracts,"Equity, Comm & Oth Contracts",0.0,2025,88.0,0.0,0.0,0.0,0.0,
+future and forwards,Future and Forwards,1244000.0,2025,,1244000.0,222000.0,226000.0,76000.0,
+written options,Written Options,2.62,2025,50.0,2.62,1.56,1.14,4.16,
+exchange traded,Exchange Traded,0.0,2025,94.0,0.0,0.0,0.0,0.0,
+over-the-counter,Over-the-Counter,0.0,2025,41.0,0.0,0.0,0.0,0.0,
+purchased options,Purchased Options,0.0,2025,40.0,0.0,0.0,0.0,0.0,
+swaps,Swaps,91.24,2025,57.0,91.24,96.85,96.82,93.76,
+held-for-trading,Held-for-Trading,0.0,2025,59.0,0.0,0.0,0.0,0.0,
+non-traded,Non-Traded,100.0,2025,99.0,100.0,100.0,100.0,100.0,
+memo marked-to-market,Memo: Marked-to-Market,100.0,2025,99.0,100.0,100.0,100.0,100.0,
+derivative contracts rbc def,Derivative Contracts (RBC Def),97.38,2025,50.0,97.38,98.44,98.86,95.84,
+one year or less,One Year or Less,6.13,2025,15.0,6.13,1.59,2.04,2.08,
+over 1 year to 5 years,Over 1 Year to 5 Years,91.24,2025,98.0,91.24,96.85,95.73,90.2,
+over 5 years,Over 5 Years,0.0,2025,16.0,0.0,0.0,1.08,3.56,
+gross negative fair value,Gross Negative Fair Value,0.02,2025,10.0,0.02,0.0,0.02,0.01,
+gross positive fair value,Gross Positive Fair Value,0.34,2025,17.0,0.34,1.81,0.03,0.34,
+current credit exposure all derivatives,Current Credit Exposure All Derivatives,58560.0,2025,,58560.0,250209.0,585.0,11379.0,
+credit losses off_bs derivatives,Credit Losses Off_BS Derivatives,0.0,2025,,0.0,0.0,0.0,,
+futures and forwards,Futures and Forwards,6.13,2025,71.0,6.13,1.59,2.04,2.08,
+gross negative fair value x,Gross Negative Fair Value (x),0.0,2025,23.0,0.0,0.0,0.0,0.0,
+gross positive fair value x,Gross Positive Fair Value (x),0.01,2025,50.0,0.01,0.06,0.0,0.01,
+held-for-trading x,Held-for-Trading (x),0.0,2025,62.0,0.0,0.0,0.0,0.0,0.0
+non-traded x,Non-Traded (x),3.5,2025,87.0,3.5,3.2,3.32,3.14,0.0
+non-traded marked-to-mktx,Non-Traded Marked-to-Mkt(x),3.5,2025,87.0,3.5,3.2,3.32,3.14,
+current credit exposure x,Current Credit Exposure (x),0.01,2025,52.0,0.01,0.06,0.0,0.01,
+credit losses on derivatives,Credit Losses on Derivatives,0.0,2025,96.0,0.0,0.0,0.0,,
+cur credit exposurerisk wt ast,Cur Credit Exposure/Risk WT AST,0.17,2025,59.0,0.17,0.99,0.0,0.14,
+credit losses on derivativescr allow,Credit Losses on Derivatives/CR Allow,0.0,2025,96.0,0.0,0.0,0.0,,
+loans hfs,Loans HFS,52.33,2025,99.0,52.33,56.1,73.51,75.4,0.0
+loans hfi,Loans HFI,29.28,2025,5.0,29.28,25.93,8.38,4.92,60.9
+less acl on ln&ls,Less: ACL on LN&LS,0.13,2025,5.0,0.13,0.18,0.27,0.45,0.85
+marketable equity sec at fv,Marketable Equity Sec at FV,0.05,2025,78.0,0.05,0.17,0.12,0.18,0.0
+premises fix assts & cap leases,"Premises, Fix Assts & Cap Leases",0.01,2025,6.0,0.01,0.01,0.02,0.07,2.15
+total non-earning assets,Total Non-Earning Assets,4.85,2025,16.0,4.85,4.05,2.66,4.02,7.5
+federal funds purch & repos,Federal Funds Purch & Repos,0.0,2025,34.0,0.0,0.0,0.0,0.0,0.0
+total fed home loan borrowings,Total Fed Home Loan Borrowings,0.0,2025,24.0,0.0,0.0,0.0,0.0,0.0
+total other borrowings,Total Other Borrowings,1.11,2025,86.0,1.11,1.01,8.27,6.12,0.0
+memo sht ter n core funding,Memo: Sht Ter N Core Funding,2.42,2025,4.0,2.42,6.91,13.68,9.9,4.51
+total liabilities incl mortg,Total Liabilities (Incl Mortg),86.16,2025,16.0,86.16,85.84,86.72,82.44,89.16
+memo all brokered deposits,Memo: All Brokered Deposits,2.46,2025,44.0,2.46,7.14,12.37,9.42,0.0
+insured brokered deposits,Insured Brokered Deposits,2.46,2025,46.0,2.46,7.14,12.37,9.42,0.0
+loans hfs as a % loans,Loans HFS as a % Loans,64.12,2025,99.0,64.12,68.39,89.77,93.88,0.0
+loss provision to average assets,Loss Provision to Average Assets,0.08,2025,25.0,0.08,0.12,0.33,0.94,-0.11
+recoveries to prior credit loss,Recoveries to Prior Credit Loss,12.48,2025,25.0,12.48,9.52,16.91,575.45,61.87
+gross loss to average total ln&ls,Gross Loss to Average Total LN&LS,0.1,2025,23.0,0.1,0.19,0.31,0.54,0.01
+recoveries to average total ln&ls,Recoveries to Average Total LN&LS,0.02,2025,29.0,0.02,0.02,0.02,0.0,0.08
+acl on ln&ls hfi to total ln&ls,ACL on LN&LS HFI to Total LN&LS,0.14,2025,3.0,0.14,0.18,0.28,0.53,1.48
+construction & land development,Construction & Land Development,0.0,2025,56.0,0.0,0.0,0.0,0.0,0.0
+other construction & land,Other Construction & Land,0.0,2025,65.0,0.0,0.0,0.0,0.0,0.0
+secured by farmland,Secured by Farmland,3.48,2025,,3.48,3.74,3.98,9.62,53.23
+1-4 family residential loans,1-4 Family Residential Loans,0.0,2025,42.0,0.0,0.0,0.0,0.0,0.0
+home equity loans,Home Equity Loans,14.38,2025,,14.38,13.42,13.43,14.32,6.6
+1-4 family 1st lien loans,1-4 Family 1st Lien Loans,111.61,2025,,111.61,114.94,118.12,112.48,119.19
+1-4 family jr lien loans,1-4 Family Jr Lien Loans,2.08,2025,,2.08,1.81,1.7,2.06,2.43
+multifamily loans,Multifamily Loans,0.0,2025,66.0,0.0,0.0,0.0,0.0,0.0
+non-farm non-residential mtg,Non-Farm Non-Residential Mtg,0.0,2025,29.0,0.0,0.0,0.0,0.0,-0.07
+owner occupied nonfarm nonresidential,Owner Occupied Nonfarm Nonresidential,0.0,2025,48.0,0.0,0.0,0.0,0.0,-0.12
+other nonfarm nonresidential,Other Nonfarm Nonresidential,0.0,2025,35.0,0.0,0.0,0.0,0.0,0.0
+commercial and industrial loans,Commercial and Industrial Loans,0.6,2025,71.0,0.6,1.04,0.47,0.09,-0.24
+loans to individuals,Loans to Individuals,29.21,2025,,29.21,29.11,31.95,26.02,20.22
+credit card plans,Credit Card Plans,6.38,2025,86.0,6.38,12.47,14.82,12.74,
+non-depository other & muni loans,"Non-Depository, Other & Muni Loans",0.0,2025,48.0,0.0,0.0,0.0,0.0,0.0
+lease financing,Lease Financing,0.0,2021,96.0,,,,,0.0
+loans to finance comml real estate,Loans to Finance Comml Real Estate,0.0,2025,90.0,0.0,0.0,0.0,0.0,0.0
+1-4 family construction,1-4 Family Construction,6.01,2025,,6.01,6.45,7.69,10.21,11.94
+other const & land development,Other Const & Land Development,28.58,2025,,28.58,32.77,35.95,36.93,14.39
+other non-farm non-residential,Other Non-Farm Non-Residential,107.52,2025,,107.52,103.68,109.09,128.02,52.33
+financial institution loans,Financial Institution Loans,0.01,2025,,0.01,0.01,0.02,0.08,0.17
+commercial & industrial loans,Commercial & Industrial Loans,95.08,2025,,95.08,92.31,101.92,103.47,63.42
+credit card loans,Credit Card Loans,0.71,2025,,0.71,0.75,0.78,0.23,0.07
+auto loans,Auto Loans,7.86,2025,,7.86,7.75,8.5,5.35,8.61
+municipal loans,Municipal Loans,7.05,2025,,7.05,7.96,7.94,4.69,1.99
+non-depository and other,Non-Depository and Other,37.69,2025,,37.69,28.72,22.63,4.84,0.48
+lease financing receivables,Lease Financing Receivables,3.51,2025,,3.51,3.34,3.46,2.28,0.19
+leases to individuals,Leases to Individuals,0.0,2025,,0.0,0.0,0.0,0.0,0.0
+all other leases,All Other Leases,3.17,2025,,3.17,2.96,3.05,2.55,0.0
+loans to finance comml real est,Loans to Finance Comml Real Est,0.02,2025,21.0,0.02,0.02,0.0,0.0,0.33
+foreign office loans & leases,Foreign Office Loans & Leases,0.34,2025,,0.34,0.34,0.21,0.84,0.0
+loans & lease commitments,Loans & Lease Commitments,6.01,2025,7.0,6.01,4.95,6.0,13.09,2.58
+officer shareholder loans,"Officer, Shareholder Loans",0.0,2025,22.0,0.0,0.0,0.0,0.0,1.3
+officer shareholder loans to assets,"Officer, Shareholder Loans to Assets",0.0,2025,22.0,0.0,0.0,0.0,0.0,0.68
+1-4 family,1-4 Family,0.0,2025,22.0,0.0,0.0,0.0,0.0,0.0
+subtotal,Subtotal,0.0,2025,17.0,0.0,0.0,0.0,0.0,0.0
+direct and indirect inv,Direct and Indirect Inv,0.0,2025,73.0,0.0,0.0,0.0,0.0,0.0
+total,Total,100.0,2025,99.0,100.0,100.0,100.0,100.0,100.0
+mortgage servicing w recourse,Mortgage Servicing w/ Recourse,0.0,2025,71.0,0.0,0.0,0.0,0.76,
+mortgage servicing wo recourse,Mortgage Servicing w/o Recourse,6.67,2025,71.0,6.67,6.09,3.54,0.0,
+other financial assets,Other Financial Assets,29.47,2025,94.0,29.47,19.35,3.7,4.97,
+re loans in foreign offices,RE Loans in Foreign Offices,2.43,2025,,2.43,2.58,4.4,0.0,0.0
+loans to foreign governments,Loans to Foreign Governments,0.0,2025,,0.0,0.0,0.0,0.0,0.0
+loans to finance commercial real estate,Loans to Finance Commercial Real Estate,5.23,2025,,5.23,4.7,3.94,1.33,0.12
+non-owner occ commercial real estate,Non-owner OCC Commercial Real Estate,33.46,2025,,33.46,33.34,34.89,35.96,19.49
+memo noo cre 3-year growth rate,Memo: NOO CRE 3-Year Growth Rate,23.57,2025,,23.57,36.65,46.05,54.74,35.84
+total commercial real estate,Total Commercial Real Estate,43.2,2025,,43.2,43.27,44.76,47.91,31.54
+real estate lns-90+ days pd,Real Estate LNS-90+ Days P/D,0.04,2025,68.0,0.04,0.0,0.0,0.0,0.0
+-nonaccrual,-Nonaccrual,0.01,2025,4.0,0.01,0.01,0.01,0.01,0.65
+-total,-Total,0.09,2025,5.0,0.09,0.11,0.14,0.17,0.65
+-30-89 days pd,-30-89 DAYS P/D,0.31,2025,48.0,0.31,0.35,0.38,0.25,0.0
+const & land dev-90+ days pd,Const & Land Dev-90+ Days P/D,0.0,2024,80.0,,0.0,0.0,0.0,0.0
+secured by farmland-90+ day pd,Secured by Farmland-90+ Day P/D,0.0,2025,94.0,0.0,0.0,0.0,0.0,0.0
+1-4 family mtg-90+ days pd,1-4 Family Mtg-90+ Days P/D,0.05,2025,63.0,0.05,0.0,0.0,0.0,0.0
+home equity loans -90+ days pd,Home Equity Loans -90+ Days P/D,0.0,2025,68.0,0.0,0.0,0.0,0.0,0.0
+1-4 family 1st lien lns-90+ days pd,1-4 Family 1st Lien Lns-90+ Days P/D,0.26,2025,80.0,0.26,0.0,0.0,0.0,0.0
+1-4 family jr lien lns-90+ days pd,1-4 Family Jr Lien Lns-90+ Days P/D,0.0,2025,74.0,0.0,0.0,,,
+multifamily loans-90+ days pd,Multifamily Loans-90+ Days P/D,0.0,2025,93.0,0.0,0.0,0.0,0.0,0.0
+lns fin coml re-90+ days pd,LNS Fin Coml RE-90+ Days P/D,0.0,2025,95.0,0.0,0.0,0.0,,0.0
+coml & indust lns-90+ days pd,Coml & Indust LNS-90+ Days P/D,0.0,2025,47.0,0.0,0.0,0.09,0.0,0.0
+loans to individuals-90+ days pd,Loans to Individuals-90+ Days P/D,0.09,2025,72.0,0.09,0.11,0.13,0.16,0.0
+credit card plans-90+ days pd,Credit Card Plans-90+ Days P/D,1.74,2025,88.0,1.74,2.64,3.64,4.24,
+non-depository other and muni-90+ days pd,"Non-depository, Other and Muni-90+ Days P/D",0.0,2025,83.0,0.0,0.0,0.0,,0.0
+total ln&ls-90+ days past due,Total LN&LS-90+ Days Past Due,0.08,2025,73.0,0.08,0.1,0.13,0.16,0.0
+non-cur ln&ls to-acl on ln&ls hfi,Non-Cur LN&LS to-ACL on LN&LS HFI,66.22,2025,63.0,66.22,60.04,49.94,32.1,43.63
+-equity capital,-Equity Capital,0.56,2025,7.0,0.56,0.62,0.8,1.11,3.1
+% total pd ln&ls-incl nonaccrual,% Total P/D LN&LS-Incl Nonaccrual,0.4,2025,6.0,0.4,0.46,0.52,0.43,0.65
+non curr lns+oreo to lns+oreo,Non Curr LNS+OREO to LNS+OREO,0.09,2025,5.0,0.09,0.11,0.14,0.17,0.65
+non curr lns+oreo to t1 cap + acl on ln&ls hfi,Non Curr LNS+OREO to T1 Cap + ACL on LN&LS HFI,0.58,2025,7.0,0.58,0.64,0.81,1.09,3.31
+mod+nonac+re acq to eqcap+acl on ln&ls hfi,Mod+Nonac+RE Acq to Eqcap+ACL on LN&LS HFI,0.06,2025,4.0,0.06,0.07,0.05,,
+non-curr modified debtgr ln&ls,Non-Curr Modified Debt/Gr LN&LS,0.0,2025,17.0,0.0,0.01,0.0,,
+curr+non-curr modifiedgr ln&ls,Curr+Non-Curr Modified/GR LN&LS,0.01,2025,8.0,0.01,0.01,0.0,,
+current modified ln&lstotal ln&ls,Current Modified LN&LS/Total LN&LS,0.0,2025,11.0,0.0,0.0,0.0,,
+rest+nonac+re acq to eqcap+acl on ln&ls hfi,Rest+Nonac+RE Acq to Eqcap+ACL on LN&LS HFI,0.1,2022,3.0,,,,0.1,3.42
+non-curr restruct debtgr ln&ls,Non-Curr Restruct Debt/Gr LN&LS,0.01,2022,42.0,,,,0.01,0.23
+curr+non-curr restructgr ln&ls,Curr+Non-Curr Restruct/GR LN&LS,0.01,2022,20.0,,,,0.01,0.35
+current restruct ln&lstotal ln&ls,Current Restruct LN&LS/Total LN&LS,0.0,2022,19.0,,,,0.0,0.12
+4 fam re in forclosure as % total loans sec 1-,4 Fam RE in Forclosure as % Total Loans Sec 1-,0.0,2025,18.0,0.0,0.0,0.0,0.0,0.0
+gtyd ln&ls 90+ pd  ln&ls 90+ pd,Gtyd LN&LS 90+ P/D / LN&LS 90+ P/D,0.0,2025,57.0,0.0,0.0,0.0,0.0,
+gtyd nonaccrual ln&ls  nonaccrual ln&ls,Gtyd Nonaccrual LN&LS / Nonaccrual LN&LS,0.0,2025,31.0,0.0,0.0,19.17,34.36,9.91
+gtyd ln&ls 30-89 pd  ln&ls 30-89 pd,Gtyd LN&LS 30-89 P/D / LN&LS 30-89 P/D,0.0,2025,35.0,0.0,0.0,0.0,0.0,0.0
+int incaea 1-qtr-ann,Int Inc/AEA (1-Qtr-Ann),8.85,2025,96.0,8.85,9.7,10.7,10.27,3.09
+yoy change,YoY Change,-0.41,2025,0.0,-0.41,-0.47,-0.82,4.59,-0.65
+qoq change,QoQ Change,-0.21,2025,4.0,-0.21,0.31,-0.16,-0.43,-0.73
+int expaea 1-qtr- ann,Int Exp/AEA (1-Qtr- Ann),2.9,2025,88.0,2.9,3.35,3.88,2.63,0.04
+net interest margin 1-qtr-ann,Net Interest Margin (1-Qtr-Ann),5.94,2025,96.0,5.94,6.35,6.83,7.64,3.05
+securities up to 1 year,Securities (Up to 1 Year),0.32,2025,16.0,0.32,0.18,2.14,3.13,0.01
+loans up to 1 year,Loans (Up to 1 Year),1.39,2025,1.0,1.39,1.4,0.76,0.35,8.47
+ibb ffs and reverse repo,"IBB, FFS, and Reverse Repo",9.98,2025,83.0,9.98,6.93,12.33,9.83,38.06
+short-term assets to total assets,Short-Term Assets to Total Assets,11.69,2025,1.0,11.69,8.5,15.22,13.32,46.54
+securities 1-5 yrs,Securities (>1-5 Yrs),0.1,2025,4.0,0.1,0.48,0.04,0.04,1.94
+loans 1-5 yrs,Loans (>1-5 Yrs),40.66,2025,97.0,40.66,50.17,53.69,61.08,14.65
+cmo remic strip mbs  3 yrs,"CMO, REMIC, Strip MBS > 3 Yrs",4.74,2025,68.0,4.74,4.71,0.01,0.03,1.22
+med-term assets to total assets,Med-Term Assets to Total Assets,40.76,2025,96.0,40.76,50.66,53.73,61.12,17.43
+securities  5 yrs,Securities (> 5 Yrs),0.41,2025,7.0,0.41,0.42,0.09,0.02,1.84
+loans  5 yrs,Loans (> 5 Yrs),36.96,2025,95.0,36.96,30.2,27.9,22.88,26.53
+long-term assets to total assets,Long-Term Assets to Total Assets,42.12,2025,85.0,42.12,35.33,28.0,22.93,29.59
+non-maturity deposits,Non-maturity Deposits,82.6,2025,92.0,82.6,81.03,65.98,70.14,81.05
+time deposits up to 1 year,Time Deposits (Up to 1 Year),2.66,2025,6.0,2.66,2.62,10.72,10.59,7.11
+borrowings up to 1 year,Borrowings (Up to 1 Year),0.0,2025,34.0,0.0,0.0,2.12,0.55,0.0
+ffprepos,FFP/Repos,0.0,2025,42.0,0.0,0.0,0.0,0.0,0.0
+sub notes&debentures up to 1 yr,Sub Notes&Debentures (Up to 1 Yr),0.0,2025,97.0,0.0,0.0,0.0,0.0,0.0
+short-term liabilities to total assets,Short-Term Liabilities to Total Assets,85.27,2025,60.0,85.27,83.65,78.82,81.28,88.16
+time deposits  1 yr,Time Deposits (> 1 Yr),0.0,2025,7.0,0.0,0.01,1.77,0.03,0.94
+borrowings 1-5 yrs,Borrowings (>1-5 Yrs),0.0,2025,37.0,0.0,0.0,3.63,4.3,0.0
+sub notes & debentures 1-5 yrs,Sub Notes & Debentures (>1-5 Yrs),0.0,2025,92.0,0.0,0.0,0.0,0.0,0.0
+med-term liabilities to total assets,Med-Term Liabilities to Total Assets,0.0,2025,6.0,0.0,0.01,5.39,4.33,0.94
+borrowings  5 yrs,Borrowings (> 5 Yrs),0.0,2025,54.0,0.0,0.0,0.0,0.0,0.0
+sub notes & debentures  5 yrs,Sub Notes & Debentures (> 5 Yrs),0.0,2025,85.0,0.0,0.0,0.0,0.0,0.0
+long-term liabilities to total assets,Long-Term Liabilities to Total Assets,0.0,2025,47.0,0.0,0.0,0.0,0.0,0.0
+net short-term position up to 1 yr,Net Short-Term Position (Up to 1 Yr),-73.58,2025,1.0,-73.58,-75.15,-63.6,-67.97,-41.62
+net med-term position 1-5 yrs,Net Med-Term Position (>1-5 Yrs),40.76,2025,98.0,40.76,50.65,48.34,56.79,16.49
+net long-term position  5 yrs,Net Long-Term Position (> 5 Yrs),42.12,2025,85.0,42.12,35.33,28.0,22.93,29.59
+afs sec unrl app dep to t1 cap,AFS Sec Unrl App (Dep) to T1 Cap,0.24,2025,91.0,0.24,-0.22,-0.03,-0.1,-0.27
+htm sec unrl app dep to t1 cap,HTM Sec Unrl App (Dep) to T1 Cap,0.0,2025,90.0,0.0,0.0,0.0,0.0,0.0
+afshtm unrl app dep to t1 cap,AFS/HTM Unrl App (Dep) to T1 Cap,0.24,2025,95.0,0.24,-0.22,-0.03,-0.1,-0.27
+unrl gl on htm in aoci to t1 cap,Unrl G/L on HTM in AOCI to T1 Cap,0.0,2025,93.0,0.0,0.0,0.0,0.0,0.0
+afs unrl app dep to afs amt cost,AFS Unrl App (Dep) to AFS Amt Cost,0.54,2025,94.0,0.54,-0.52,-0.17,-0.41,-0.41
+afshtm unrl app dep to amt cost,AFS/HTM Unrl App (Dep) to Amt Cost,0.54,2025,97.0,0.54,-0.52,-0.17,-0.41,-0.41
+afs fv to total assets,AFS FV to Total Assets,5.58,2025,9.0,5.58,5.78,2.27,3.22,5.85
+htm amt cost to total assets,HTM Amt Cost to Total Assets,0.0,2025,27.0,0.0,0.0,0.0,0.0,0.0
+afshtm to total assets,AFS/HTM to Total Assets,5.58,2025,4.0,5.58,5.78,2.27,3.22,5.85
+us treas & govt agencies,US Treas & Govt Agencies,3.87,2025,31.0,3.87,6.23,15.57,24.58,0.0
+pass-through mbs,Pass-Through MBS,-0.12,2025,93.0,-0.12,-2.01,-1.17,-10.09,-0.3
+cmo & remic mbs,CMO & REMIC MBS,0.65,2025,96.0,0.65,-0.09,-15.08,-14.65,-2.33
+commercial mbs,Commercial MBS,0.0,2025,92.0,0.0,0.0,0.0,0.0,0.0
+asset backed securities,Asset Backed Securities,0.9,2025,79.0,0.9,0.0,0.0,0.0,0.0
+structured financial products,Structured Financial Products,0.0,2025,40.0,0.0,0.0,0.0,0.0,0.0
+other domestic debt sec,Other Domestic Debt Sec,-1.09,2025,63.0,-1.09,-2.9,-9.29,-7.99,2.84
+tot afshtm unrl app dep to t1 cap,Tot AFS/HTM Unrl App (Dep) to T1 Cap,0.24,2025,95.0,0.24,-0.22,-0.03,-0.1,-0.27
+us treasury & agencies,US Treasury & Agencies,-0.13,2025,70.0,-0.13,-2.35,0.04,-0.03,
+tot afshtm unrl app dep to ac,Tot AFS/HTM Unrl App (Dep) to AC,0.54,2025,97.0,0.54,-0.52,-0.17,-0.41,-0.41
+int rate cont not amt % of assets,Int Rate Cont Not Amt % of Assets,43.55,2025,88.0,43.55,44.79,45.99,40.04,0.0
+mortgage servicing fv % of assets,Mortgage Servicing (FV) % of Assets,0.08,2025,66.0,0.08,0.08,0.04,0.01,0.13
+structured notes % of assets,Structured Notes % of Assets,0.0,2025,78.0,0.0,0.0,0.0,0.0,0.0
+mortgage loans & pass thrus,Mortgage Loans & Pass Thrus,0.75,2025,3.0,0.75,0.41,0.33,0.3,3.37
+loans & securities over 15 years,Loans & Securities Over 15 Years,2.08,2025,65.0,2.08,0.64,0.48,0.74,18.52
+loans & securities 5-15 years,Loans & Securities 5-15 Years,34.66,2025,99.0,34.66,29.59,27.19,21.89,8.01
+other loans and securities,Other Loans and Securities,79.1,2025,92.0,79.1,82.44,84.28,87.2,50.07
+total loans & securities over 15 years,Total Loans & Securities Over 15 Years,2.7,2025,14.0,2.7,0.94,0.8,0.98,18.96
+cmos total,CMO'S Total,4.74,2025,54.0,4.74,4.71,0.01,0.03,2.06
+avg life over 3 years,Avg Life Over 3 Years,4.74,2025,68.0,4.74,4.71,0.01,0.03,1.22
+loanssecurities over 3 year,Loans/Securities Over 3 Year,69.3,2025,98.0,69.3,69.17,64.32,65.05,35.49
+liabilities over 3 year,Liabilities Over 3 Year,0.0,2025,8.0,0.0,0.0,0.0,0.0,0.24
+net over 3 year position,Net Over 3 Year Position,-13.3,2025,82.0,-13.3,-11.86,-1.67,-5.09,-45.55
+loanssecurities over 1 year,Loans/Securities Over 1 Year,82.88,2025,97.0,82.88,85.98,81.73,84.05,47.02
+liabilities over 1 year,Liabilities Over 1 Year,0.0,2025,6.0,0.0,0.01,5.39,4.33,0.94
+net over 1 year position,Net Over 1 Year Position,82.88,2025,98.0,82.88,85.98,76.34,79.72,46.08
+non-maturity deps % long assets,Non-Maturity Deps % Long Assets,119.2,2025,13.0,119.2,117.15,102.59,107.82,228.35
+structured notes,Structured Notes,0.0,2025,78.0,0.0,0.0,0.0,0.0,0.0
+mortgage servicing fv,Mortgage Servicing (FV),0.62,2025,64.0,0.62,0.56,0.3,0.08,1.39
+liquid assets fv % total assets,Liquid Assets FV % Total Assets,17.19,2025,22.0,17.19,14.27,14.93,13.75,44.31
+cash & due from banks,Cash & Due From Banks,1.63,2025,95.0,1.63,1.56,0.33,0.7,0.4
+afs sec fair value,AFS Sec Fair Value,5.58,2025,9.0,5.58,5.78,2.27,3.22,5.85
+htm sec fair value,HTM Sec Fair Value,0.0,2025,27.0,0.0,0.0,0.0,0.0,0.0
+fed funds sold & resales,Fed Funds Sold & Resales,0.0,2025,66.0,0.0,0.0,0.0,0.0,0.0
+wholesale funding % total assets,Wholesale Funding % Total Assets,3.01,2025,22.0,3.01,2.49,18.88,16.1,0.0
+fed funds purch & repos,Fed Funds Purch & Repos,0.0,2025,42.0,0.0,0.0,0.0,0.0,0.0
+fhlb advances,FHLB Advances,0.0,2025,34.0,0.0,0.0,0.0,0.0,0.0
+other borrowings,Other Borrowings,0.0,2025,37.0,0.0,0.0,5.74,4.85,0.0
+brokered deposits,Brokered Deposits,3.01,2025,47.0,3.01,2.49,13.13,11.25,0.0
+liq assets less wholesle funding,Liq Assets Less Wholesle Funding,14.18,2025,50.0,14.18,11.79,-3.95,-2.35,44.31
+liq assets less wholesle fund1yr,Liq Assets Less Wholesle Fund<1YR,14.61,2025,45.0,14.61,11.79,1.43,1.95,44.31
+memoliq asstshtm ac - pldg secta,Memo:Liq Assts(HTM AC) - Pldg Sec/TA,16.64,2025,66.0,16.64,13.82,14.38,13.75,44.31
+time deposits  250m,Time Deposits > $250M,0.06,2025,7.0,0.06,0.09,0.09,0.24,4.32
+non-retirement deposits  250m,Non-retirement Deposits > $250M,14.91,2025,7.0,14.91,10.53,8.83,12.6,40.13
+u.s. govt deposits domestic,U.S. Govt Deposits (Domestic),0.0,2025,55.0,0.0,0.0,0.0,0.0,0.0
+states & political deposits domestic,States & Political Deposits (Domestic),0.14,2025,12.0,0.14,0.1,0.33,0.47,3.97
+sweep deposits not brokered,Sweep Deposits (Not Brokered),2.13,2025,40.0,2.13,0.84,4.38,5.73,0.0
+reciprocal deposits,Reciprocal Deposits,2.13,2025,38.0,2.13,0.84,4.17,5.73,0.0
+reciprocal brokered deposits,Reciprocal Brokered Deposits,0.0,2025,85.0,0.0,0.0,0.0,0.0,0.0
+int expenseavg assets,Int Expense/Avg Assets,2.79,2025,87.0,2.79,3.22,3.78,2.56,0.04
+int expenseavg earn assets,Int Expense/Avg Earn Assets,2.9,2025,88.0,2.9,3.35,3.88,2.63,0.04
+total interest-bearing deposits,Total Interest-Bearing Deposits,3.28,2025,85.0,3.28,3.82,4.28,2.91,0.09
+savings & mmda,Savings & MMDA,3.56,2025,94.0,3.56,4.0,4.53,2.87,0.03
+borrowed money,Borrowed Money,5.71,2025,90.0,5.71,6.4,6.7,5.11,
+memo nonintbearing depstotal assets,Memo: NonIntBearing Deps/Total Assets,0.29,2025,7.0,0.29,0.4,0.24,1.02,41.89
+borrowings  1 year,Borrowings > 1 Year,0.0,2025,24.0,0.0,0.0,3.63,4.3,0.0
+brokered deps  1 year,Brokered Deps > 1 Year,0.43,2025,73.0,0.43,0.0,1.76,0.0,0.0
+net non core fund dep 250m,Net Non Core Fund Dep $250M,-8.17,2025,9.0,-8.17,-4.97,7.87,7.47,-61.29
+total assets 1 yr,Total Assets (1 Yr),49.8,2025,95.0,49.8,29.19,163.75,5123.64,16.7
+loans & leases hfi 1 yr,Loans & Leases HFI (1 Yr),71.52,2025,95.0,71.52,46.1,1550.06,294.27,-20.81
+total deposits 1 yr,Total Deposits (1 Yr),52.67,2025,97.0,52.67,37.75,156.25,4634.69,17.95
+loan growth less dep growth 1 yr,Loan Growth Less Dep Growth (1 Yr),18.85,2025,95.0,18.85,8.36,1393.82,-4340.42,-38.76
+wholesale funding 1 yr,Wholesale Funding (1 Yr),81.44,2025,90.0,81.44,-82.99,209.24,,
+total assets 2 yr,Total Assets (2 Yr),93.52,2025,97.0,93.52,240.74,13677.1,5995.84,29.87
+loans & leases hfi 2 yr,Loans & Leases HFI (2 Yr),150.59,2025,96.0,150.59,2310.76,6405.63,212.21,-16.78
+total deposits 2 yr,Total Deposits (2 Yr),110.29,2025,97.0,110.29,252.97,12032.45,5484.69,32.09
+loan growth less dep growth 2 yr,Loan Growth Less Dep Growth (2 Yr),40.3,2025,96.0,40.3,2057.79,-5626.82,-5272.47,-48.86
+wholesale funding 2 yr,Wholesale Funding (2 Yr),-69.13,2025,9.0,-69.13,-47.38,,,
+total assets 3 yr,Total Assets (3 Yr),410.41,2025,99.0,410.41,17698.81,15977.51,6683.93,35.91
+loans & leases hfi 3 yr,Loans & Leases HFI (3 Yr),4034.93,2025,99.0,4034.93,9404.78,5051.69,228.12,-13.78
+total deposits 3 yr,Total Deposits (3 Yr),438.87,2025,99.0,438.87,16611.89,14210.54,6153.86,38.64
+loan growth less dep growth 3 yr,Loan Growth Less Dep Growth (3 Yr),3596.0,2025,99.0,3596.0,-7207.0,-9159.0,-5926.0,-52.0
+wholesale funding 3 yr,Wholesale Funding (3 Yr),-4.53,2025,46.0,-4.53,,,,
+memonet loans & leases to deposits,Memo:Net Loans & Leases to Deposits,92.54,2025,81.0,92.54,97.57,104.67,103.86,55.25
+pass-through mtg backed secs,Pass-Through Mtg Backed Secs,5.46,2025,14.0,5.46,3.25,4.02,0.55,22.41
+cmo & remic mtg backed secs,CMO & REMIC Mtg Backed Secs,84.89,2025,98.0,84.89,78.63,0.43,0.88,35.22
+commercial mtg back secs,Commercial Mtg Back Secs,0.0,2025,15.0,0.0,0.0,0.0,0.0,0.0
+other domestic debt secs,Other Domestic Debt Secs,0.01,2025,30.0,0.01,0.17,0.54,1.02,32.95
+inv mut fnd & oth mktbl,Inv Mut Fnd & Oth Mktbl,0.1,2025,60.0,0.1,3.35,0.97,2.18,0.0
+govt agency mtg back secs,Govt Agency Mtg Back Secs,40.58,2025,19.0,40.58,35.0,0.74,0.37,37.37
+other mtg backed secs nongovt,Other Mtg Backed Secs (NonGovt),0.0,2025,58.0,0.0,0.0,0.0,0.0,0.0
+asset backed sec & stru fin pro,Asset Backed Sec & Stru Fin Pro,0.4,2025,39.0,0.4,0.0,0.0,0.0,0.0
+memo stru fin pro govt gty,Memo: Stru Fin Pro (Govt Gty),0.0,2025,57.0,0.0,0.0,,,
+other domestic & foreign debt sec,Other Domestic & Foreign Debt Sec,0.0,2025,26.0,0.0,0.07,0.09,0.26,21.37
+memo marketable eq sec at fv,Memo: Marketable Eq Sec at FV,0.04,2025,51.0,0.04,1.43,0.16,0.56,0.0
+total sec to tier 1 capital,Total Sec to Tier 1 Capital,44.92,2025,4.0,44.92,42.75,16.59,25.84,64.84
+pledged securities to tot sec,Pledged Securities to Tot Sec,9.8,2025,6.0,9.8,7.66,23.84,0.0,0.0
+pledged loans to total loans,Pledged Loans to Total Loans,3.25,2025,3.0,3.25,0.79,8.84,6.71,24.74
+pledged assets to tot assets,Pledged Assets to Tot Assets,3.12,2025,0.0,3.12,1.1,7.83,5.66,12.36
+debt sec  1 yr to tot securities,Debt Sec < 1 Yr to Tot Securities,0.0,2025,7.0,0.0,0.0,0.0,0.0,0.14
+debt sec  1yr to total assets,Debt Sec < 1Yr to Total Assets,0.0,2025,8.0,0.0,0.0,0.0,0.0,0.01
+debt sec  1 yr to t1 capital,Debt Sec < 1 Yr to T1 Capital,0.0,2025,8.0,0.0,0.0,0.0,0.0,0.09
+net loans & leases x,Net Loans & Leases (x),6.09,2025,5.6,6.09,5.6,5.81,,4.72
+com re & related ventures,Com RE & Related Ventures,0.42,2025,0.59,0.42,0.59,0.76,,188.29
+dividends,Dividends,0.0,2025,0.0,0.0,0.0,0.0,,0.0
+dividends to net operating income,Dividends to Net Operating Income,0.0,2025,0.0,0.0,0.0,0.0,,0.0
+bank eq cap + min int to assets,Bank Eq Cap + Min Int to Assets,12.95,2025,14.59,12.95,14.59,14.14,,10.44
+total equity capital,Total Equity Capital,32.97,2025,33.28,32.97,33.28,188.72,,5.18
+equity growth less asst growth,Equity Growth Less Asst Growth,-16.83,2025,4.09,-16.83,4.09,24.97,,-11.51
+mortgage servicing rights,Mortgage Servicing Rights,0.59,2025,0.53,0.59,0.53,0.29,,1.2
+goodwill,Goodwill,0.48,2025,0.64,0.48,0.64,0.85,,0.0
+all other intangibles,All Other Intangibles,4.45,2025,4.75,4.45,4.75,1.39,,0.67
+total intangibles,Total Intangibles,5.53,2025,5.92,5.53,5.92,2.53,,1.87
+com equity tier 1 cap ratio,Com Equity Tier 1 Cap Ratio,16.4376,2025,17.2668,16.4376,17.2668,17.3117,,
+tier 1 capital ratio,Tier 1 Capital Ratio,16.4376,2025,17.2668,16.4376,17.2668,17.3117,,
+perpetual preferred,Perpetual Preferred,0.0,2022,0.0,,,,0.0,
++ common stock,+ Common Stock,0.0,2022,0.0,,,,0.0,
++ surplus,+ Surplus,2971987.0,2022,1097431.0,,,,2971987.0,
++ retained earnings,+ Retained Earnings,431383.0,2022,81938.0,,,,431383.0,
++ accum other comp income,+ Accum Other Comp Income,-657.0,2022,-803.0,,,,-657.0,
++ other equity capital comp,+ Other Equity Capital Comp,0.0,2022,0.0,,,,0.0,
+total bank equity capital,Total Bank Equity Capital,3402713.0,2022,1178566.0,,,,3402713.0,
+minority interest cons subs,Minority Interest Cons Subs,0.0,2022,0.0,,,,0.0,
+balance at beginning of period,Balance at Beginning of Period,1178565.0,2022,18226.0,,,,1178565.0,
++ net income,+ Net Income,349446.0,2022,81938.0,,,,349446.0,
++ sales or purchase of capital,+ Sales or Purchase of Capital,0.0,2022,0.0,,,,0.0,
++ merger & absorptions,+ Merger & Absorptions,0.0,2022,6033.0,,,,0.0,
++ restate due to acctg error&chg,+ Restate due to Acctg Error&Chg,0.0,2022,0.0,,,,0.0,
++ trans with parent,+ Trans with Parent,1874556.0,2022,1073172.0,,,,1874556.0,
+- dividends,- Dividends,0.0,2022,0.0,,,,0.0,
++ other comprehensive income,+ Other Comprehensive Income,147.0,2022,-803.0,,,,147.0,
+balance at end of period,Balance at End of Period,3402714.0,2022,1178566.0,,,,3402714.0,
++ all other intangibles,+ All Other Intangibles,47316.0,2022,4651.0,,,,47316.0,
++ goodwill,+ Goodwill,28935.0,2022,11247.0,,,,28935.0,
+average total consolidated assets,Average Total Consolidated Assets,22345039.0,2022,7632826.0,,,,22345039.0,
+less ded from cet1 cap & add t1c,Less: Ded from CET1 Cap & add T1C,71754.0,2022,17345.0,,,,71754.0,
+less other deductions,Less: Other Deductions,0.0,2022,0.0,,,,0.0,
+total assets for leverage ratio,Total Assets for Leverage Ratio,22273285.0,2022,7615481.0,,,,22273285.0,
+common stock plus related surplus,Common Stock Plus Related Surplus,4378893.0,2025,,4378893.0,3640462.0,2971987.0,1097431.0,
+accum other comprehensive inc aoci,Accum Other Comprehensive Inc (AOCI),10339.0,2025,,10339.0,-9061.0,-657.0,-803.0,
+common equity t1 minority interest,Common Equity T1 Minority Interest,0.0,2025,,0.0,0.0,0.0,0.0,
+common equity t1 cap before adjded,Common Equity T1 Cap Before Adj/Ded,6030421.0,2025,,6030421.0,4535203.0,3402713.0,1178566.0,
+less goodwill,Less: Goodwill,28100.0,2025,,28100.0,28383.0,28680.0,11247.0,
+less intangible assets,Less: Intangible Assets,202353.0,2025,,202353.0,162764.0,39326.0,3391.0,
+less dta nol & tax credit only,Less: DTA (NOL & Tax Credit Only),0.0,2025,,0.0,580.0,3748.0,2707.0,
+aoci-related adjustments-opt out,AOCI-Related Adjustments-Opt Out,10339.0,2025,,10339.0,-9061.0,-657.0,-803.0,
+oth ded add cet1 bef threshold ded,Oth Ded (add) CET1 bef threshold ded,0.0,2025,,0.0,0.0,0.0,0.0,
+subtotal before threshold limits,Subtotal before Threshold Limits,5789629.0,2025,,5789629.0,4352537.0,3331616.0,1162024.0,
+less tot sig inv msas dta  limit,"Less: Tot Sig Inv, MSAs, DTA  > Limit",0.0,2025,,0.0,0.0,0.0,0.0,
+less ded due to insuff t1 and t2 cap,Less: Ded due to insuff T1 and T2 Cap,0.0,2025,,0.0,0.0,0.0,0.0,
+total adj and ded for cet1 capital,Total Adj and Ded for CET1 Capital,0.0,2025,,0.0,0.0,0.0,0.0,
+common equity tier 1 capital,Common Equity Tier 1 Capital,5789629.0,2025,,5789629.0,4352537.0,3331616.0,1162024.0,
+2% category,2% Category,0.0,2025,,0.0,0.0,0.0,0.0,
+4% category,4% Category,0.0,2025,,0.0,0.0,0.0,0.0,
+20% category,20% Category,0.0,2025,,0.0,0.0,0.0,0.0,
+50% category,50% Category,0.0,2025,,0.0,0.0,0.0,0.0,
+100% category,100% Category,197943.0,2025,,197943.0,239081.0,403377.0,1115.0,
+150% category,150% Category,0.0,2025,,0.0,0.0,0.0,0.0,
+250% category,250% Category,150510.0,2025,,150510.0,105263.0,90365.0,45815.0,
+300% category,300% Category,0.0,2025,,0.0,0.0,0.0,0.0,
+400% category,400% Category,0.0,2025,,0.0,0.0,0.0,0.0,
+600% category,600% Category,0.0,2025,,0.0,0.0,0.0,0.0,
+1250% category,1250% Category,0.0,2025,,0.0,0.0,0.0,0.0,
+other risk-weighting app categories,Other Risk-Weighting App Categories,2211.0,2025,,2211.0,2165.0,2120.0,2077.0,
+tot rwa securitization exp ssfa mthd,Tot RWA Securitization Exp SSFA Mthd,437.0,2025,,437.0,978.0,18640.0,0.0,
+total rwa securitization exp gross-up,Total RWA Securitization Exp Gross-Up,0.0,2025,,0.0,0.0,0.0,0.0,
+on-balance sheet risk weighted assets,On-Balance Sheet Risk Weighted Assets,35017500.0,2025,,35017500.0,24954891.0,18822824.0,7971840.0,
+memo - 0% category - ,Memo - 0% Category - $,0.0,2025,,0.0,0.0,34370.0,29804.0,
+10% category,10% Category,0.0,2025,,0.0,0.0,0.0,0.0,
+625% category,625% Category,0.0,2025,,0.0,0.0,0.0,0.0,
+937.5% category,937.5% Category,0.0,2025,,0.0,0.0,0.0,0.0,
+1250% category securitization exp,1250% Category Securitization Exp,0.0,2025,,0.0,0.0,0.0,0.0,
+oth risk-weighting app categories,Oth Risk-Weighting App Categories,0.0,2025,,0.0,0.0,0.0,0.0,
+tot deriv off-bs and oth - risk wght,"Tot Deriv, Off-BS and Oth - Risk Wght",204423.0,2025,,204423.0,252729.0,422017.0,1115.0,
+standardized market risk weighted assets,Standardized Market Risk Weighted Assets,0.0,2025,,0.0,0.0,0.0,0.0,
+risk-weighted asset before ded,Risk-Weighted Asset Before Ded,35221924.0,2025,,35221924.0,25207621.0,19244841.0,7972956.0,
+- excess adjusted acl on ln&ls loss,- Excess Adjusted ACL on LN&LS Loss,0.0,2025,,0.0,0.0,0.0,0.0,
+- allocated transfer risk reserve,- Allocated Transfer Risk Reserve,0.0,2025,,0.0,0.0,0.0,0.0,
+total risk weighted assets,Total Risk Weighted Assets,35221924.0,2025,,35221924.0,25207621.0,19244841.0,7972956.0,
+otc contracts total,OTC Contracts Total,1244000.0,2025,,1244000.0,222000.0,10941000.0,3501000.0,
+interest rate,Interest Rate,18505000.0,2025,,18505000.0,13485000.0,0.0,0.0,
+centrally clreared contracts total,Centrally Clreared Contracts Total,18505000.0,2025,,18505000.0,13485000.0,0.0,0.0,
+net inc attrib min ints,Net Inc Attrib Min Ints,0.0,2025,88.0,0.0,0.0,0.0,0.0,0.0
+earnings coverage of net loss x,Earnings Coverage of Net Loss (X),52.74,2025,85.0,52.74,22.37,19.09,7.23,7.83
+retain earns to avg total equity,Retain Earns to Avg Total Equity,13.79,2025,94.0,13.79,12.02,16.14,11.08,3.56

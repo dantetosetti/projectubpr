@@ -1,0 +1,56 @@
+0,1,2,3,4,5,6
+"3/9/26, 9:20 AM",,Print UBPR Report - FFIEC Central Data Repository's Public Data Distribution,,,,
+"FDIC Certificate # 26881
+FRB District/ID_RSSD 12 / 962966",,"SOFI BANK, NATIONAL ASSOCIATION; COTTONWOOD HEIGHTS, UT",,,Capital Analysis-c,
+"OCC Charter # 20862
+County: SALT LAKE",,Capital Analysis--Page 11B,,,03/09/2026 9:18:17 AM,
+Public Report,,,,,,
+,12/31/2025,12/31/2024,12/31/2023,12/31/2022,12/31/2021,
+Risk Weighted Assets,,,,,,
+On BS Assets and Securitization Exp,,,,,,
+2% Category,0,0,0,0,,N/A
+4% Category,0,0,0,0,,N/A
+20% Category,"426,678","313,829","55,351","50,141",,N/A
+50% Category,"84,098","19,051","18,587","13,047",,N/A
+100% Category,"33,125,196","23,865,806","18,256,569","7,841,124",,N/A
+150% Category,"51,023","42,042","40,968","19,637",,N/A
+250% Category,"150,510","105,263","90,365","45,815",,N/A
+300% Category,0,0,0,0,,N/A
+400% Category,0,0,0,0,,N/A
+600% Category,0,0,0,0,,N/A
+1250% Category,0,0,0,0,,N/A
+Other Risk-Weighting App Categories,"2,211","2,165","2,120","2,077",,N/A
+Tot RWA Securitization Exp SSFA Mthd,"1,177,785","606,736","358,864",0,,N/A
+Total RWA Securitization Exp Gross-Up,0,0,0,0,,N/A
+On-Balance Sheet Risk Weighted Assets,"35,017,500","24,954,891","18,822,824","7,971,840",,N/A
+Memo - 0% Category - $,"6,019,191","3,013,464","3,419,710","998,379",,N/A
+Off BS/Oth Items Subj to Risk Weighting,,,,,,
+2% Category,0,0,0,0,,N/A
+4% Category,"6,043","12,670",0,0,,N/A
+10% Category,0,0,0,0,,N/A
+20% Category,0,0,0,0,,N/A
+50% Category,0,0,0,0,,N/A
+100% Category,"197,943","239,081","403,377","1,115",,N/A
+150% Category,0,0,0,0,,N/A
+625% Category,0,0,0,0,,N/A
+937.5% Category,0,0,0,0,,N/A
+1250% Category,0,0,0,0,,N/A
+1250% Category Securitization Exp,0,0,0,0,,N/A
+Oth Risk-Weighting App Categories,0,0,0,0,,N/A
+Tot RWA Securitization Exp SSFA Mthd,437,978,"18,640",0,,N/A
+Total RWA Securitization Exp Gross-Up,0,0,0,0,,N/A
+"Tot Deriv, Off-BS and Oth - Risk Wght","204,423","252,729","422,017","1,115",,N/A
+Memo - 0% Category - $,0,0,"34,370","29,804",,N/A
+Standardized Market Risk Weighted Assets,0,0,0,0,,N/A
+Risk-Weighted Asset Before Ded,"35,221,924","25,207,621","19,244,841","7,972,956",,N/A
+- Excess Adjusted ACL on LN&LS Loss,0,0,0,0,,N/A
+- Allocated Transfer Risk Reserve,0,0,0,0,,N/A
+Total Risk Weighted Assets,"35,221,924","25,207,621","19,244,841","7,972,956",,N/A
+Current Credit Exposure All Derivatives,"58,560","250,209",585,"11,379",,N/A
+Derivatives Notional Prin Amounts,,,,,,
+OTC Contracts Total,"1,244,000","222,000","10,941,000","3,501,000",,N/A
+Interest Rate,"1,244,000","222,000","10,941,000","3,501,000",,N/A
+All Other,0,0,0,0,,N/A
+Centrally Clreared Contracts Total,"18,505,000","13,485,000",0,0,,N/A
+Interest Rate,"18,505,000","13,485,000",0,0,,N/A
+All Other,0,0,0,0,,N/A

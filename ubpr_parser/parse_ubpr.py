@@ -108,7 +108,7 @@ def parse_ubpr(pdf_path: str, output_dir: str | None = None) -> int:
     # pages="all" reads every page; Camelot detects table regions on each page
     # and returns a TableList of Table objects (each has a .df pandas DataFrame)
     import camelot
-    tables = camelot.read_pdf(pdf_path, pages="all")
+    tables = camelot.read_pdf(pdf_path, pages="all", flavor="stream")
 
     n_tables = len(tables)
     if n_tables == 0:

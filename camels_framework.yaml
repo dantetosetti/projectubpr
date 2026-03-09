@@ -8,6 +8,12 @@ camels_framework:
     It does not assign an official regulatory CAMELS rating. Composite conclusions
     should reflect judgment and not a simple average of component scores.
 
+  disclaimer: >
+    This assessment is based solely on publicly available information (e.g., UBPR/Call Report data)
+    and is for analytical use only. It is not an accurate reflection of actual or current CAMELS
+    ratings. Official CAMELS ratings are confidential and are derived from both public and nonpublic
+    supervisory information; this system does not have access to and does not replicate those ratings.
+
   scoring_scale:
     1: "Strong"
     2: "Satisfactory"

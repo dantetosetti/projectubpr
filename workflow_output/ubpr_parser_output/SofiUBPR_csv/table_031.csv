@@ -1,0 +1,49 @@
+0,1,2,3,4,5,6,7,8,9,10,11,12
+"3/9/26, 9:20 AM",Print UBPR Report - FFIEC Central Data Repository's Public Data Distribution,,,,,,,,,,,
+"FDIC Certificate # 26881
+FRB District/ID_RSSD 12 / 962966",,"SOFI BANK, NATIONAL ASSOCIATION; COTTONWOOD HEIGHTS, UT",,,,,,,,,Fiduciary Services-b,
+"OCC Charter # 20862
+County: SALT LAKE",,Fiduciary & Related Services--Page 1A,,,,,,,,03/09/2026 9:18:17 AM,,
+Public Report,,,,,,,,,,,,
+,,12/31/2025,,,,09/30/2025,,,,12/31/2024,,
+Gross Fiduciary Losses - Managed,($000),%Rev,,PCT,($000),%Rev,,PCT,($000),%Rev,,PCT
+Personal Trust and Agency,N/A,N/A,0.19,N/A,N/A,N/A,0.39,N/A,N/A,N/A,0.42,N/A
+EB & Retirement Related Trust & Agency,N/A,N/A,0.05,N/A,N/A,N/A,0.00,N/A,N/A,N/A,0.04,N/A
+Inv Mgmt & Inv Advisory Agency,N/A,N/A,0.04,N/A,N/A,N/A,0.00,N/A,N/A,N/A,0.10,N/A
+Other Fiduciary,N/A,N/A,0.38,N/A,N/A,N/A,0.00,N/A,N/A,N/A,0.29,N/A
+Total Gross Managed Losses,N/A,N/A,0.12,N/A,N/A,N/A,0.25,N/A,N/A,N/A,0.23,N/A
+Gross Fiduciary Losses - Non Managed,,,,,,,,,,,,
+Personal Trust & Agency,N/A,N/A,0.00,N/A,N/A,N/A,0.00,N/A,N/A,N/A,0.00,N/A
+EB & Retirement Related Trust & Agency,N/A,N/A,0.01,N/A,N/A,N/A,0.00,N/A,N/A,N/A,0.01,N/A
+Inv Mgmt & Inv Advisory Agency,N/A,N/A,0.00,N/A,N/A,N/A,0.00,N/A,N/A,N/A,0.00,N/A
+Other Fiduciary,N/A,N/A,0.14,N/A,N/A,N/A,0.00,N/A,N/A,N/A,0.12,N/A
+Total Gross Non Managed Losses,N/A,N/A,0.03,N/A,N/A,N/A,0.00,N/A,N/A,N/A,0.03,N/A
+Net Fiduciary Losses - ALL,,,,,,,,,,,,
+Personal Trust and Agency,N/A,N/A,0.17,N/A,N/A,N/A,0.39,N/A,N/A,N/A,0.38,N/A
+EB & Retirement Related Trust & Agency,N/A,N/A,0.08,N/A,N/A,N/A,0.00,N/A,N/A,N/A,0.06,N/A
+Inv Mgmt & Inv Advisory Agency,N/A,N/A,0.05,N/A,N/A,N/A,0.00,N/A,N/A,N/A,0.09,N/A
+Other Fiduciary,N/A,N/A,0.48,N/A,N/A,N/A,0.00,N/A,N/A,N/A,0.60,N/A
+Total Net Losses,N/A,N/A,0.15,N/A,N/A,N/A,0.25,N/A,N/A,N/A,0.26,N/A
+Corporate Trust and Agency,($000),#ISS,%Change,,($000),#ISS,%Change,,($000),#ISS,%Change,
+Corporate and Muni Trusteeships,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Issues in Default,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+All Other Corporate,,N/A,N/A,,,N/A,N/A,,,N/A,N/A,
+Managed Assets in Fiduciary Accts,($000),%Total,%Change,,($000),%Total,%Change,,($000),%Total,%Change,
+Noninterest-Bearing Deposits,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Interest-Bearing Deposits,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+U.S. Treasury & Agency,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+"State, County & Municipal",N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Money Market Mutual Funds,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Equity Mutual Funds,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Other Mutual Funds,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Common & Collective Funds,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Other Short-Term Obligations,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Other Notes and Bonds,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Unregistered Funds & Private Equity,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Other Common & Preferred Stocks,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Real Estate Mortgages,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Real Estate,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Miscellaneous Assets,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Total Managed Assets,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Memo: Fiduciary Assets in Advised or Sponsored Mutual Funds,N/A,N/A,N/A,,N/A,N/A,N/A,,N/A,N/A,N/A,
+Peer Group Descriptions for Fiduciary & Related Services:,Peer Number,,,,,,,,,,,

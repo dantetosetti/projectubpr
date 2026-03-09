@@ -1,0 +1,50 @@
+0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+"3/9/26, 9:20 AM",,,Print UBPR Report - FFIEC Central Data Repository's Public Data Distribution,,,,,,,,,,,,
+FDIC Certificate # 26881,FRB District/ID_RSSD 12 / 962966,,,"SOFI BANK, NATIONAL ASSOCIATION; COTTONWOOD HEIGHTS, UT",,,,,,,,,,Derivative Analysis,
+OCC Charter # 20862,County: SALT LAKE,,,Derivative Analysis--Page 5B,,,,,,,,,03/09/2026 9:18:17 AM,,
+Public Report,,,,,,,,,,,,,,,
+,,12/31/2025,,,12/31/2024,,,12/31/2023,,,12/31/2022,,,12/31/2021,
+Percent of Notional Amounts,BANK,PG 2,PCT,BANK,PG 2,PCT,BANK,PG 2,PCT,BANK,PG 3,PCT,BANK,PG 6,PCT
+Interest Rate Contracts,100.00,93.22,99,100.00,93.41,99,100.00,93.85,99,100.00,99.32,99,N/A,97.37,N/A
+Other Derivative Contracts,0.00,2.48,59,0.00,2.34,61,0.00,2.34,58,0.00,0.02,91,N/A,2.63,N/A
+Foreign Exchange Contracts,0.00,0.88,63,0.00,0.64,65,0.00,0.64,61,0.00,0.00,94,N/A,0.00,N/A
+"Equity, Comm & Oth Contracts",0.00,0.36,84,0.00,0.34,85,0.00,0.59,84,0.00,0.69,96,N/A,0.00,N/A
+Derivatives Position,,,,,,,,,,,,,,,
+Futures and Forwards,6.13,5.90,71,1.59,6.67,53,2.04,6.61,58,2.08,11.58,63,N/A,20.73,N/A
+Written Options,2.62,5.25,50,1.56,4.12,48,1.14,4.53,44,4.16,9.47,60,N/A,27.56,N/A
+Exchange Traded,0.00,0.37,95,0.00,0.43,95,0.00,0.50,95,0.00,0.35,98,N/A,0.00,N/A
+Over-the-Counter,2.62,5.20,51,1.56,4.07,49,1.14,4.46,44,4.16,9.11,60,N/A,26.94,N/A
+Purchased Options,0.00,4.93,40,0.00,3.50,48,0.00,3.26,47,0.00,2.67,74,N/A,1.43,N/A
+Exchange Traded,0.00,0.00,94,0.00,0.00,93,0.00,0.00,92,0.00,0.03,98,N/A,0.00,N/A
+Over-the-Counter,0.00,4.85,41,0.00,3.40,49,0.00,3.08,50,0.00,2.64,74,N/A,1.43,N/A
+Swaps,91.24,75.19,57,96.85,74.27,67,96.82,73.90,66,93.76,57.17,55,N/A,9.54,N/A
+Held-for-Trading,0.00,19.85,59,0.00,23.35,55,0.00,26.46,54,0.00,14.61,70,N/A,0.58,N/A
+Interest Rate Contracts,0.00,18.71,61,0.00,23.41,58,0.00,25.24,56,0.00,14.80,70,N/A,0.58,N/A
+Other Derivative Contracts,0.00,0.23,81,0.00,0.24,80,0.00,0.22,80,0.00,0.34,95,N/A,0.00,N/A
+Foreign Exchange Contracts,0.00,0.09,82,0.00,0.10,82,0.00,0.10,80,0.00,0.36,96,N/A,0.00,N/A
+"Equity, Comm & Oth Contracts",0.00,0.00,94,0.00,0.00,93,0.00,0.00,94,0.00,0.01,97,N/A,0.00,N/A
+Non-Traded,100.00,45.80,99,100.00,35.69,99,100.00,36.99,99,100.00,28.73,99,N/A,1.25,N/A
+Interest Rate Contracts,100.00,54.27,99,100.00,44.92,99,100.00,43.44,99,100.00,32.45,99,N/A,1.01,N/A
+Other Derivative Contracts,0.00,1.30,72,0.00,0.98,74,0.00,1.12,71,0.00,1.38,95,N/A,2.63,N/A
+Foreign Exchange Contracts,0.00,0.39,75,0.00,0.21,77,0.00,0.23,76,0.00,0.79,96,N/A,0.00,N/A
+"Equity, Comm & Oth Contracts",0.00,0.05,88,0.00,0.00,91,0.00,0.02,89,0.00,0.67,98,N/A,0.00,N/A
+Memo: Marked-to-Market,100.00,45.80,99,100.00,35.69,99,100.00,37.89,99,100.00,38.66,99,N/A,0.00,N/A
+Derivative Contracts (RBC Def),97.38,92.01,50,98.44,92.28,53,98.86,91.57,56,95.84,71.40,44,N/A,18.57,N/A
+One Year or Less,6.13,31.26,15,1.59,27.71,12,2.04,25.46,14,2.08,10.86,46,N/A,11.35,N/A
+Over 1 Year to 5 Years,91.24,36.45,98,96.85,35.78,98,95.73,33.33,96,90.20,25.71,96,N/A,0.74,N/A
+Over 5 Years,0.00,13.88,16,0.00,18.15,15,1.08,22.04,16,3.56,34.44,27,N/A,6.42,N/A
+Gross Negative Fair Value,0.02,0.82,10,0.00,1.28,8,0.02,1.58,10,0.01,1.87,18,N/A,0.53,N/A
+Gross Positive Fair Value,0.34,1.11,17,1.81,1.75,64,0.03,1.72,5,0.34,3.37,12,N/A,0.70,N/A
+By Tier 1 Capital:,,,,,,,,,,,,,,,
+Gross Negative Fair Value (x),0.00,0.01,23,0.00,0.02,15,0.00,0.03,23,0.00,0.01,45,N/A,0.00,N/A
+Gross Positive Fair Value (x),0.01,0.02,50,0.06,0.03,82,0.00,0.03,21,0.01,0.02,54,N/A,0.00,N/A
+Held-for-Trading (x),0.00,0.44,62,0.00,0.52,57,0.00,0.54,58,0.00,0.12,76,0.00,0.00,98
+Non-Traded (x),3.50,1.22,87,3.20,1.10,86,3.32,1.02,90,3.14,0.38,96,0.00,0.00,89
+Non-Traded Marked-to-Mkt(x),3.50,1.22,87,3.20,1.10,86,3.32,1.03,90,3.14,0.42,95,N/A,0.01,N/A
+Current Credit Exposure (x),0.01,0.01,52,0.06,0.02,88,0.00,0.02,20,0.01,0.02,62,N/A,0.00,N/A
+Credit Losses on Derivatives,0.00,0.00,96,0.00,0.00,96,0.00,0.00,94,N/A,0.00,N/A,N/A,0.00,N/A
+Past Due Derivative Instruments:,,,,,,,,,,,,,,,
+Fair Value Carried as Assets,N/A,0.00,N/A,N/A,0.00,N/A,N/A,0.00,N/A,N/A,0.00,N/A,N/A,0.00,N/A
+Other Ratios:,,,,,,,,,,,,,,,
+Cur Credit Exposure/Risk WT AST,0.17,0.17,59,0.99,0.26,91,0.00,0.28,20,0.14,0.21,62,N/A,0.00,N/A
+Credit Losses on Derivatives/CR Allow,0.00,-0.02,96,0.00,0.02,96,0.00,0.00,94,N/A,0.00,N/A,N/A,0.00,N/A
