@@ -1,0 +1,122 @@
+{
+  "framework_version": "1.0",
+  "methodology_note": "This framework provides a CAMELS-style proxy assessment for internal analysis. It does not assign an official regulatory CAMELS rating. Composite conclusions should reflect judgment and not a simple average of component scores.\n",
+  "component_ratings": [
+    {
+      "component": "Capital",
+      "support_score": 2.3,
+      "rating": 2,
+      "rating_label": "Satisfactory",
+      "drivers": [
+        "Leverage ratio adequate (9.23%)",
+        "Total capital ratio adequate (13.28%)",
+        "Leverage percentile below peers (17th)"
+      ],
+      "metrics_used": {
+        "leverage_ratio": 9.23,
+        "total_capital_ratio": 13.2784,
+        "leverage_pct": 17.0,
+        "capital_pct": 34.0
+      }
+    },
+    {
+      "component": "Asset Quality",
+      "support_score": 1.5,
+      "rating": 2,
+      "rating_label": "Satisfactory",
+      "drivers": [
+        "NPL ratio elevated (2.70%)",
+        "NPL percentile high vs peers (94th)",
+        "Net charge-offs low (0.01%)"
+      ],
+      "metrics_used": {
+        "npl_pct": 2.7,
+        "net_loss_pct": 0.01,
+        "acl_to_nonaccrual_x": 0.63,
+        "npl_pctile": 94.0
+      }
+    },
+    {
+      "component": "Management",
+      "support_score": 2.3,
+      "rating": 2,
+      "rating_label": "Satisfactory",
+      "drivers": [
+        "Governance data unavailable; management proxy = weaker of the two weakest CAMELS components (per framework fallback)."
+      ],
+      "metrics_used": {},
+      "fallback_applied": true
+    },
+    {
+      "component": "Earnings",
+      "support_score": 1.5,
+      "rating": 2,
+      "rating_label": "Satisfactory",
+      "drivers": [
+        "ROA good (1.08%)",
+        "PPNR strong (1.55%)"
+      ],
+      "metrics_used": {
+        "roa_proxy": 1.08,
+        "ppnr": 1.55,
+        "ppnr_pct": 32.0
+      }
+    },
+    {
+      "component": "Liquidity",
+      "support_score": 3.2,
+      "rating": 3,
+      "rating_label": "Less than satisfactory / needs improvement",
+      "drivers": [
+        "Loans/deposits elevated (91.2%)",
+        "Non-core funding dependence elevated (22.5%)",
+        "Non-core percentile high vs peers (86th)"
+      ],
+      "metrics_used": {
+        "loans_to_deposits": 91.19,
+        "loans_to_assets": 71.03,
+        "net_non_core_pct": 22.51,
+        "non_core_pctile": 86.0
+      }
+    },
+    {
+      "component": "Sensitivity to Market Risk",
+      "support_score": 2.5,
+      "rating": 3,
+      "rating_label": "Less than satisfactory / needs improvement",
+      "drivers": [
+        "Limited rate-sensitivity data in UBPR; assuming neutral sensitivity."
+      ],
+      "metrics_used": {},
+      "data_limitation": true
+    }
+  ],
+  "composite_rating": 2,
+  "composite_label": "Satisfactory",
+  "override_notes": [],
+  "key_drivers": [
+    "[Capital] Leverage ratio adequate (9.23%)",
+    "[Capital] Total capital ratio adequate (13.28%)",
+    "[Asset Quality] NPL ratio elevated (2.70%)",
+    "[Asset Quality] NPL percentile high vs peers (94th)",
+    "[Management] Governance data unavailable; management proxy = weaker of the two weakest CAMELS components (per framework fallback).",
+    "[Earnings] ROA good (1.08%)",
+    "[Earnings] PPNR strong (1.55%)",
+    "[Liquidity] Loans/deposits elevated (91.2%)",
+    "[Liquidity] Non-core funding dependence elevated (22.5%)",
+    "[Sensitivity to Market Risk] Limited rate-sensitivity data in UBPR; assuming neutral sensitivity."
+  ],
+  "negative_trends": [],
+  "offsetting_strengths": [
+    "Capital: Leverage ratio adequate (9.23%)",
+    "Asset Quality: NPL ratio elevated (2.70%)",
+    "Management: Governance data unavailable; management proxy = weaker of the two weakest CAMELS components (per framework fallback).",
+    "Earnings: ROA good (1.08%)"
+  ],
+  "confidence_level": "low",
+  "data_limitations": [
+    "Assessment based on UBPR/call report style data only.",
+    "Management component uses fallback (weakest of two components) when governance data unavailable.",
+    "Sensitivity to market risk has limited UBPR data; rating is neutral."
+  ]
+}

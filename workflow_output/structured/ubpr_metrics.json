@@ -1,0 +1,3025 @@
+{
+  "interest income te": {
+    "value": 6.08,
+    "value_latest_year": "2025",
+    "pct": 86.0,
+    "history": {
+      "2025": 6.08,
+      "2024": 6.03,
+      "2023": 5.51,
+      "2022": 3.85,
+      "2021": 3.47
+    },
+    "raw_name": "Interest Income (TE)"
+  },
+  "interest expense": {
+    "value": 3.29,
+    "value_latest_year": "2025",
+    "pct": 97.0,
+    "history": {
+      "2025": 3.29,
+      "2024": 3.74,
+      "2023": 3.11,
+      "2022": 1.07,
+      "2021": 0.64
+    },
+    "raw_name": "Interest Expense"
+  },
+  "net interest income te": {
+    "value": 2.79,
+    "value_latest_year": "2025",
+    "pct": 15.0,
+    "history": {
+      "2025": 2.79,
+      "2024": 2.29,
+      "2023": 2.4,
+      "2022": 2.78,
+      "2021": 2.83
+    },
+    "raw_name": "Net Interest Income (TE)"
+  },
+  "noninterest income": {
+    "value": 0.1,
+    "value_latest_year": "2025",
+    "pct": 3.0,
+    "history": {
+      "2025": 0.1,
+      "2024": 0.08,
+      "2023": 0.06,
+      "2022": 0.09,
+      "2021": 0.05
+    },
+    "raw_name": "Noninterest Income"
+  },
+  "noninterest expense": {
+    "value": 1.34,
+    "value_latest_year": "2025",
+    "pct": 5.0,
+    "history": {
+      "2025": 1.34,
+      "2024": 1.24,
+      "2023": 1.07,
+      "2022": 0.99,
+      "2021": 1.04
+    },
+    "raw_name": "Noninterest Expense"
+  },
+  "pre-provision net revenue te": {
+    "value": 1.55,
+    "value_latest_year": "2025",
+    "pct": 32.0,
+    "history": {
+      "2025": 1.55,
+      "2024": 1.13,
+      "2023": 1.38,
+      "2022": 1.88,
+      "2021": 1.84
+    },
+    "raw_name": "Pre-Provision Net Revenue (TE)"
+  },
+  "provision credit losses": {
+    "value": 0.16,
+    "value_latest_year": "2025",
+    "pct": 64.0,
+    "history": {
+      "2025": 0.16,
+      "2024": 0.05,
+      "2023": 0.02,
+      "2022": 0.04,
+      "2021": 0.0
+    },
+    "raw_name": "Provision: Credit Losses"
+  },
+  "provision credit loss other assets": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": 45.0,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.02,
+      "2022": 0.02,
+      "2021": 0.0
+    },
+    "raw_name": "Provision: Credit Loss Other Assets"
+  },
+  "pretax operating income te": {
+    "value": 1.38,
+    "value_latest_year": "2025",
+    "pct": 31.0,
+    "history": {
+      "2025": 1.38,
+      "2024": 1.08,
+      "2023": 1.35,
+      "2022": 1.83,
+      "2021": 1.84
+    },
+    "raw_name": "Pretax Operating Income (TE)"
+  },
+  "realized gainslosses securities": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": 72.0,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Realized Gains/Losses Securities"
+  },
+  "unrealized gainslosses equity securities": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": 56.0,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Unrealized Gains/Losses Equity Securities"
+  },
+  "pretax net operating income te": {
+    "value": 1.38,
+    "value_latest_year": "2025",
+    "pct": 34.0,
+    "history": {
+      "2025": 1.38,
+      "2024": 1.08,
+      "2023": 1.35,
+      "2022": 1.83,
+      "2021": 1.84
+    },
+    "raw_name": "Pretax Net Operating Income (TE)"
+  },
+  "net operating income": {
+    "value": 1.08,
+    "value_latest_year": "2025",
+    "pct": 32.0,
+    "history": {
+      "2025": 1.08,
+      "2024": 0.82,
+      "2023": 0.97,
+      "2022": 1.59,
+      "2021": 1.78
+    },
+    "raw_name": "Net Operating Income"
+  },
+  "net income adjusted sub s": {
+    "value": 1.08,
+    "value_latest_year": "2025",
+    "pct": 33.0,
+    "history": {
+      "2025": 1.08,
+      "2024": 0.82,
+      "2023": 0.97,
+      "2022": 1.59,
+      "2021": 1.45
+    },
+    "raw_name": "Net Income Adjusted Sub S"
+  },
+  "net income": {
+    "value": 1.08,
+    "value_latest_year": "2025",
+    "pct": 32.0,
+    "history": {
+      "2025": 1.08,
+      "2024": 0.82,
+      "2023": 0.97,
+      "2022": 1.59,
+      "2021": 1.78
+    },
+    "raw_name": "Net Income"
+  },
+  "avg earning assets to avg assets": {
+    "value": 95.52,
+    "value_latest_year": "2025",
+    "pct": 53.0,
+    "history": {
+      "2025": 95.52,
+      "2024": 97.3,
+      "2023": 96.89,
+      "2022": 99.08,
+      "2021": 100.1
+    },
+    "raw_name": "Avg Earning Assets to Avg Assets"
+  },
+  "avg int-bearing funds to avg assets": {
+    "value": 82.3,
+    "value_latest_year": "2025",
+    "pct": 86.0,
+    "history": {
+      "2025": 82.3,
+      "2024": 82.1,
+      "2023": 81.98,
+      "2022": 80.63,
+      "2021": 82.78
+    },
+    "raw_name": "Avg Int-Bearing Funds to Avg Assets"
+  },
+  "int inc te to avg earning assets": {
+    "value": 6.37,
+    "value_latest_year": "2025",
+    "pct": 88.0,
+    "history": {
+      "2025": 6.37,
+      "2024": 6.2,
+      "2023": 5.69,
+      "2022": 3.88,
+      "2021": 3.47
+    },
+    "raw_name": "Int Inc (TE) to Avg Earning Assets"
+  },
+  "int expense to avg earning assets": {
+    "value": 3.45,
+    "value_latest_year": "2025",
+    "pct": 97.0,
+    "history": {
+      "2025": 3.45,
+      "2024": 3.85,
+      "2023": 3.21,
+      "2022": 1.08,
+      "2021": 0.64
+    },
+    "raw_name": "Int Expense to Avg Earning Assets"
+  },
+  "net int inc-te to avg earning assets": {
+    "value": 2.92,
+    "value_latest_year": "2025",
+    "pct": 14.0,
+    "history": {
+      "2025": 2.92,
+      "2024": 2.35,
+      "2023": 2.48,
+      "2022": 2.81,
+      "2021": 2.83
+    },
+    "raw_name": "Net Int Inc-TE to Avg Earning Assets"
+  },
+  "net loss to average total ln&ls": {
+    "value": 0.01,
+    "value_latest_year": "2025",
+    "pct": 16.0,
+    "history": {
+      "2025": 0.01,
+      "2024": 0.16,
+      "2023": 0.1,
+      "2022": 0.13,
+      "2021": 0.09
+    },
+    "raw_name": "Net Loss to Average Total LN&LS"
+  },
+  "earnings coverage of net losses x": {
+    "value": 147.92,
+    "value_latest_year": "2025",
+    "pct": 89.0,
+    "history": {
+      "2025": 147.92,
+      "2024": 9.61,
+      "2023": 21.46,
+      "2022": 23.2,
+      "2021": 28.71
+    },
+    "raw_name": "Earnings Coverage of Net Losses (X)"
+  },
+  "acl on ln&ls hfi to ln&ls hfi": {
+    "value": 1.66,
+    "value_latest_year": "2025",
+    "pct": 91.0,
+    "history": {
+      "2025": 1.66,
+      "2024": 1.63,
+      "2023": 2.2,
+      "2022": 2.5,
+      "2021": 3.13
+    },
+    "raw_name": "ACL on LN&LS HFI to LN&LS HFI"
+  },
+  "acl on ln&ls hfi to net losses x": {
+    "value": 122.79,
+    "value_latest_year": "2025",
+    "pct": 93.0,
+    "history": {
+      "2025": 122.79,
+      "2024": 11.24,
+      "2023": 23.65,
+      "2022": 23.67,
+      "2021": 37.55
+    },
+    "raw_name": "ACL on LN&LS HFI to Net Losses (X)"
+  },
+  "acl on ln&ls hfi to nonaccrual ln&ls x": {
+    "value": 0.63,
+    "value_latest_year": "2025",
+    "pct": 6.0,
+    "history": {
+      "2025": 0.63,
+      "2024": 0.79,
+      "2023": 1.71,
+      "2022": 1.6,
+      "2021": 1.16
+    },
+    "raw_name": "ACL on LN&LS HFI to Nonaccrual LN&LS (X)"
+  },
+  "30-89 days past due": {
+    "value": 0.49,
+    "value_latest_year": "2025",
+    "pct": 66.0,
+    "history": {
+      "2025": 0.49,
+      "2024": 0.31,
+      "2023": 0.69,
+      "2022": 0.42,
+      "2021": 0.28
+    },
+    "raw_name": "30-89 Days Past Due"
+  },
+  "total ln&ls-90+ days pd & nonaccrual": {
+    "value": 2.7,
+    "value_latest_year": "2025",
+    "pct": 94.0,
+    "history": {
+      "2025": 2.7,
+      "2024": 2.06,
+      "2023": 1.28,
+      "2022": 1.56,
+      "2021": 2.78
+    },
+    "raw_name": "Total LN&LS-90+ Days PD & Nonaccrual"
+  },
+  "non-curr lns+oreo to lns+oreo": {
+    "value": 2.96,
+    "value_latest_year": "2025",
+    "pct": 94.0,
+    "history": {
+      "2025": 2.96,
+      "2024": 2.39,
+      "2023": 1.49,
+      "2022": 1.89,
+      "2021": 2.81
+    },
+    "raw_name": "Non-Curr LNS+OREO to LNS+OREO"
+  },
+  "net non core fund dep new 250m": {
+    "value": 22.51,
+    "value_latest_year": "2025",
+    "pct": 86.0,
+    "history": {
+      "2025": 22.51,
+      "2024": 22.52,
+      "2023": 41.69,
+      "2022": 42.82,
+      "2021": 12.59
+    },
+    "raw_name": "Net Non Core Fund Dep New $250M"
+  },
+  "net loans & leases to assets": {
+    "value": 71.03,
+    "value_latest_year": "2025",
+    "pct": 38.0,
+    "history": {
+      "2025": 71.03,
+      "2024": 69.55,
+      "2023": 63.42,
+      "2022": 63.8,
+      "2021": 67.65
+    },
+    "raw_name": "Net Loans & Leases to Assets"
+  },
+  "net loans & leases to deposits": {
+    "value": 91.19,
+    "value_latest_year": "2025",
+    "pct": 64.0,
+    "history": {
+      "2025": 91.19,
+      "2024": 83.93,
+      "2023": 86.74,
+      "2022": 83.46,
+      "2021": 78.4
+    },
+    "raw_name": "Net Loans & Leases to Deposits"
+  },
+  "leverage ratio": {
+    "value": 9.23,
+    "value_latest_year": "2025",
+    "pct": 17.0,
+    "history": {
+      "2025": 9.23,
+      "2024": 9.4239,
+      "2023": 10.2501,
+      "2022": 10.2003,
+      "2021": 10.1685
+    },
+    "raw_name": "Leverage Ratio"
+  },
+  "total capital ratio": {
+    "value": 13.2784,
+    "value_latest_year": "2025",
+    "pct": 34.0,
+    "history": {
+      "2025": 13.2784,
+      "2024": 12.8002,
+      "2023": 13.0583,
+      "2022": 13.3464,
+      "2021": 17.4002
+    },
+    "raw_name": "Total Capital Ratio"
+  },
+  "cash dividends to net income": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": 18.0,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Cash Dividends to Net Income"
+  },
+  "non-curr lns+oreo to t1 capital+acl": {
+    "value": 21.04,
+    "value_latest_year": "2025",
+    "pct": 97.0,
+    "history": {
+      "2025": 21.04,
+      "2024": 16.92,
+      "2023": 8.9,
+      "2022": 11.51,
+      "2021": 18.19
+    },
+    "raw_name": "Non-Curr Lns+OREO to T1 Capital+ACL"
+  },
+  "total assets": {
+    "value": 9.33,
+    "value_latest_year": "2025",
+    "pct": 73.0,
+    "history": {
+      "2025": 9.33,
+      "2024": 17.62,
+      "2023": 10.97,
+      "2022": 30.97,
+      "2021": 25.67
+    },
+    "raw_name": "Total Assets"
+  },
+  "tier 1 capital": {
+    "value": 8.74,
+    "value_latest_year": "2025",
+    "pct": 56.0,
+    "history": {
+      "2025": 8.74,
+      "2024": 8.61,
+      "2023": 11.1,
+      "2022": 26.29,
+      "2021": 26.57
+    },
+    "raw_name": "Tier 1 Capital"
+  },
+  "net loans & leases": {
+    "value": 11.65,
+    "value_latest_year": "2025",
+    "pct": 81.0,
+    "history": {
+      "2025": 11.65,
+      "2024": 28.99,
+      "2023": 10.32,
+      "2022": 23.51,
+      "2021": 19.96
+    },
+    "raw_name": "Net Loans & Leases"
+  },
+  "short term investments": {
+    "value": 30.31,
+    "value_latest_year": "2025",
+    "pct": 64.0,
+    "history": {
+      "2025": 30.31,
+      "2024": 9.69,
+      "2023": 441.99,
+      "2022": -61.86,
+      "2021": -54.2
+    },
+    "raw_name": "Short Term Investments"
+  },
+  "short term non core funding": {
+    "value": -6.59,
+    "value_latest_year": "2025",
+    "pct": 32.0,
+    "history": {
+      "2025": -6.59,
+      "2024": -35.54,
+      "2023": 31.4,
+      "2022": 474.65,
+      "2021": 7.22
+    },
+    "raw_name": "Short Term Non Core Funding"
+  },
+  "average total assets 000": {
+    "value": 7096219.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 7096219.0,
+      "2024": 6101137.0,
+      "2023": 5611465.0,
+      "2022": 4581481.0,
+      "2021": 3687363.0
+    },
+    "raw_name": "Average Total Assets ($000)"
+  },
+  "net income 000": {
+    "value": 76763.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 76763.0,
+      "2024": 49895.0,
+      "2023": 54630.0,
+      "2022": 72877.0,
+      "2021": 65598.0
+    },
+    "raw_name": "Net Income ($000)"
+  },
+  "number of banks in peer group": {
+    "value": 236.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 236.0,
+      "2024": 226.0,
+      "2023": 217.0,
+      "2022": 206.0,
+      "2021": 182.0
+    },
+    "raw_name": "Number of Banks in Peer Group"
+  },
+  "interest and fees on loans": {
+    "value": 367381.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 367381.0,
+      "2024": 293837.0,
+      "2023": 234458.0,
+      "2022": 144636.0,
+      "2021": 120996.0
+    },
+    "raw_name": "Interest and Fees on Loans"
+  },
+  "income from lease financing": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Income From Lease Financing"
+  },
+  "income on loans & leases te": {
+    "value": 367381.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 367381.0,
+      "2024": 293837.0,
+      "2023": 234458.0,
+      "2022": 144636.0,
+      "2021": 120996.0
+    },
+    "raw_name": "Income on Loans & Leases (TE)"
+  },
+  "us treasury & agency excl mbs": {
+    "value": 23700.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 23700.0,
+      "2024": 34382.0,
+      "2023": 40342.0,
+      "2022": 16510.0,
+      "2021": 2659.0
+    },
+    "raw_name": "US Treasury & Agency (Excl MBS)"
+  },
+  "mortgage backed securities": {
+    "value": 7043.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 7043.0,
+      "2024": 4508.0,
+      "2023": 3925.0,
+      "2022": 1790.0,
+      "2021": 241.0
+    },
+    "raw_name": "Mortgage Backed Securities"
+  },
+  "estimated tax benefit": {
+    "value": 338.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 338.0,
+      "2024": 349.0,
+      "2023": 335.0,
+      "2022": 319.0,
+      "2021": 2.0
+    },
+    "raw_name": "Estimated Tax Benefit"
+  },
+  "all other securities": {
+    "value": 213752.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 213752.0,
+      "2024": 252083.0,
+      "2023": 252544.0,
+      "2022": 236053.0,
+      "2021": 69088.0
+    },
+    "raw_name": "All Other Securities"
+  },
+  "tax-exempt securities income": {
+    "value": 1270.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 1270.0,
+      "2024": 1312.0,
+      "2023": 1262.0,
+      "2022": 1200.0,
+      "2021": 6.0
+    },
+    "raw_name": "Tax-Exempt Securities Income"
+  },
+  "investment interest income te": {
+    "value": 45436.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 45436.0,
+      "2024": 56925.0,
+      "2023": 62853.0,
+      "2022": 28112.0,
+      "2021": 5578.0
+    },
+    "raw_name": "Investment Interest Income (TE)"
+  },
+  "interest on due from banks": {
+    "value": 17191.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 17191.0,
+      "2024": 15659.0,
+      "2023": 10619.0,
+      "2022": 2634.0,
+      "2021": 693.0
+    },
+    "raw_name": "Interest on Due From Banks"
+  },
+  "other interest income": {
+    "value": 1613.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 1613.0,
+      "2024": 1511.0,
+      "2023": 1373.0,
+      "2022": 946.0,
+      "2021": 741.0
+    },
+    "raw_name": "Other Interest Income"
+  },
+  "total interest income te": {
+    "value": 431621.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 431621.0,
+      "2024": 367932.0,
+      "2023": 309303.0,
+      "2022": 176328.0,
+      "2021": 128008.0
+    },
+    "raw_name": "Total Interest Income (TE)"
+  },
+  "interest on domestic deposits": {
+    "value": 207356.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 207356.0,
+      "2024": 201909.0,
+      "2023": 146620.0,
+      "2022": 40221.0,
+      "2021": 21634.0
+    },
+    "raw_name": "Interest on Domestic Deposits"
+  },
+  "int on fed funds purchased & repos": {
+    "value": 3.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 3.0,
+      "2024": 5.0,
+      "2023": 7.0,
+      "2022": 37.0,
+      "2021": 9.0
+    },
+    "raw_name": "Int on Fed Funds Purchased & Repos"
+  },
+  "int on trading liabilities & other borrowings": {
+    "value": 26300.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 26300.0,
+      "2024": 26463.0
+    },
+    "raw_name": "Int on Trading Liabilities & Other Borrowings"
+  },
+  "other interest expense": {
+    "value": 28002.0,
+    "value_latest_year": "2023",
+    "pct": null,
+    "history": {
+      "2023": 28002.0,
+      "2022": 8614.0,
+      "2021": 2014.0
+    },
+    "raw_name": "Other Interest Expense"
+  },
+  "total interest expense": {
+    "value": 233659.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 233659.0,
+      "2024": 228377.0,
+      "2023": 174629.0,
+      "2022": 48872.0,
+      "2021": 23657.0
+    },
+    "raw_name": "Total Interest Expense"
+  },
+  "non-interest income": {
+    "value": 6834.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 6834.0,
+      "2024": 4874.0,
+      "2023": 3139.0,
+      "2022": 4262.0,
+      "2021": 1974.0
+    },
+    "raw_name": "Non-interest Income"
+  },
+  "adjusted operating income te": {
+    "value": 204796.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 204796.0,
+      "2024": 144429.0,
+      "2023": 137813.0,
+      "2022": 131718.0,
+      "2021": 106325.0
+    },
+    "raw_name": "Adjusted Operating Income (TE)"
+  },
+  "non-interest expense": {
+    "value": 95146.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 95146.0,
+      "2024": 75719.0,
+      "2023": 60169.0,
+      "2022": 45465.0,
+      "2021": 38419.0
+    },
+    "raw_name": "Non-Interest Expense"
+  },
+  "provision credit losses other assets": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 1003.0,
+      "2022": 843.0,
+      "2021": 0.0
+    },
+    "raw_name": "Provision: Credit Losses Other Assets"
+  },
+  "realized gl available-for-sale securities": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 48.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Realized G/L Available-for-Sale Securities"
+  },
+  "applicable income taxes": {
+    "value": 21049.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 21049.0,
+      "2024": 15466.0,
+      "2023": 20877.0,
+      "2022": 10557.0,
+      "2021": 2306.0
+    },
+    "raw_name": "Applicable Income Taxes"
+  },
+  "current tax equivalent adjustment": {
+    "value": 338.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 338.0,
+      "2024": 349.0,
+      "2023": 335.0,
+      "2022": 319.0,
+      "2021": 2.0
+    },
+    "raw_name": "Current Tax Equivalent Adjustment"
+  },
+  "applicable income taxes te": {
+    "value": 21387.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 21387.0,
+      "2024": 15815.0,
+      "2023": 21212.0,
+      "2022": 10876.0,
+      "2021": 2308.0
+    },
+    "raw_name": "Applicable Income Taxes (TE)"
+  },
+  "cash dividends declared": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Cash Dividends Declared"
+  },
+  "retained earnings": {
+    "value": 352236.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 352236.0,
+      "2024": 275472.0,
+      "2023": 225578.0,
+      "2022": 170948.0,
+      "2021": 99513.0
+    },
+    "raw_name": "Retained Earnings"
+  },
+  "memo interest on time deposits over insured limit": {
+    "value": 43853.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 43853.0,
+      "2024": 45673.0,
+      "2023": 40525.0,
+      "2022": 11846.0,
+      "2021": 1620.0
+    },
+    "raw_name": "Memo: Interest on Time Deposits Over Insured Limit"
+  },
+  "personnel expense": {
+    "value": 0.53,
+    "value_latest_year": "2025",
+    "pct": 4.0,
+    "history": {
+      "2025": 0.53,
+      "2024": 0.53,
+      "2023": 0.49,
+      "2022": 0.53,
+      "2021": 0.59
+    },
+    "raw_name": "Personnel Expense"
+  },
+  "occupancy expense": {
+    "value": 0.21,
+    "value_latest_year": "2025",
+    "pct": 45.0,
+    "history": {
+      "2025": 0.21,
+      "2024": 0.14,
+      "2023": 0.11,
+      "2022": 0.11,
+      "2021": 0.12
+    },
+    "raw_name": "Occupancy Expense"
+  },
+  "other operating expense incl intangibles": {
+    "value": 0.6,
+    "value_latest_year": "2025",
+    "pct": 24.0,
+    "history": {
+      "2025": 0.6,
+      "2024": 0.57,
+      "2023": 0.47,
+      "2022": 0.36,
+      "2021": 0.33
+    },
+    "raw_name": "Other Operating Expense (Incl Intangibles)"
+  },
+  "total overhead expense": {
+    "value": 1.34,
+    "value_latest_year": "2025",
+    "pct": 5.0,
+    "history": {
+      "2025": 1.34,
+      "2024": 1.24,
+      "2023": 1.07,
+      "2022": 0.99,
+      "2021": 1.04
+    },
+    "raw_name": "Total Overhead Expense"
+  },
+  "goodwill impairment": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Goodwill Impairment"
+  },
+  "other intangible amortization": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Other Intangible Amortization"
+  },
+  "non-interest expense total": {
+    "value": 95146.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 95146.0,
+      "2024": 75719.0,
+      "2023": 60169.0,
+      "2022": 45465.0,
+      "2021": 38419.0
+    },
+    "raw_name": "Non-Interest Expense Total"
+  },
+  "fiduciary activities": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Fiduciary Activities"
+  },
+  "deposit service charges": {
+    "value": 402.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 402.0,
+      "2024": 409.0,
+      "2023": 316.0,
+      "2022": 494.0,
+      "2021": 408.0
+    },
+    "raw_name": "Deposit Service Charges"
+  },
+  "net servicing fees": {
+    "value": -159.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": -159.0,
+      "2024": -130.0,
+      "2023": 46.0,
+      "2022": -22.0,
+      "2021": 164.0
+    },
+    "raw_name": "Net Servicing Fees"
+  },
+  "other net gainsloss": {
+    "value": 400.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 400.0,
+      "2024": -181.0,
+      "2023": -545.0,
+      "2022": -20.0,
+      "2021": -89.0
+    },
+    "raw_name": "Other Net Gains/Loss"
+  },
+  "other non-interest income": {
+    "value": 6191.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 6191.0,
+      "2024": 4776.0,
+      "2023": 3322.0,
+      "2022": 3810.0,
+      "2021": 1491.0
+    },
+    "raw_name": "Other Non-Interest Income"
+  },
+  "non interest income total": {
+    "value": 6834.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 6834.0,
+      "2024": 4874.0,
+      "2023": 3139.0,
+      "2022": 4262.0,
+      "2021": 1974.0
+    },
+    "raw_name": "Non Interest Income Total"
+  },
+  "overhead less non-interest income % avg assets": {
+    "value": 1.24,
+    "value_latest_year": "2025",
+    "pct": 21.0,
+    "history": {
+      "2025": 1.24,
+      "2024": 1.16,
+      "2023": 1.02,
+      "2022": 0.9,
+      "2021": 0.99
+    },
+    "raw_name": "Overhead Less Non-interest Income (% avg assets)"
+  },
+  "efficiency ratio": {
+    "value": 46.46,
+    "value_latest_year": "2025",
+    "pct": 14.0,
+    "history": {
+      "2025": 46.46,
+      "2024": 52.43,
+      "2023": 43.66,
+      "2022": 34.52,
+      "2021": 36.13
+    },
+    "raw_name": "Efficiency Ratio"
+  },
+  "avg personnel expense per employee 000": {
+    "value": 138.3,
+    "value_latest_year": "2025",
+    "pct": 61.0,
+    "history": {
+      "2025": 138.3,
+      "2024": 134.5,
+      "2023": 134.23,
+      "2022": 132.8,
+      "2021": 123.44
+    },
+    "raw_name": "Avg Personnel Expense Per Employee ($000)"
+  },
+  "assets per employee million": {
+    "value": 27.89,
+    "value_latest_year": "2025",
+    "pct": 94.0,
+    "history": {
+      "2025": 27.89,
+      "2024": 28.91,
+      "2023": 28.91,
+      "2022": 29.2,
+      "2021": 22.93
+    },
+    "raw_name": "Assets Per Employee ($Million)"
+  },
+  "domestic banking offices ": {
+    "value": 38.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 38.0,
+      "2024": 31.0,
+      "2023": 26.0,
+      "2022": 21.0,
+      "2021": 19.0
+    },
+    "raw_name": "Domestic Banking Offices (#)"
+  },
+  "assets per domestic office 000": {
+    "value": 199613.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 199613.0,
+      "2024": 223801.0,
+      "2023": 226863.0,
+      "2022": 253105.0,
+      "2021": 213597.0
+    },
+    "raw_name": "Assets Per Domestic Office ($000)"
+  },
+  "real estate loans - total": {
+    "value": 97.37,
+    "value_latest_year": "2025",
+    "pct": 97.0,
+    "history": {
+      "2025": 97.37,
+      "2024": 97.08,
+      "2023": 96.31,
+      "2022": 91.48,
+      "2021": 83.34
+    },
+    "raw_name": "Real Estate Loans - Total"
+  },
+  "construction & development": {
+    "value": 10.03,
+    "value_latest_year": "2025",
+    "pct": 72.0,
+    "history": {
+      "2025": 10.03,
+      "2024": 9.01,
+      "2023": 5.86,
+      "2022": 4.83,
+      "2021": 5.05
+    },
+    "raw_name": "Construction & Development"
+  },
+  "farmland": {
+    "value": 36988.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 36988.0,
+      "2024": 44096.0,
+      "2023": 52171.0,
+      "2022": 61089.0,
+      "2021": 81367.0
+    },
+    "raw_name": "Farmland"
+  },
+  "1-4 family residential": {
+    "value": 862073.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 862073.0,
+      "2024": 623636.0,
+      "2023": 671102.0,
+      "2022": 711405.0,
+      "2021": 152306.0
+    },
+    "raw_name": "1-4 Family Residential"
+  },
+  "multifamily": {
+    "value": 12.29,
+    "value_latest_year": "2025",
+    "pct": 87.0,
+    "history": {
+      "2025": 12.29,
+      "2024": 10.03,
+      "2023": 7.08,
+      "2022": 1.47,
+      "2021": 1.5
+    },
+    "raw_name": "Multifamily"
+  },
+  "non-farm non-residential": {
+    "value": 59.96,
+    "value_latest_year": "2025",
+    "pct": 96.0,
+    "history": {
+      "2025": 59.96,
+      "2024": 61.95,
+      "2023": 63.16,
+      "2022": 67.75,
+      "2021": 66.31
+    },
+    "raw_name": "Non-Farm Non-Residential"
+  },
+  "commercial loans": {
+    "value": 138680.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 138680.0,
+      "2024": 125866.0,
+      "2023": 132510.0,
+      "2022": 151053.0,
+      "2021": 460391.0
+    },
+    "raw_name": "Commercial Loans"
+  },
+  "individual loans": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Individual Loans"
+  },
+  "agricultural loans": {
+    "value": 100.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 100.0,
+      "2024": 100.0,
+      "2023": 1.0,
+      "2022": 1.0,
+      "2021": 0.0
+    },
+    "raw_name": "Agricultural Loans"
+  },
+  "other loans & leases": {
+    "value": 54.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 54.0,
+      "2024": 16.0,
+      "2023": 22.0,
+      "2022": 3.0,
+      "2021": 2.0
+    },
+    "raw_name": "Other Loans & Leases"
+  },
+  "acl on ln&ls hfi": {
+    "value": 90740.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 90740.0,
+      "2024": 79979.0,
+      "2023": 84094.0,
+      "2022": 86803.0,
+      "2021": 88813.0
+    },
+    "raw_name": "ACL on LN&LS HFI"
+  },
+  "u.s. treasury & agency securities": {
+    "value": 605473.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 605473.0,
+      "2024": 746150.0,
+      "2023": 908158.0,
+      "2022": 1177766.0,
+      "2021": 800413.0
+    },
+    "raw_name": "U.S. Treasury & Agency Securities"
+  },
+  "municipal securities": {
+    "value": 147406.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 147406.0,
+      "2024": 146609.0,
+      "2023": 148119.0,
+      "2022": 147709.0,
+      "2021": 49843.0
+    },
+    "raw_name": "Municipal Securities"
+  },
+  "htm securities allowance": {
+    "value": 843.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 843.0,
+      "2024": 843.0,
+      "2023": 843.0,
+      "2022": 843.0,
+      "2021": 0.0
+    },
+    "raw_name": "HTM Securities Allowance"
+  },
+  "net securities": {
+    "value": 965788.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 965788.0,
+      "2024": 1143999.0,
+      "2023": 1307978.0,
+      "2022": 1560685.0,
+      "2021": 919344.0
+    },
+    "raw_name": "Net Securities"
+  },
+  "interest-bearing bank balances": {
+    "value": 9.85,
+    "value_latest_year": "2025",
+    "pct": 83.0,
+    "history": {
+      "2025": 9.85,
+      "2024": 8.22
+    },
+    "raw_name": "Interest-Bearing Bank Balances"
+  },
+  "federal funds sold": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Federal Funds Sold"
+  },
+  "total investments": {
+    "value": 1712615.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 1712615.0,
+      "2024": 1714534.0,
+      "2023": 1830558.0,
+      "2022": 1657104.0,
+      "2021": 1172123.0
+    },
+    "raw_name": "Total Investments"
+  },
+  "total earning assets": {
+    "value": 7100199.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 7100199.0,
+      "2024": 6540054.0,
+      "2023": 5571603.0,
+      "2022": 5048089.0,
+      "2021": 3917676.0
+    },
+    "raw_name": "Total Earning Assets"
+  },
+  "noninterest cash & due from banks": {
+    "value": 16544.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 16544.0,
+      "2024": 12394.0,
+      "2023": 12874.0,
+      "2022": 18599.0,
+      "2021": 12383.0
+    },
+    "raw_name": "Noninterest Cash & Due From Banks"
+  },
+  "premises fixed assets capital leases": {
+    "value": 75433.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 75433.0,
+      "2024": 65069.0,
+      "2023": 46259.0,
+      "2022": 27157.0,
+      "2021": 3456.0
+    },
+    "raw_name": "Premises, Fixed Assets, Capital Leases"
+  },
+  "other real estate owned": {
+    "value": 14942.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 14942.0,
+      "2024": 16635.0,
+      "2023": 7818.0,
+      "2022": 11549.0,
+      "2021": 1000.0
+    },
+    "raw_name": "Other Real Estate Owned"
+  },
+  "other assets": {
+    "value": 378162.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 378162.0,
+      "2024": 303690.0,
+      "2023": 259877.0,
+      "2022": 209821.0,
+      "2021": 123820.0
+    },
+    "raw_name": "Other Assets"
+  },
+  "average assets during quarter": {
+    "value": 7413387.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 7413387.0,
+      "2024": 6654868.0,
+      "2023": 5620231.0,
+      "2022": 5069642.0,
+      "2021": 3991743.0
+    },
+    "raw_name": "Average Assets During Quarter"
+  },
+  "demand deposits": {
+    "value": 887562.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 887562.0,
+      "2024": 695438.0,
+      "2023": 571732.0,
+      "2022": 661406.0,
+      "2021": 426332.0
+    },
+    "raw_name": "Demand Deposits"
+  },
+  "all now & ats accounts": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 5932.0,
+      "2022": 8813.0,
+      "2021": 7452.0
+    },
+    "raw_name": "All NOW & ATS Accounts"
+  },
+  "money market deposit accounts": {
+    "value": 222849.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 222849.0,
+      "2024": 175735.0,
+      "2023": 208267.0,
+      "2022": 287757.0,
+      "2021": 743840.0
+    },
+    "raw_name": "Money Market Deposit Accounts"
+  },
+  "other savings deposits": {
+    "value": 3.88,
+    "value_latest_year": "2025",
+    "pct": 97.0,
+    "history": {
+      "2025": 3.88,
+      "2024": 4.47,
+      "2023": 3.36,
+      "2022": 1.0,
+      "2021": 0.77
+    },
+    "raw_name": "Other Savings Deposits"
+  },
+  "time deposits at or below insurance limit": {
+    "value": 1427025.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 1427025.0,
+      "2024": 1580025.0,
+      "2023": 1621972.0,
+      "2022": 1278692.0,
+      "2021": 682940.0
+    },
+    "raw_name": "Time Deposits At or Below Insurance Limit"
+  },
+  "less fully insured brokered deposits": {
+    "value": 230632.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 230632.0,
+      "2024": 359555.0,
+      "2023": 769909.0,
+      "2022": 406126.0,
+      "2021": 146915.0
+    },
+    "raw_name": "Less: Fully Insured Brokered Deposits"
+  },
+  "core deposits": {
+    "value": 4577650.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 4577650.0,
+      "2024": 4303507.0,
+      "2023": 2639927.0,
+      "2022": 2559268.0,
+      "2021": 2983629.0
+    },
+    "raw_name": "Core Deposits"
+  },
+  "fully insured brokered deposits": {
+    "value": 230632.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 230632.0,
+      "2024": 359555.0,
+      "2023": 769909.0,
+      "2022": 406126.0,
+      "2021": 146915.0
+    },
+    "raw_name": "Fully Insured Brokered Deposits"
+  },
+  "time deposits above insurance limit": {
+    "value": 1099732.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 1099732.0,
+      "2024": 1086377.0,
+      "2023": 903232.0,
+      "2022": 1097746.0,
+      "2021": 371377.0
+    },
+    "raw_name": "Time Deposits Above Insurance Limit"
+  },
+  "total deposits": {
+    "value": 5908014.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 5908014.0,
+      "2024": 5749439.0,
+      "2023": 4313068.0,
+      "2022": 4063140.0,
+      "2021": 3501920.0
+    },
+    "raw_name": "Total Deposits"
+  },
+  "fed home loan borrowings maturity  1 year": {
+    "value": 575000.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 575000.0,
+      "2024": 275000.0,
+      "2023": 50000.0,
+      "2022": 146000.0,
+      "2021": 171000.0
+    },
+    "raw_name": "Fed Home Loan Borrowings Maturity > 1 Year"
+  },
+  "other borrowings maturity  1 year": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 592000.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Other Borrowings Maturity < 1 Year"
+  },
+  "other liabilities": {
+    "value": 141959.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 141959.0,
+      "2024": 114175.0,
+      "2023": 92856.0,
+      "2022": 65725.0,
+      "2021": 16182.0
+    },
+    "raw_name": "Other Liabilities"
+  },
+  "total liabilities": {
+    "value": 6899973.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 6899973.0,
+      "2024": 6338614.0,
+      "2023": 5363924.0,
+      "2022": 4846865.0,
+      "2021": 3714102.0
+    },
+    "raw_name": "Total Liabilities"
+  },
+  "total bank capital & minority interest": {
+    "value": 685307.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 685307.0,
+      "2024": 599228.0,
+      "2023": 534507.0,
+      "2022": 468350.0,
+      "2021": 344233.0
+    },
+    "raw_name": "Total Bank Capital & Minority Interest"
+  },
+  "total liabilities & capital": {
+    "value": 7585280.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 7585280.0,
+      "2024": 6937842.0,
+      "2023": 5898431.0,
+      "2022": 5315215.0,
+      "2021": 4058335.0
+    },
+    "raw_name": "Total Liabilities & Capital"
+  },
+  "officers shareholder loans ": {
+    "value": 4.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 4.0,
+      "2024": 3.0,
+      "2023": 3.0,
+      "2022": 4.0,
+      "2021": 4.0
+    },
+    "raw_name": "Officers, Shareholder Loans (#)"
+  },
+  "officers shareholder loans 000": {
+    "value": 123863.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 123863.0,
+      "2024": 81722.0,
+      "2023": 81830.0,
+      "2022": 67052.0,
+      "2021": 33589.0
+    },
+    "raw_name": "Officers, Shareholder Loans ($000)"
+  },
+  "held-to-maturity securities": {
+    "value": 104785.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 104785.0,
+      "2024": 104854.0,
+      "2023": 104922.0,
+      "2022": 104991.0,
+      "2021": 0.0
+    },
+    "raw_name": "Held-to-Maturity Securities"
+  },
+  "available-for-sale securities": {
+    "value": 861846.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 861846.0,
+      "2024": 1039988.0,
+      "2023": 1203899.0,
+      "2022": 1456537.0,
+      "2021": 919344.0
+    },
+    "raw_name": "Available-for-Sale Securities"
+  },
+  "non-interest bearing deposits": {
+    "value": 489603.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 489603.0,
+      "2024": 527909.0,
+      "2023": 412161.0,
+      "2022": 468906.0,
+      "2021": 305492.0
+    },
+    "raw_name": "Non-Interest Bearing Deposits"
+  },
+  "estimate of uninsured deposits": {
+    "value": 1819455.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 1819455.0,
+      "2024": 1690103.0,
+      "2023": 1235807.0,
+      "2022": 1753722.0,
+      "2021": 1846162.0
+    },
+    "raw_name": "Estimate of Uninsured Deposits"
+  },
+  "deposit accounts  250m": {
+    "value": 3146647.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 3146647.0,
+      "2024": 3145345.0,
+      "2023": 2205653.0,
+      "2022": 2365282.0,
+      "2021": 2318763.0
+    },
+    "raw_name": "Deposit Accounts > $250M"
+  },
+  "all brokered deposits": {
+    "value": 230632.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 230632.0,
+      "2024": 359555.0,
+      "2023": 769909.0,
+      "2022": 406126.0,
+      "2021": 146915.0
+    },
+    "raw_name": "All Brokered Deposits"
+  },
+  "listing service deposits": {
+    "value": 2.36,
+    "value_latest_year": "2025",
+    "pct": 98.0,
+    "history": {
+      "2025": 2.36,
+      "2024": 2.44
+    },
+    "raw_name": "Listing Service Deposits"
+  },
+  "loans held for investment hfi": {
+    "value": 5478324.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 5478324.0,
+      "2024": 4905499.0,
+      "2023": 3825139.0,
+      "2022": 3477788.0,
+      "2021": 2834366.0
+    },
+    "raw_name": "Loans Held for Investment (HFI)"
+  },
+  "acl on afshtm securities": {
+    "value": 843.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 843.0,
+      "2024": 843.0,
+      "2023": 843.0,
+      "2022": 843.0,
+      "2021": 0.0
+    },
+    "raw_name": "ACL on AFS/HTM Securities"
+  },
+  "acl on off balance sheet exposure": {
+    "value": 1189.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 1189.0,
+      "2024": 1189.0,
+      "2023": 1189.0,
+      "2022": 1189.0,
+      "2021": 1189.0
+    },
+    "raw_name": "ACL on Off Balance Sheet Exposure"
+  },
+  "total acl": {
+    "value": 92772.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 92772.0,
+      "2024": 82011.0,
+      "2023": 86126.0,
+      "2022": 88835.0,
+      "2021": 90002.0
+    },
+    "raw_name": "Total ACL"
+  },
+  "total adjusted acl": {
+    "value": 92772.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 92772.0,
+      "2024": 82011.0,
+      "2023": 86126.0,
+      "2022": 88835.0,
+      "2021": 90002.0
+    },
+    "raw_name": "Total Adjusted ACL"
+  },
+  "total loans & leases te": {
+    "value": 7.0,
+    "value_latest_year": "2025",
+    "pct": 86.0,
+    "history": {
+      "2025": 7.0,
+      "2024": 6.79,
+      "2023": 6.3,
+      "2022": 4.99,
+      "2021": 4.44
+    },
+    "raw_name": "Total Loans & Leases (TE)"
+  },
+  "real estate loans": {
+    "value": 6.62,
+    "value_latest_year": "2025",
+    "pct": 83.0,
+    "history": {
+      "2025": 6.62,
+      "2024": 6.36,
+      "2023": 5.97,
+      "2022": 5.11,
+      "2021": 4.68
+    },
+    "raw_name": "Real Estate Loans"
+  },
+  "secured by 1-4 family residential property": {
+    "value": 4.69,
+    "value_latest_year": "2025",
+    "pct": 12.0,
+    "history": {
+      "2025": 4.69,
+      "2024": 4.53,
+      "2023": 4.74,
+      "2022": 4.96,
+      "2021": 3.98
+    },
+    "raw_name": "Secured by 1-4 Family Residential Property"
+  },
+  "all other loans secured by real estate": {
+    "value": 6.96,
+    "value_latest_year": "2025",
+    "pct": 90.0,
+    "history": {
+      "2025": 6.96,
+      "2024": 6.69,
+      "2023": 6.27,
+      "2022": 5.14,
+      "2021": 4.74
+    },
+    "raw_name": "All Other Loans Secured by Real Estate"
+  },
+  "commercial & industrial": {
+    "value": 21.06,
+    "value_latest_year": "2025",
+    "pct": 99.0,
+    "history": {
+      "2025": 21.06,
+      "2024": 21.59,
+      "2023": 15.15,
+      "2022": 3.72,
+      "2021": 3.19
+    },
+    "raw_name": "Commercial & Industrial"
+  },
+  "total investment securities te": {
+    "value": 4.12,
+    "value_latest_year": "2025",
+    "pct": 80.0,
+    "history": {
+      "2025": 4.12,
+      "2024": 4.47,
+      "2023": 4.25,
+      "2022": 1.97,
+      "2021": 1.14
+    },
+    "raw_name": "Total Investment Securities (TE)"
+  },
+  "total interest bearing deposits": {
+    "value": 3.99,
+    "value_latest_year": "2025",
+    "pct": 95.0,
+    "history": {
+      "2025": 3.99,
+      "2024": 4.6,
+      "2023": 3.77,
+      "2022": 1.22,
+      "2021": 0.74
+    },
+    "raw_name": "Total Interest Bearing Deposits"
+  },
+  "transaction accounts": {
+    "value": 3.52,
+    "value_latest_year": "2025",
+    "pct": 90.0,
+    "history": {
+      "2025": 3.52,
+      "2024": 3.17,
+      "2023": 3.13,
+      "2022": 0.92,
+      "2021": 0.19
+    },
+    "raw_name": "Transaction Accounts"
+  },
+  "time deposits": {
+    "value": 4.14,
+    "value_latest_year": "2025",
+    "pct": 79.0,
+    "history": {
+      "2025": 4.14,
+      "2024": 4.77,
+      "2023": 3.98,
+      "2022": 1.49,
+      "2021": 0.73
+    },
+    "raw_name": "Time Deposits"
+  },
+  "other borrowed money": {
+    "value": 4.11,
+    "value_latest_year": "2025",
+    "pct": 53.0,
+    "history": {
+      "2025": 4.11,
+      "2024": 4.3
+    },
+    "raw_name": "Other Borrowed Money"
+  },
+  "all interest-bearing funds": {
+    "value": 4.0,
+    "value_latest_year": "2025",
+    "pct": 96.0,
+    "history": {
+      "2025": 4.0,
+      "2024": 4.56,
+      "2023": 3.8,
+      "2022": 1.32,
+      "2021": 0.78
+    },
+    "raw_name": "All Interest-Bearing Funds"
+  },
+  "time deposits over insured limit memo": {
+    "value": 4.2,
+    "value_latest_year": "2025",
+    "pct": 80.0,
+    "history": {
+      "2025": 4.2,
+      "2024": 4.81,
+      "2023": 3.89,
+      "2022": 1.77,
+      "2021": 0.5
+    },
+    "raw_name": "Time Deposits Over Insured Limit (Memo)"
+  },
+  "common equity tier 1 capital ratio": {
+    "value": 12.0236,
+    "value_latest_year": "2025",
+    "pct": 32.0,
+    "history": {
+      "2025": 12.0236,
+      "2024": 11.5887,
+      "2023": 11.9536,
+      "2022": 12.3979,
+      "2021": 16.418
+    },
+    "raw_name": "Common Equity Tier 1 Capital Ratio"
+  },
+  "tier 1 capital ratio": {
+    "value": 12.0236,
+    "value_latest_year": "2025",
+    "pct": 32.0,
+    "history": {
+      "2025": 12.0236,
+      "2024": 11.5887,
+      "2023": 11.9536,
+      "2022": 12.3979,
+      "2021": 16.418
+    },
+    "raw_name": "Tier 1 Capital Ratio"
+  },
+  "common stock": {
+    "value": 143677.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 143677.0,
+      "2024": 142123.0,
+      "2023": 140711.0,
+      "2022": 140036.0,
+      "2021": 139554.0
+    },
+    "raw_name": "Common Stock"
+  },
+  "surplus": {
+    "value": 199132.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 199132.0,
+      "2024": 199132.0,
+      "2023": 189132.0,
+      "2022": 175132.0,
+      "2021": 110132.0
+    },
+    "raw_name": "Surplus"
+  },
+  "accumulated other comprehensive income": {
+    "value": -9738.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": -9738.0,
+      "2024": -17499.0,
+      "2023": -20914.0,
+      "2022": -17766.0,
+      "2021": -4966.0
+    },
+    "raw_name": "Accumulated Other Comprehensive Income"
+  },
+  "total bank equity capital": {
+    "value": 685307.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 685307.0,
+      "2024": 599228.0,
+      "2023": 534507.0,
+      "2022": 468350.0,
+      "2021": 344233.0
+    },
+    "raw_name": "Total Bank Equity Capital"
+  },
+  "balance at beginning of period": {
+    "value": 599228.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 599228.0,
+      "2024": 534507.0,
+      "2023": 468350.0,
+      "2022": 344233.0,
+      "2021": 260566.0
+    },
+    "raw_name": "Balance at Beginning of Period"
+  },
+  "sales or purchase of capital": {
+    "value": 1554.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 1554.0,
+      "2024": 1412.0,
+      "2023": 674.0,
+      "2022": 483.0,
+      "2021": 523.0
+    },
+    "raw_name": "Sales or Purchase of Capital"
+  },
+  "transactions with parent": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 10000.0,
+      "2023": 14000.0,
+      "2022": 65000.0,
+      "2021": 21000.0
+    },
+    "raw_name": "Transactions with Parent"
+  },
+  "dividends paid": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Dividends Paid"
+  },
+  "other comprehensive income": {
+    "value": 7762.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 7762.0,
+      "2024": 3414.0,
+      "2023": -3147.0,
+      "2022": -14113.0,
+      "2021": -3454.0
+    },
+    "raw_name": "Other Comprehensive Income"
+  },
+  "balance at end of period": {
+    "value": 685307.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 685307.0,
+      "2024": 599228.0,
+      "2023": 534507.0,
+      "2022": 468350.0,
+      "2021": 344233.0
+    },
+    "raw_name": "Balance at End of Period"
+  },
+  "common equity tier 1 capital": {
+    "value": 683157.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 683157.0,
+      "2024": 628235.0,
+      "2023": 578437.0,
+      "2022": 520641.0,
+      "2021": 412252.0
+    },
+    "raw_name": "Common Equity Tier 1 Capital"
+  },
+  "additional tier 1 capital": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Additional Tier 1 Capital"
+  },
+  "tier 2 capital adjusted acl": {
+    "value": 71291.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 71291.0,
+      "2024": 65676.0,
+      "2023": 53457.0,
+      "2022": 39831.0,
+      "2021": 24663.0
+    },
+    "raw_name": "Tier 2 Capital (Adjusted ACL)"
+  },
+  "total capital - standardized approaches": {
+    "value": 754448.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 754448.0,
+      "2024": 693911.0,
+      "2023": 631894.0,
+      "2022": 560472.0,
+      "2021": 436915.0
+    },
+    "raw_name": "Total Capital - Standardized Approaches"
+  },
+  "total risk weighted assets": {
+    "value": 5681780.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 5681780.0,
+      "2024": 5421095.0,
+      "2023": 4839027.0,
+      "2022": 4199436.0,
+      "2021": 2510975.0
+    },
+    "raw_name": "Total Risk Weighted Assets"
+  },
+  "beginning balance": {
+    "value": 79979.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 79979.0,
+      "2024": 84094.0,
+      "2023": 86803.0,
+      "2022": 88813.0,
+      "2021": 91178.0
+    },
+    "raw_name": "Beginning Balance"
+  },
+  "gross credit losses": {
+    "value": 1163.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 1163.0,
+      "2024": 7181.0,
+      "2023": 3895.0,
+      "2022": 3748.0,
+      "2021": 2417.0
+    },
+    "raw_name": "Gross Credit Losses"
+  },
+  "recoveries": {
+    "value": 424.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 424.0,
+      "2024": 66.0,
+      "2023": 339.0,
+      "2022": 81.0,
+      "2021": 52.0
+    },
+    "raw_name": "Recoveries"
+  },
+  "net credit losses": {
+    "value": 739.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 739.0,
+      "2024": 7115.0,
+      "2023": 3556.0,
+      "2022": 3667.0,
+      "2021": 2365.0
+    },
+    "raw_name": "Net Credit Losses"
+  },
+  "acl on ln&ls hfi - end balance": {
+    "value": 90740.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 90740.0,
+      "2024": 79979.0,
+      "2023": 84094.0,
+      "2022": 86803.0,
+      "2021": 88813.0
+    },
+    "raw_name": "ACL on LN&LS HFI - End Balance"
+  },
+  "average total loans & leases": {
+    "value": 5245269.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 5245269.0,
+      "2024": 4328119.0,
+      "2023": 3720418.0,
+      "2022": 2897174.0,
+      "2021": 2725153.0
+    },
+    "raw_name": "Average Total Loans & Leases"
+  },
+  "commercial & industrial loans": {
+    "value": 2.62,
+    "value_latest_year": "2025",
+    "pct": 5.0,
+    "history": {
+      "2025": 2.62,
+      "2024": 2.92,
+      "2023": 3.69,
+      "2022": 8.52,
+      "2021": 16.66
+    },
+    "raw_name": "Commercial & Industrial Loans"
+  },
+  "total cre loans as % tier 1 cap + acl": {
+    "value": 573.78,
+    "value_latest_year": "2025",
+    "pct": 97.0,
+    "history": {
+      "2025": 573.78,
+      "2024": 590.18,
+      "2023": 464.31,
+      "2022": 445.83,
+      "2021": 488.64
+    },
+    "raw_name": "Total CRE Loans as % Tier 1 Cap + ACL"
+  },
+  "non-owner occ cre as % tier 1 cap + acl": {
+    "value": 362.03,
+    "value_latest_year": "2025",
+    "pct": 89.0,
+    "history": {
+      "2025": 362.03,
+      "2024": 354.38,
+      "2023": 275.57,
+      "2022": 262.5,
+      "2021": 346.68
+    },
+    "raw_name": "Non-owner OCC CRE as % Tier 1 Cap + ACL"
+  },
+  "noo cre 3-year growth rate": {
+    "value": 86.3,
+    "value_latest_year": "2025",
+    "pct": 91.0,
+    "history": {
+      "2025": 86.3,
+      "2024": 62.59,
+      "2023": 36.1,
+      "2022": 26.02,
+      "2021": 57.79
+    },
+    "raw_name": "NOO CRE 3-Year Growth Rate"
+  },
+  "total cre as % total loans": {
+    "value": 81.05,
+    "value_latest_year": "2025",
+    "pct": 96.0,
+    "history": {
+      "2025": 81.05,
+      "2024": 83.82,
+      "2023": 77.63,
+      "2022": 73.44,
+      "2021": 75.51
+    },
+    "raw_name": "Total CRE as % Total Loans"
+  },
+  "90 days and over past due": {
+    "value": 3968.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 3968.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 1806.0
+    },
+    "raw_name": "90 Days and Over Past Due"
+  },
+  "total nonaccrual ln&ls": {
+    "value": 143909.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 143909.0,
+      "2024": 101221.0,
+      "2023": 49103.0,
+      "2022": 54416.0,
+      "2021": 76878.0
+    },
+    "raw_name": "Total Nonaccrual LN&LS"
+  },
+  "total non-current ln&ls": {
+    "value": 147877.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 147877.0,
+      "2024": 101221.0,
+      "2023": 49103.0,
+      "2022": 54416.0,
+      "2021": 78684.0
+    },
+    "raw_name": "Total Non-Current LN&LS"
+  },
+  "ln&ls 30-89 days past due": {
+    "value": 26682.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 26682.0,
+      "2024": 15366.0,
+      "2023": 26379.0,
+      "2022": 14748.0,
+      "2021": 7961.0
+    },
+    "raw_name": "LN&LS 30-89 Days Past Due"
+  },
+  "loans secured 1-4 re in foreclosure": {
+    "value": 191.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 191.0,
+      "2024": 191.0,
+      "2023": 0.0,
+      "2022": 952.0,
+      "2021": 0.0
+    },
+    "raw_name": "Loans Secured 1-4 RE in Foreclosure"
+  },
+  "modified ln&ls nonaccrual": {
+    "value": 13090.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 13090.0,
+      "2024": 3973.0,
+      "2023": 6539.0
+    },
+    "raw_name": "Modified LN&LS Nonaccrual"
+  },
+  "current total modified ln&ls": {
+    "value": 28715.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 28715.0,
+      "2024": 9396.0,
+      "2023": 2733.0
+    },
+    "raw_name": "Current Total Modified LN&LS"
+  },
+  "total ln&ls 90+ days pd & nonaccrual % total ln&ls": {
+    "value": 2.7,
+    "value_latest_year": "2025",
+    "pct": 94.0,
+    "history": {
+      "2025": 2.7,
+      "2024": 2.06,
+      "2023": 1.28,
+      "2022": 1.56,
+      "2021": 2.78
+    },
+    "raw_name": "Total LN&LS 90+ Days PD & Nonaccrual (% total LN&LS)"
+  },
+  "non-curr ln&ls to acl on ln&ls hfi": {
+    "value": 162.97,
+    "value_latest_year": "2025",
+    "pct": 91.0,
+    "history": {
+      "2025": 162.97,
+      "2024": 126.56,
+      "2023": 58.39,
+      "2022": 62.69,
+      "2021": 88.6
+    },
+    "raw_name": "Non-Curr LN&LS to ACL on LN&LS HFI"
+  },
+  "non-curr ln&ls to equity capital": {
+    "value": 21.58,
+    "value_latest_year": "2025",
+    "pct": 97.0,
+    "history": {
+      "2025": 21.58,
+      "2024": 16.89,
+      "2023": 9.19,
+      "2022": 11.62,
+      "2021": 22.86
+    },
+    "raw_name": "Non-Curr LN&LS to Equity Capital"
+  },
+  "non-curr lns+oreo to t1 cap + acl on ln&ls hfi": {
+    "value": 21.04,
+    "value_latest_year": "2025",
+    "pct": 97.0,
+    "history": {
+      "2025": 21.04,
+      "2024": 16.92,
+      "2023": 8.9,
+      "2022": 11.51,
+      "2021": 18.19
+    },
+    "raw_name": "Non-Curr LNS+OREO to T1 Cap + ACL on LN&LS HFI"
+  },
+  "int incaea 1-qtr-ann": {
+    "value": 6.37,
+    "value_latest_year": "2025",
+    "pct": 88.0,
+    "history": {
+      "2025": 6.37,
+      "2024": 6.36,
+      "2023": 5.91,
+      "2022": 4.72,
+      "2021": 3.31
+    },
+    "raw_name": "Int Inc/AEA (1-Qtr-Ann)"
+  },
+  "int expaea 1-qtr-ann": {
+    "value": 3.36,
+    "value_latest_year": "2025",
+    "pct": 97.0,
+    "history": {
+      "2025": 3.36,
+      "2024": 3.92,
+      "2023": 3.66,
+      "2022": 2.0,
+      "2021": 0.53
+    },
+    "raw_name": "Int Exp/AEA (1-Qtr-Ann)"
+  },
+  "net interest margin 1-qtr-ann": {
+    "value": 3.01,
+    "value_latest_year": "2025",
+    "pct": 13.0,
+    "history": {
+      "2025": 3.01,
+      "2024": 2.44,
+      "2023": 2.25,
+      "2022": 2.71,
+      "2021": 2.79
+    },
+    "raw_name": "Net Interest Margin (1-Qtr-Ann)"
+  },
+  "securities up to 1 year": {
+    "value": 7.62,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 7.62,
+      "2024": 10.69,
+      "2023": 15.58,
+      "2022": 21.92,
+      "2021": 18.44
+    },
+    "raw_name": "Securities (Up to 1 Year)"
+  },
+  "loans up to 1 year": {
+    "value": 24.03,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 24.03,
+      "2024": 25.05,
+      "2023": 15.35,
+      "2022": 8.34,
+      "2021": 21.75
+    },
+    "raw_name": "Loans (Up to 1 Year)"
+  },
+  "ibb ffs and reverse repo": {
+    "value": 9.85,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 9.85,
+      "2024": 8.22,
+      "2023": 8.86,
+      "2022": 1.81,
+      "2021": 6.23
+    },
+    "raw_name": "IBB, FFS, and Reverse Repo"
+  },
+  "short-term assets to total assets": {
+    "value": 41.5,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 41.5,
+      "2024": 43.96,
+      "2023": 39.79,
+      "2022": 32.08,
+      "2021": 46.42
+    },
+    "raw_name": "Short-Term Assets to Total Assets"
+  },
+  "loans 1-5 yrs": {
+    "value": 9.95,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 9.95,
+      "2024": 10.09,
+      "2023": 11.99,
+      "2022": 14.6,
+      "2021": 10.51
+    },
+    "raw_name": "Loans (>1-5 Yrs)"
+  },
+  "med-term assets to total assets": {
+    "value": 11.2,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 11.2,
+      "2024": 11.91,
+      "2023": 15.2,
+      "2022": 18.94,
+      "2021": 12.5
+    },
+    "raw_name": "Med-Term Assets to Total Assets"
+  },
+  "loans  5 yrs": {
+    "value": 36.34,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 36.34,
+      "2024": 34.12,
+      "2023": 36.68,
+      "2022": 41.46,
+      "2021": 35.69
+    },
+    "raw_name": "Loans (> 5 Yrs)"
+  },
+  "long-term assets to total assets": {
+    "value": 40.21,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 40.21,
+      "2024": 38.1,
+      "2023": 40.07,
+      "2022": 44.58,
+      "2021": 37.91
+    },
+    "raw_name": "Long-Term Assets to Total Assets"
+  },
+  "non-maturity deposits": {
+    "value": 44.58,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 44.58,
+      "2024": 44.44,
+      "2023": 30.31,
+      "2022": 31.73,
+      "2021": 60.31
+    },
+    "raw_name": "Non-maturity Deposits"
+  },
+  "time deposits up to 1 year": {
+    "value": 30.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 30.0,
+      "2024": 36.82,
+      "2023": 40.02,
+      "2022": 38.86,
+      "2021": 15.96
+    },
+    "raw_name": "Time Deposits (Up to 1 Year)"
+  },
+  "short-term liabilities to total assets": {
+    "value": 78.2,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 78.2,
+      "2024": 84.14,
+      "2023": 85.72,
+      "2022": 81.35,
+      "2021": 76.89
+    },
+    "raw_name": "Short-Term Liabilities to Total Assets"
+  },
+  "afs securities unrealized appdep to t1 capital %": {
+    "value": -1.97,
+    "value_latest_year": "2025",
+    "pct": 67.0,
+    "history": {
+      "2025": -1.97,
+      "2024": -3.95,
+      "2023": -5.13,
+      "2022": -4.84,
+      "2021": -1.25
+    },
+    "raw_name": "AFS Securities Unrealized App/(Dep) to T1 Capital (%)"
+  },
+  "htm securities unrealized appdep to t1 capital %": {
+    "value": -6.02,
+    "value_latest_year": "2025",
+    "pct": 13.0,
+    "history": {
+      "2025": -6.02,
+      "2024": -6.87,
+      "2023": -6.87,
+      "2022": -7.76,
+      "2021": 0.0
+    },
+    "raw_name": "HTM Securities Unrealized App/(Dep) to T1 Capital (%)"
+  },
+  "afshtm unrealized appdep to t1 capital %": {
+    "value": -7.98,
+    "value_latest_year": "2025",
+    "pct": 41.0,
+    "history": {
+      "2025": -7.98,
+      "2024": -10.82,
+      "2023": -12.0,
+      "2022": -12.6,
+      "2021": -1.25
+    },
+    "raw_name": "AFS/HTM Unrealized App/(Dep) to T1 Capital (%)"
+  },
+  "liquid assets fv % total assets": {
+    "value": 22.27,
+    "value_latest_year": "2025",
+    "pct": 60.0,
+    "history": {
+      "2025": 22.27,
+      "2024": 24.28
+    },
+    "raw_name": "Liquid Assets FV % Total Assets"
+  },
+  "cash & due from banks": {
+    "value": 0.22,
+    "value_latest_year": "2025",
+    "pct": 9.0,
+    "history": {
+      "2025": 0.22,
+      "2024": 0.18
+    },
+    "raw_name": "Cash & Due From Banks"
+  },
+  "afs securities fair value": {
+    "value": 11.36,
+    "value_latest_year": "2025",
+    "pct": 47.0,
+    "history": {
+      "2025": 11.36,
+      "2024": 14.99
+    },
+    "raw_name": "AFS Securities Fair Value"
+  },
+  "wholesale funding % total assets": {
+    "value": 16.61,
+    "value_latest_year": "2025",
+    "pct": 81.0,
+    "history": {
+      "2025": 16.61,
+      "2024": 14.47
+    },
+    "raw_name": "Wholesale Funding % Total Assets"
+  },
+  "fhlb advances": {
+    "value": 11.21,
+    "value_latest_year": "2025",
+    "pct": 94.0,
+    "history": {
+      "2025": 11.21,
+      "2024": 6.85
+    },
+    "raw_name": "FHLB Advances"
+  },
+  "brokered deposits": {
+    "value": 3.04,
+    "value_latest_year": "2025",
+    "pct": 55.0,
+    "history": {
+      "2025": 3.04,
+      "2024": 5.18
+    },
+    "raw_name": "Brokered Deposits"
+  },
+  "liquid assets less wholesale funding": {
+    "value": 5.65,
+    "value_latest_year": "2025",
+    "pct": 26.0,
+    "history": {
+      "2025": 5.65,
+      "2024": 9.81
+    },
+    "raw_name": "Liquid Assets Less Wholesale Funding"
+  },
+  "time deposits  250m % total assets": {
+    "value": 14.5,
+    "value_latest_year": "2025",
+    "pct": 94.0,
+    "history": {
+      "2025": 14.5,
+      "2024": 15.66
+    },
+    "raw_name": "Time Deposits > $250M (% Total Assets)"
+  },
+  "estimate of uninsured deposits % total assets": {
+    "value": 23.99,
+    "value_latest_year": "2025",
+    "pct": 34.0,
+    "history": {
+      "2025": 23.99,
+      "2024": 24.36
+    },
+    "raw_name": "Estimate of Uninsured Deposits (% Total Assets)"
+  },
+  "fhlb advances & other borrowings": {
+    "value": 850000.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 850000.0,
+      "2024": 475000.0,
+      "2023": 958000.0,
+      "2022": 718000.0,
+      "2021": 196000.0
+    },
+    "raw_name": "FHLB Advances & Other Borrowings"
+  },
+  "less interest bearing bank balances": {
+    "value": 746827.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 746827.0,
+      "2024": 570535.0,
+      "2023": 522580.0,
+      "2022": 96419.0,
+      "2021": 252779.0
+    },
+    "raw_name": "Less: Interest Bearing Bank Balances"
+  },
+  "numerator net noncore funding": {
+    "value": 1433411.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 1433411.0,
+      "2024": 1347734.0,
+      "2023": 2108561.0,
+      "2022": 2125453.0,
+      "2021": 461513.0
+    },
+    "raw_name": "Numerator: Net NonCore Funding"
+  },
+  "net loans & securities  1 year": {
+    "value": 6354089.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 6354089.0,
+      "2024": 5967699.0,
+      "2023": 5049866.0,
+      "2022": 4952513.0,
+      "2021": 3664897.0
+    },
+    "raw_name": "Net Loans & Securities > 1 Year"
+  },
+  "denominator long term assets": {
+    "value": 6369031.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 6369031.0,
+      "2024": 5984334.0,
+      "2023": 5057684.0,
+      "2022": 4964062.0,
+      "2021": 3665897.0
+    },
+    "raw_name": "Denominator: Long Term Assets"
+  },
+  "total derivative contracts notional amount 000": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Total Derivative Contracts Notional Amount ($000)"
+  },
+  "interest rate contracts": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Interest Rate Contracts"
+  },
+  "current credit exposure all derivatives": {
+    "value": 0.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 0.0,
+      "2024": 0.0,
+      "2023": 0.0,
+      "2022": 0.0,
+      "2021": 0.0
+    },
+    "raw_name": "Current Credit Exposure All Derivatives"
+  },
+  "home equity 1-4 family": {
+    "value": 6435.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 6435.0,
+      "2024": 8381.0,
+      "2023": 8866.0,
+      "2022": 12402.0,
+      "2021": 14065.0
+    },
+    "raw_name": "Home Equity (1-4 Family)"
+  },
+  "commercial re secured by re": {
+    "value": 450078.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 450078.0,
+      "2024": 940349.0,
+      "2023": 757751.0,
+      "2022": 332876.0,
+      "2021": 126609.0
+    },
+    "raw_name": "Commercial RE Secured by RE"
+  },
+  "all other": {
+    "value": 50073.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 50073.0,
+      "2024": 57421.0,
+      "2023": 46371.0,
+      "2022": 78636.0,
+      "2021": 52692.0
+    },
+    "raw_name": "All Other"
+  },
+  "memo unused commit with maturity  1 year": {
+    "value": 506036.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 506036.0,
+      "2024": 1006120.0,
+      "2023": 808941.0,
+      "2022": 419778.0,
+      "2021": 193181.0
+    },
+    "raw_name": "Memo: Unused Commit with Maturity > 1 Year"
+  },
+  "standby letters of credit": {
+    "value": 24404.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 24404.0,
+      "2024": 25118.0,
+      "2023": 701625.0,
+      "2022": 747202.0,
+      "2021": 346129.0
+    },
+    "raw_name": "Standby Letters of Credit"
+  },
+  "all other off-balance sheet items": {
+    "value": 1002275.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 1002275.0,
+      "2024": 549855.0,
+      "2023": 696239.0,
+      "2022": 741816.0,
+      "2021": 333698.0
+    },
+    "raw_name": "All Other Off-Balance Sheet Items"
+  },
+  "total off-balance sheet items": {
+    "value": 1542579.0,
+    "value_latest_year": "2025",
+    "pct": null,
+    "history": {
+      "2025": 1542579.0,
+      "2024": 1592636.0,
+      "2023": 2210905.0,
+      "2022": 1913011.0,
+      "2021": 873258.0
+    },
+    "raw_name": "Total Off-Balance Sheet Items"
+  }
+}

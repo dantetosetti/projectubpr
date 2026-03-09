@@ -1,0 +1,12 @@
+category,metric_name,2025_bank,2024_bank,2023_bank,2022_bank,2021_bank
+Short-Term Assets,Securities (Up to 1 Year),7.62,10.69,15.58,21.92,18.44
+Short-Term Assets,Loans (Up to 1 Year),24.03,25.05,15.35,8.34,21.75
+Short-Term Assets,"IBB, FFS, and Reverse Repo",9.85,8.22,8.86,1.81,6.23
+Short-Term Assets,Short-Term Assets to Total Assets,41.5,43.96,39.79,32.08,46.42
+Medium-Term Assets,Loans (>1-5 Yrs),9.95,10.09,11.99,14.6,10.51
+Medium-Term Assets,Med-Term Assets to Total Assets,11.2,11.91,15.2,18.94,12.5
+Long-Term Assets,Loans (> 5 Yrs),36.34,34.12,36.68,41.46,35.69
+Long-Term Assets,Long-Term Assets to Total Assets,40.21,38.1,40.07,44.58,37.91
+Short-Term Liabilities,Non-maturity Deposits,44.58,44.44,30.31,31.73,60.31
+Short-Term Liabilities,Time Deposits (Up to 1 Year),30.0,36.82,40.02,38.86,15.96
+Short-Term Liabilities,Short-Term Liabilities to Total Assets,78.2,84.14,85.72,81.35,76.89

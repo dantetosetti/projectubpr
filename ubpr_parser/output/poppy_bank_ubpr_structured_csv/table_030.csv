@@ -1,0 +1,12 @@
+metric_name,2025_bank,2025_pg3,2025_pct,2024_bank,2024_pg3,2024_pct
+Liquid Assets FV % Total Assets,22.27,22.09,60,24.28,22.51,65
+Cash & Due From Banks,0.22,0.83,9,0.18,0.89,7
+Interest-Bearing Bank Balances,9.85,5.01,83,8.22,4.58,80
+AFS Securities Fair Value,11.36,12.99,47,14.99,12.96,64
+Wholesale Funding % Total Assets,16.61,7.97,81,14.47,9.39,70
+FHLB Advances,11.21,2.52,94,6.85,2.99,81
+Brokered Deposits,3.04,4.16,55,5.18,4.88,59
+Listing Service Deposits,2.36,0.05,98,2.44,0.06,97
+Liquid Assets Less Wholesale Funding,5.65,13.61,26,9.81,12.33,43
+Time Deposits > $250M (% Total Assets),14.5,5.64,94,15.66,5.36,96
+Estimate of Uninsured Deposits (% Total Assets),23.99,28.75,34,24.36,28.29,36

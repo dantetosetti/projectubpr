@@ -1,0 +1,7 @@
+# UBPR CAMELS workflow (root)
+pandas
+pyyaml
+openpyxl
+
+# For PDF input only (optional): install from ubpr_parser when using PDF
+# camelot-py[cv]

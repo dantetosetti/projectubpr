@@ -1,0 +1,36 @@
+line_item,2025,2024,2023,2022,2021,pct_change_1yr
+Interest and Fees on Loans,367381.0,293837.0,234458.0,144636.0,120996.0,25.03
+Income From Lease Financing,0.0,0.0,0.0,0.0,0.0,
+Income on Loans & Leases (TE),367381.0,293837.0,234458.0,144636.0,120996.0,25.03
+US Treasury & Agency (Excl MBS),23700.0,34382.0,40342.0,16510.0,2659.0,-31.07
+Mortgage Backed Securities,7043.0,4508.0,3925.0,1790.0,241.0,56.23
+Estimated Tax Benefit,338.0,349.0,335.0,319.0,2.0,-3.2
+All Other Securities,14355.0,17686.0,18251.0,9493.0,2676.0,-18.83
+Tax-Exempt Securities Income,1270.0,1312.0,1262.0,1200.0,6.0,-3.2
+Investment Interest Income (TE),45436.0,56925.0,62853.0,28112.0,5578.0,-20.18
+Interest on Due From Banks,17191.0,15659.0,10619.0,2634.0,693.0,9.78
+Other Interest Income,1613.0,1511.0,1373.0,946.0,741.0,6.75
+Total Interest Income (TE),431621.0,367932.0,309303.0,176328.0,128008.0,17.31
+Interest on Domestic Deposits,207356.0,201909.0,146620.0,40221.0,21634.0,2.7
+Int on Fed Funds Purchased & Repos,3.0,5.0,7.0,37.0,9.0,-40.0
+Int on Trading Liabilities & Other Borrowings,26300.0,26463.0,,,,-0.62
+Other Interest Expense,,,28002.0,8614.0,2014.0,
+Total Interest Expense,233659.0,228377.0,174629.0,48872.0,23657.0,2.31
+Net Interest Income (TE),197962.0,139555.0,134674.0,127456.0,104351.0,41.85
+Non-interest Income,6834.0,4874.0,3139.0,4262.0,1974.0,40.21
+Adjusted Operating Income (TE),204796.0,144429.0,137813.0,131718.0,106325.0,41.8
+Non-Interest Expense,95146.0,75719.0,60169.0,45465.0,38419.0,25.66
+Pre-Provision Net Revenue (TE),109650.0,68710.0,77644.0,86253.0,67906.0,59.58
+Provision: Credit Losses,11500.0,3000.0,847.0,1657.0,0.0,283.33
+Provision: Credit Losses Other Assets,0.0,0.0,1003.0,843.0,0.0,
+Pretax Operating Income (TE),98150.0,65710.0,75794.0,83753.0,67906.0,49.37
+Realized G/L Available-for-Sale Securities,0.0,0.0,48.0,0.0,0.0,
+Pretax Net Operating Income (TE),98150.0,65710.0,75842.0,83753.0,67906.0,49.37
+Applicable Income Taxes,21049.0,15466.0,20877.0,10557.0,2306.0,36.1
+Current Tax Equivalent Adjustment,338.0,349.0,335.0,319.0,2.0,-3.2
+Applicable Income Taxes (TE),21387.0,15815.0,21212.0,10876.0,2308.0,35.23
+Net Operating Income,76763.0,49895.0,54630.0,72877.0,65598.0,53.85
+Net Income,76763.0,49895.0,54630.0,72877.0,65598.0,53.85
+Cash Dividends Declared,0.0,0.0,0.0,0.0,0.0,
+Retained Earnings,76763.0,49895.0,54630.0,72877.0,65598.0,53.85
+Memo: Interest on Time Deposits Over Insured Limit,43853.0,45673.0,40525.0,11846.0,1620.0,-3.98

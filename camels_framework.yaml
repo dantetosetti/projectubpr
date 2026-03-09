@@ -1,0 +1,77 @@
+# CAMELS-style proxy assessment framework v1.0
+# Used by poppy_bank_camels_assessment.md
+
+camels_framework:
+  version: "1.0"
+  methodology_note: >
+    This framework provides a CAMELS-style proxy assessment for internal analysis.
+    It does not assign an official regulatory CAMELS rating. Composite conclusions
+    should reflect judgment and not a simple average of component scores.
+
+  scoring_scale:
+    1: "Strong"
+    2: "Satisfactory"
+    3: "Less than satisfactory / needs improvement"
+    4: "Deficient"
+    5: "Critically deficient"
+
+  component_weights_for_composite_proxy:
+    capital: 0.18
+    asset_quality: 0.20
+    management: 0.17
+    earnings: 0.17
+    liquidity: 0.15
+    sensitivity: 0.13
+
+  composite_rule:
+    description: "The composite rating is usually the same as the two lowest CAMELS component ratings."
+    method: "Sort all component ratings ascending; composite = the worse (higher number) of the two lowest-rated components."
+    examples:
+      - "Two lowest = 3 and 3 → composite = 3"
+      - "Two lowest = 2 and 3 → composite = 3"
+      - "Two lowest = 2 and 2 → composite = 2"
+
+  override_rules:
+    - rule: "If any component = 5, composite_proxy_floor = 4"
+    - rule: "If capital = 5 or liquidity = 5, composite_proxy_floor = 5 unless strong mitigating facts exist"
+    - rule: "If asset_quality >= 4 and earnings >= 4, composite_proxy_floor = 4"
+    - rule: "If three or more components are rated 3 or worse, composite_proxy_floor = 3"
+    - rule: "Management cannot normally be better than the risk profile evidenced by other components"
+
+  rating_translation:
+    score_to_rating:
+      "1.00-1.49": 1
+      "1.50-2.49": 2
+      "2.50-3.49": 3
+      "3.50-4.49": 4
+      "4.50-5.00": 5
+
+  composite_proxy_logic:
+    steps:
+      - "Calculate each component support score from available metrics and qualitative inputs"
+      - "Translate each support score to a 1-5 proxy rating"
+      - "Apply management fallback logic if management data are limited"
+      - "Set composite = worse of the two lowest component ratings (see composite_rule)"
+      - "Apply override rules if applicable"
+      - "Produce narrative explaining major drivers, offsets, and confidence limits"
+    output_fields:
+      - component_scores
+      - component_proxy_ratings
+      - composite_proxy_rating
+      - key_drivers
+      - negative_trends
+      - offsetting_strengths
+      - confidence_level
+      - data_limitations
+
+  confidence_framework:
+    high: "Financial data plus governance, audit, exam, and risk management information available"
+    medium: "Strong financial data and some governance/risk inputs available"
+    low: "Primarily UBPR or Call Report style data; management inference limited"
+
+  management_fallback:
+    when: "Governance data unavailable"
+    method: "use_lowest_two_components"
+    description: >
+      Sort non-Management component ratings. Management proxy = the weaker of the two weakest components.
+    confidence: "low"

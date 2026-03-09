@@ -1,0 +1,5 @@
+# UBPR PDF table extraction
+# camelot-py[cv] provides table extraction from PDFs (cv = OpenCV for lattice/stream)
+camelot-py[cv]
+pandas
+openpyxl
